@@ -1,5 +1,6 @@
 import PNPAbove.WP52Acquisition
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+import Mathlib.Algebra.Field.ZMod
 
 namespace PNPAbove.WP53
 open MIPRE MIPRE.Cost MIPRE.Cost.PolyTimeFun
@@ -9,27 +10,31 @@ set_option maxHeartbeats 2000000
 
 abbrev Row (m : Nat) := Fin m → ZMod 2
 
-def sampledSpan {α : Type} {m : Nat} (f : α → Row m) (S : Set α) :
-    Submodule (ZMod 2) (Row m) :=
-  Submodule.span (ZMod 2) (f '' S)
+section General
+variable (K : Type) {M : Type} [Field K] [AddCommGroup M] [Module K M]
+variable [FiniteDimensional K M]
 
-def fullSpan {α : Type} {m : Nat} (f : α → Row m) :
-    Submodule (ZMod 2) (Row m) := sampledSpan f Set.univ
+def sampledSpan {α : Type} (f : α → M) (S : Set α) :
+    Submodule K M :=
+  Submodule.span K (f '' S)
 
-theorem sample_le_full {α : Type} {m : Nat} (f : α → Row m) (S : Set α) :
-    sampledSpan f S ≤ fullSpan f := by
+def fullSpan {α : Type} (f : α → M) :
+    Submodule K M := sampledSpan K f Set.univ
+
+theorem sample_le_full {α : Type} (f : α → M) (S : Set α) :
+    sampledSpan K f S ≤ fullSpan K f := by
   apply Submodule.span_mono
   rintro y ⟨x,_,rfl⟩
   exact ⟨x,Set.mem_univ _,rfl⟩
 
-theorem missing_row_iff {α : Type} {m : Nat} (f : α → Row m) (S : Set α) :
-    sampledSpan f S ≠ fullSpan f ↔ ∃ x, f x ∉ sampledSpan f S := by
+theorem missing_row_iff {α : Type} (f : α → M) (S : Set α) :
+    sampledSpan K f S ≠ fullSpan K f ↔ ∃ x, f x ∉ sampledSpan K f S := by
   constructor
   · intro h
     by_contra hn
     push Not at hn
     apply h
-    apply le_antisymm (sample_le_full f S)
+    apply le_antisymm (sample_le_full K f S)
     apply Submodule.span_le.mpr
     rintro y ⟨x,_,rfl⟩
     exact hn x
@@ -38,9 +43,9 @@ theorem missing_row_iff {α : Type} {m : Nat} (f : α → Row m) (S : Set α) :
     rw [he]
     exact Submodule.subset_span ⟨x,Set.mem_univ _,rfl⟩
 
-theorem pivot_strict {α : Type} {m : Nat} (f : α → Row m) (S : Set α)
-    (x : α) (h : f x ∉ sampledSpan f S) :
-    sampledSpan f S < sampledSpan f (insert x S) := by
+theorem pivot_strict {α : Type} (f : α → M) (S : Set α)
+    (x : α) (h : f x ∉ sampledSpan K f S) :
+    sampledSpan K f S < sampledSpan K f (insert x S) := by
   apply lt_of_le_of_ne
   · apply Submodule.span_mono
     rintro y ⟨a,ha,rfl⟩
@@ -50,43 +55,45 @@ theorem pivot_strict {α : Type} {m : Nat} (f : α → Row m) (S : Set α)
     rw [he]
     exact Submodule.subset_span ⟨x,Set.mem_insert _ _,rfl⟩
 
-theorem pivot_rank_increases {α : Type} {m : Nat} (f : α → Row m)
-    (S : Set α) (x : α) (h : f x ∉ sampledSpan f S) :
-    finrank (ZMod 2) (sampledSpan f S) <
-      finrank (ZMod 2) (sampledSpan f (insert x S)) :=
-  Submodule.finrank_lt_finrank_of_lt (K := ZMod 2) (V := Row m) (pivot_strict f S x h)
+theorem pivot_rank_increases {α : Type} (f : α → M)
+    (S : Set α) (x : α) (h : f x ∉ sampledSpan K f S) :
+    finrank K (sampledSpan K f S) <
+      finrank K (sampledSpan K f (insert x S)) :=
+  Submodule.finrank_lt_finrank_of_lt (K := K) (V := M) (pivot_strict K f S x h)
 
-inductive PivotTrace {α : Type} {m : Nat} (f : α → Row m) : Nat → Set α → Prop
+inductive PivotTrace {α : Type} (f : α → M) : Nat → Set α → Prop
   | empty : PivotTrace f 0 ∅
   | extend {k S} : PivotTrace f k S → (x : α) →
-      f x ∉ sampledSpan f S → PivotTrace f (k+1) (insert x S)
+      f x ∉ sampledSpan K f S → PivotTrace f (k+1) (insert x S)
 
-theorem trace_rank_bound {α : Type} {m : Nat} (f : α → Row m)
-    (k : Nat) (S : Set α) (h : PivotTrace f k S) :
-    k ≤ finrank (ZMod 2) (sampledSpan f S) := by
+theorem trace_rank_bound {α : Type} (f : α → M)
+    (k : Nat) (S : Set α) (h : PivotTrace K f k S) :
+    k ≤ finrank K (sampledSpan K f S) := by
   induction h with
   | empty => omega
   | extend ht x hx ih =>
-    have hp := pivot_rank_increases f _ x hx
+    have hp := pivot_rank_increases K f _ x hx
     omega
 
-theorem trace_length_bound {α : Type} {m : Nat} (f : α → Row m)
-    (k : Nat) (S : Set α) (h : PivotTrace f k S) :
-    k ≤ m := by
-  have hk := trace_rank_bound f k S h
-  have hr : finrank (ZMod 2) (sampledSpan f S) ≤
-      finrank (ZMod 2) (⊤ : Submodule (ZMod 2) (Row m)) :=
-    (Submodule.finrank_strictMono (K := ZMod 2) (V := Row m)).monotone le_top
-  rw [finrank_top,Module.finrank_fintype_fun_eq_card,Fintype.card_fin] at hr
+theorem trace_length_bound {α : Type} (f : α → M)
+    (k : Nat) (S : Set α) (h : PivotTrace K f k S) :
+    k ≤ finrank K M := by
+  have hk := trace_rank_bound K f k S h
+  have hr : finrank K (sampledSpan K f S) ≤
+      finrank K (⊤ : Submodule K M) :=
+    (Submodule.finrank_strictMono (K := K) (V := M)).monotone le_top
+  rw [finrank_top] at hr
   omega
 
-theorem pivot_full_at_dimension {α : Type} {m : Nat} (f : α → Row m)
-    (S : Set α) (h : PivotTrace f m S) :
-    sampledSpan f S = fullSpan f := by
+theorem pivot_full_at_dimension {α : Type} (f : α → M)
+    (S : Set α) (h : PivotTrace K f (finrank K M) S) :
+    sampledSpan K f S = fullSpan K f := by
   by_contra hn
-  obtain ⟨x,hx⟩ := (missing_row_iff f S).1 hn
-  have ht := trace_length_bound f (m+1) _ (PivotTrace.extend h x hx)
+  obtain ⟨x,hx⟩ := (missing_row_iff K f S).1 hn
+  have ht := trace_length_bound K f (finrank K M+1) _ (PivotTrace.extend h x hx)
   omega
+
+end General
 
 variable {α : Type} [SizedEncoding α]
 
@@ -112,7 +119,7 @@ theorem verifierRow_zero (V : PolyTimeFun (α × BitStr) Bool) (x : α) (w : Bit
     rfl
 
 theorem zero_span_iff_no_witness (V : PolyTimeFun (α × BitStr) Bool) (x : α) :
-    fullSpan (verifierRow V x) = ⊥ ↔ ¬ WP45.HasWitness V x := by
+    fullSpan (ZMod 2) (verifierRow V x) = ⊥ ↔ ¬ WP45.HasWitness V x := by
   rw [fullSpan,sampledSpan,Submodule.span_eq_bot]
   constructor
   · intro h hn
@@ -129,7 +136,7 @@ theorem zero_span_iff_no_witness (V : PolyTimeFun (α × BitStr) Bool) (x : α) 
 
 def CompleteSamples (V : PolyTimeFun (α × BitStr) Bool) (x : α)
     (ws : List BitStr) : Prop :=
-  sampledSpan (verifierRow V x) {w | w ∈ ws} = fullSpan (verifierRow V x)
+  sampledSpan (ZMod 2) (verifierRow V x) {w | w ∈ ws} = fullSpan (ZMod 2) (verifierRow V x)
 
 theorem complete_samples_contains_witness (V : PolyTimeFun (α × BitStr) Bool)
     (x : α) (ws : List BitStr) (hc : CompleteSamples V x ws)
@@ -137,7 +144,7 @@ theorem complete_samples_contains_witness (V : PolyTimeFun (α × BitStr) Bool)
     ∃ w ∈ ws, V (x,w) = true := by
   by_contra h
   push Not at h
-  have hz : sampledSpan (verifierRow V x) {w | w ∈ ws} = ⊥ := by
+  have hz : sampledSpan (ZMod 2) (verifierRow V x) {w | w ∈ ws} = ⊥ := by
     rw [sampledSpan,Submodule.span_eq_bot]
     rintro y ⟨w,hw,rfl⟩
     apply (verifierRow_zero V x w).2
@@ -177,7 +184,7 @@ theorem witness_singleton_complete (V : PolyTimeFun (α × BitStr) Bool)
     (h : WP45.HasWitness V x → V (x,w) = true) :
     CompleteSamples V x [w] := by
   unfold CompleteSamples
-  apply le_antisymm (sample_le_full _ _)
+  apply le_antisymm (sample_le_full (ZMod 2) _ _)
   apply Submodule.span_le.mpr
   rintro y ⟨a,_,rfl⟩
   by_cases ha : V (x,a) = true
