@@ -75,3 +75,11 @@ protected predecessor modules from WP45, WP46 and WP47. The upstream
 pinned compiled cache is retained; no HDD compilation or independent
 rebuild of that cache is claimed. Internal kernel checking is not
 independent public certification.
+
+Exact candidate 68599bc0835e46b31e0fa3c8175fee4c908ef040.
+All eleven declarations and standard-axiom audit passed, after two
+local elaboration corrections. Fresh managed replay rebuilt five
+protected predecessor modules; seven compilation/audit stages took
+45.888 seconds total, zero major faults, 440 filesystem input blocks.
+WP48 module and audit took 12.698 seconds. Raw receipts retained in
+WP48_RECEIPTS. Protected admission remains a separate gate.
