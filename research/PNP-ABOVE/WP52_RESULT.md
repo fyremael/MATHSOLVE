@@ -132,3 +132,14 @@ Source-locked native Lean candidate with nine protected predecessor
 modules rebuilt on managed SSD. Upstream compiled libraries retained.
 Finite rank/response controls test the linear-algebraic interpretation,
 not asymptotic hardness.
+
+Exact replay candidate e6e2088ad0e2613122e3d2c8836043912b779427.
+All ten theorem declarations and standard-axiom audit passed, after
+correcting one local list-index proof on the initial attempt. Nine
+protected predecessor modules freshly rebuilt. Eleven stages took
+53.022 seconds, with 10 major page faults and 232 filesystem input blocks.
+WP52 and audit took 9.106 seconds. Two harmless linter warnings remain.
+Finite controls passed 512 rank-extension systems, 7010 conditional
+fibres, 12 variable-length counts and eight nonlinear closure controls.
+Author-side regression, not independent attestation. Raw receipts
+retained. No HDD compilation. Protected admission is a separate gate.
