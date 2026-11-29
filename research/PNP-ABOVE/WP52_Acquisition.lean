@@ -38,7 +38,8 @@ theorem bounded_states_count {ι : Type} [Fintype ι]
     apply List.ext_getElem
     · simp [pack_length L (S a) (h a)]
     · intro i hi hj
-      simp [f]
+      rw [List.getElem_ofFn]
+      rfl
   have hi : Function.Injective f := by
     intro a b hab
     apply hS
