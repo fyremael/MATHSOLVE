@@ -71,8 +71,8 @@ theorem acceptingSolver_accepts (x : α) :
     acceptingRegion (x,acceptingSolver x) = true := rfl
 
 theorem local_regions_polynomial (V : PolyTimeFun (α × BitStr) Bool) :
-    (∃ p : Polynomial Nat, ∀ x, LocalCheap (graphRegion V) (p.eval (esize x)) x) ∧
-    (∃ p : Polynomial Nat, ∀ x, LocalCheap acceptingRegion (p.eval (esize x)) x) := by
+    (∃ p : Polynomial Nat, ∀ (x : α), LocalCheap (graphRegion V) (p.eval (esize x)) x) ∧
+    (∃ p : Polynomial Nat, ∀ (x : α), LocalCheap acceptingRegion (p.eval (esize x)) x) := by
   constructor
   · refine ⟨_,?_⟩
     intro x
@@ -80,7 +80,7 @@ theorem local_regions_polynomial (V : PolyTimeFun (α × BitStr) Bool) :
       (fun a _ => graphSolver_accepts V a) x ⟨_,graphSolver_accepts V x⟩
   · refine ⟨_,?_⟩
     intro x
-    exact WP45.solver_weightedBound acceptingRegion acceptingSolver
+    exact WP45.solver_weightedBound (acceptingRegion (α := α)) (acceptingSolver (α := α))
       (fun a _ => acceptingSolver_accepts a) x ⟨_,acceptingSolver_accepts x⟩
 
 theorem common_witness_iff (V : PolyTimeFun (α × BitStr) Bool) (x : α) :
