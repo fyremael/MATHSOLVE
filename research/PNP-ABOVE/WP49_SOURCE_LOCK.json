@@ -1,0 +1,53 @@
+{
+  "module_order": [
+    "WP49Average.lean"
+  ],
+  "modules": {
+    "WP49Average.lean": {
+      "git_blob": "d90da61fca4a0e0574e066678ba0e99012bd170d",
+      "path": "research/PNP-ABOVE/WP49_AverageCapacity.lean",
+      "sha256": "974826bda659f837fc67ee8dfa2f765b7c193773de7c88c029da42419e1e11f9",
+      "theorems": [
+        "countWhere_mono",
+        "small_mono",
+        "cheap_selector_success",
+        "success_cheap",
+        "average_capacity_iff",
+        "compatibility_average_iff",
+        "inverseVerifier_iff",
+        "compatible_inverse_unique",
+        "challenge_has_unique",
+        "conditional_coordination",
+        "challenge_count",
+        "challenge_coordinate_ring",
+        "conditional_two_region_family"
+      ]
+    }
+  },
+  "original_upstream": "vidick/MIPRE-formalization@5926bdff5db621f44682a101007ef2fe3ae8d970",
+  "predecessors": [
+    {
+      "merge": "e24feab62c7b86851b1d1ed157c40b2292494359",
+      "path": "research/PNP-ABOVE/WP45_SOURCE_LOCK.json",
+      "sha256": "f55ea2c6805249712d94b00e5402607e9e7f41ac33449854ca565da05fa5ef74"
+    },
+    {
+      "merge": "e43add65649526c75f588e7d33568a0a8c6acf4b",
+      "path": "research/PNP-ABOVE/WP46_SOURCE_LOCK.json",
+      "sha256": "c95675c5bb5a9dc4b646419f68a79eac1c5c26feef920431c1d42decc2916c4d"
+    },
+    {
+      "merge": "a1e703d09197f6f369b144bbff75a1d881540b66",
+      "path": "research/PNP-ABOVE/WP47_SOURCE_LOCK.json",
+      "sha256": "a537f8c42e54d0f40a7c5c1362ef2e7245059ac74ca67e6ae945e10f8519022b"
+    },
+    {
+      "merge": "2c27d8e1e839150944cb44b9d0736317c36c99f4",
+      "path": "research/PNP-ABOVE/WP48_SOURCE_LOCK.json",
+      "sha256": "c9e0007da9a5ad379cce7bff7ecc97f4884ba9f3f30ae6665151429ca51d5ac2"
+    }
+  ],
+  "protected_parent": "2c27d8e1e839150944cb44b9d0736317c36c99f4",
+  "schema": "PNP-ABOVE-WP49-SOURCE-LOCK/1",
+  "theorem_count": 13
+}
