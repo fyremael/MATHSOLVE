@@ -62,3 +62,11 @@ P versus NP separation. No novelty claim.
 Native Lean source and source-lock replay on managed CHAD SSD, with
 all protected WP45–49 modules freshly rebuilt. Retained upstream
 compiled libraries are reused; no independent certification claimed.
+
+Exact candidate fa41ead0de2e8f7335b43f7e71a56ecd91617005.
+All seven theorem declarations and the standard-axiom audit passed
+on the first Lean attempt. Seven protected predecessor modules were
+freshly rebuilt. Nine stages took 72.359 seconds, with 3645 major page
+faults and 318720 filesystem input blocks. WP50 and audit took 14.569 seconds.
+Raw receipts retained in WP50_RECEIPTS. No HDD compilation.
+Protected admission remains a separate gate.

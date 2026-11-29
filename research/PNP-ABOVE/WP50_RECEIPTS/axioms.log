@@ -1,0 +1,8 @@
+SSD_WORKSPACE=/mnt/gcl-lean-work/workspaces/pnp-mipre-5926bdff-wp47 TOOLCHAIN=/mnt/gcl-lean-ssd/toolchains/leanprover--lean4---v4.35.0-rc3
+'PNPAbove.WP50.reduction_hasWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP50.transportCode_scoped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP50.transportCode_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP50.transportCode_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP50.reduction_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP50.reduction_solver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP50.marked_budget_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
