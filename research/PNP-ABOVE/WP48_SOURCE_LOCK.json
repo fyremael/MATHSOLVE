@@ -1,0 +1,46 @@
+{
+  "module_order": [
+    "WP48Compatibility.lean"
+  ],
+  "modules": {
+    "WP48Compatibility.lean": {
+      "git_blob": "b6ec7bbfe2b2ce4df477fa08ec6a4d5b1d5f87c1",
+      "path": "research/PNP-ABOVE/WP48_Compatibility.lean",
+      "sha256": "4f455d57a7d5d35384cd222bc81a1f322f00ff88260a4780f37c6da85c9a4f75",
+      "theorems": [
+        "graph_mark",
+        "compatible_mark",
+        "compatible_iff",
+        "compatible_strip",
+        "graphSolver_accepts",
+        "acceptingSolver_accepts",
+        "local_regions_polynomial",
+        "common_witness_iff",
+        "postprocess_budget",
+        "compatibility_budget_equivalence",
+        "compatibility_solver_equivalence"
+      ]
+    }
+  },
+  "original_upstream": "vidick/MIPRE-formalization@5926bdff5db621f44682a101007ef2fe3ae8d970",
+  "predecessors": [
+    {
+      "merge": "e24feab62c7b86851b1d1ed157c40b2292494359",
+      "path": "research/PNP-ABOVE/WP45_SOURCE_LOCK.json",
+      "sha256": "f55ea2c6805249712d94b00e5402607e9e7f41ac33449854ca565da05fa5ef74"
+    },
+    {
+      "merge": "e43add65649526c75f588e7d33568a0a8c6acf4b",
+      "path": "research/PNP-ABOVE/WP46_SOURCE_LOCK.json",
+      "sha256": "c95675c5bb5a9dc4b646419f68a79eac1c5c26feef920431c1d42decc2916c4d"
+    },
+    {
+      "merge": "a1e703d09197f6f369b144bbff75a1d881540b66",
+      "path": "research/PNP-ABOVE/WP47_SOURCE_LOCK.json",
+      "sha256": "a537f8c42e54d0f40a7c5c1362ef2e7245059ac74ca67e6ae945e10f8519022b"
+    }
+  ],
+  "protected_parent": "2f1ef4fef6598daa29f0a24532a2b80289a36afc",
+  "schema": "PNP-ABOVE-WP48-SOURCE-LOCK/1",
+  "theorem_count": 11
+}
