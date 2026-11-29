@@ -4,9 +4,9 @@
   ],
   "modules": {
     "WP49Average.lean": {
-      "git_blob": "d90da61fca4a0e0574e066678ba0e99012bd170d",
+      "git_blob": "e84d60a61da05ee58d734689f963bc4399011a10",
       "path": "research/PNP-ABOVE/WP49_AverageCapacity.lean",
-      "sha256": "974826bda659f837fc67ee8dfa2f765b7c193773de7c88c029da42419e1e11f9",
+      "sha256": "103c182ccf6cdce57aa49d20a593815b44ef2eff76c66a3421e6e2b256f8933c",
       "theorems": [
         "countWhere_mono",
         "small_mono",
@@ -20,7 +20,10 @@
         "conditional_coordination",
         "challenge_count",
         "challenge_coordinate_ring",
-        "conditional_two_region_family"
+        "conditional_two_region_family",
+        "challenge_length",
+        "not_small_full",
+        "identity_not_oneway"
       ]
     }
   },
@@ -49,5 +52,5 @@
   ],
   "protected_parent": "2c27d8e1e839150944cb44b9d0736317c36c99f4",
   "schema": "PNP-ABOVE-WP49-SOURCE-LOCK/1",
-  "theorem_count": 13
+  "theorem_count": 16
 }

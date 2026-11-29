@@ -140,7 +140,9 @@ theorem challenge_count (F : PolyTimeFun BitStr BitStr)
     (challenges F n).card = 2^n := by
   classical
   unfold challenges
-  rw [Finset.card_image_of_injective _ (hF.comp List.ofFn_injective)]
+  have hi : Function.Injective (fun a : Fin n → Bool => F (List.ofFn a)) :=
+    fun a b hab => List.ofFn_injective (hF hab)
+  rw [Finset.card_image_of_injective _ hi]
   simp [Fintype.card_fun]
 
 /-- The coordinate ring of a singleton solution set is a copy of
@@ -154,8 +156,9 @@ noncomputable def singletonCoordinateRing (R : Type*) [CommRing R]
   invFun r := fun _ => r
   left_inv f := by
     funext a
-    congr 1
-    exact Subtype.ext ((h a.val).1 a.property).symm
+    have he : (⟨b,(h b).2 rfl⟩ : {a : BitStr // V (x,a) = true}) = a :=
+      Subtype.ext ((h a.val).1 a.property).symm
+    exact congrArg f he
   right_inv _ := rfl
   map_mul' _ _ := rfl
   map_add' _ _ := rfl
@@ -180,5 +183,45 @@ theorem conditional_two_region_family (F : PolyTimeFun BitStr BitStr)
   obtain ⟨hg,ha⟩ := WP48.local_regions_polynomial (inverseVerifier F)
   exact ⟨hg,ha,(conditional_coordination F hF oneway).1,
     fun n y hy => challenge_coordinate_ring (ZMod 2) F hF n y hy⟩
+
+theorem challenge_length (F : PolyTimeFun BitStr BitStr)
+    (hF : ∀ w, (F w).length = w.length) (n : Nat) (y : BitStr)
+    (hy : y ∈ challenges F n) : y.length = n := by
+  classical
+  obtain ⟨a,_,ha⟩ := Finset.mem_image.mp hy
+  rw [← ha,hF,List.length_ofFn]
+
+theorem not_small_full (E : Nat → Finset α) (P : Nat → α → Prop)
+    (hpos : ∀ n, 0 < (E n).card) (h : ∀ n x, x ∈ E n → P n x) :
+    ¬ Small E P := by
+  classical
+  intro hs
+  obtain ⟨N,hN⟩ := hs 1
+  let n := N+1
+  have he : countWhere (E n) (P n) = (E n).card := by
+    unfold countWhere
+    congr 1
+    ext x
+    simp only [Finset.mem_filter]
+    exact ⟨And.left,fun hx => ⟨hx,h n x hx⟩⟩
+  have hh := hN n (by dsimp [n]; omega)
+  rw [he,pow_one] at hh
+  have hn : 1 < n+1 := by dsimp [n]; omega
+  have hc := Nat.mul_lt_mul_of_pos_left hn (hpos n)
+  rw [Nat.mul_one] at hc
+  exact (Nat.not_lt_of_ge hh) hc
+
+theorem identity_not_oneway :
+    ¬ AllBudgetsSmall (challenges (PolyTimeFun.id BitStr))
+      (WP48.compatible (inverseVerifier (PolyTimeFun.id BitStr))) := by
+  intro h
+  have hs := (average_capacity_iff _ _).2 ((compatibility_average_iff _ _).1 h)
+  have hsmall := hs (PolyTimeFun.id BitStr)
+  apply not_small_full _ _ _ _ hsmall
+  · intro n
+    rw [challenge_count _ (fun a b h => h)]
+    positivity
+  · intro n x _
+    exact (inverseVerifier_iff _ _ _).2 rfl
 
 end PNPAbove.WP49
