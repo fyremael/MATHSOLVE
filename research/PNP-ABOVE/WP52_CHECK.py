@@ -36,3 +36,14 @@ for L in range(12):
     packed={2**k+i for i,k in allstates}
     assert len(packed)==2**(L+1)-1 and 0 not in packed
 print(f"PASS {checks} rank-extension systems, {fibres} exact conditional fibres, 12 variable-length state counts")
+
+for m in range(1,9):
+    N=1<<m
+    # Independent columns of the Boolean zeta matrix; only N profiles.
+    cols=[sum(1<<a for a in range(N) if a&i==i) for i in range(N)]
+    assert rank(cols)==N
+    profiles={tuple(a&i==i for i in range(N)) for a in range(N)}
+    assert len(profiles)==N
+    assert all(all(((a&i)==i)==all((a>>j)&1 for j in range(m) if (i>>j)&1)
+                   for i in range(N)) for a in range(N))
+print("PASS 8 nonlinear closure controls: full monomial function rank, m-bit acquired state")

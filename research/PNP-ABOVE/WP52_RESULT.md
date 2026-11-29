@@ -74,6 +74,29 @@ the Lean source checks the general binary-family lower bound and
 the native runtime consequence, not a separate matrix-rank quotient
 formalization.
 
+## Nonlinear closure: exponentially many independent functions are not
+exponentially many independent response bits
+
+Take a in F2^m, and the permitted queries indexed by subsets I of the
+m coordinates, with response product_(i in I) a_i. The 2^m monomials
+are linearly independent as Boolean functions: their evaluation matrix
+on supports J has entries 1[I subset J], and is triangular with unit
+diagonal in a subset-compatible order. Thus the linear span of response
+functions has dimension 2^m, yet the profile family contains exactly
+2^m distinct profiles (the singleton queries recover a), so its binary
+information demand is only m. Retain a itself and evaluate each
+monomial by multiplication. This is not a claim that outputting all
+2^m entries costs only m; it concerns the retained shared object and
+the ability to answer queries individually, on demand.
+
+The relevant independence in the acquisition theorem is joint
+variability of response coordinates, not linear independence of
+functions on the source space. Outside linear response families the
+two notions can differ exponentially. In particular a large rank
+of a truth-function span or a large number of generated syzygies
+cannot be substituted for the log-cardinality of jointly realizable
+profiles without a separate argument.
+
 ## Native cost and the decisive ceiling
 
 For the pinned native model, a run producing S(a) in t steps satisfies
