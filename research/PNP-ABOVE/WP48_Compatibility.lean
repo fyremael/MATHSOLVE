@@ -74,11 +74,11 @@ theorem local_regions_polynomial (V : PolyTimeFun (α × BitStr) Bool) :
     (∃ p : Polynomial Nat, ∀ (x : α), LocalCheap (graphRegion V) (p.eval (esize x)) x) ∧
     (∃ p : Polynomial Nat, ∀ (x : α), LocalCheap acceptingRegion (p.eval (esize x)) x) := by
   constructor
-  · refine ⟨_,?_⟩
+  · refine ⟨C (2^(esize (graphSolver V).code)) * ((graphSolver V).timeBound+1),?_⟩
     intro x
     exact WP45.solver_weightedBound (graphRegion V) (graphSolver V)
       (fun a _ => graphSolver_accepts V a) x ⟨_,graphSolver_accepts V x⟩
-  · refine ⟨_,?_⟩
+  · refine ⟨C (2^(esize (acceptingSolver (α := α)).code)) * ((acceptingSolver (α := α)).timeBound+1),?_⟩
     intro x
     exact WP45.solver_weightedBound (acceptingRegion (α := α)) (acceptingSolver (α := α))
       (fun a _ => acceptingSolver_accepts a) x ⟨_,acceptingSolver_accepts x⟩

@@ -4,9 +4,9 @@
   ],
   "modules": {
     "WP48Compatibility.lean": {
-      "git_blob": "3ff877c638d740883a6d8d232835c00b34bd18fe",
+      "git_blob": "0e32044c80f45ce86f13e570fc083abf3b7504bb",
       "path": "research/PNP-ABOVE/WP48_Compatibility.lean",
-      "sha256": "fc1f9c482f244eb77c6c19081c4473a9709ae639bed42196c658ca11a2b3d6a0",
+      "sha256": "e47c9eb3eba49d173194424dfc6898d5d691d5abcb3afd270e4042e5a76e4fa7",
       "theorems": [
         "graph_mark",
         "compatible_mark",
