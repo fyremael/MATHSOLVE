@@ -91,3 +91,13 @@ theorem has been established.
 Source-locked Lean candidate, managed SSD replay of eight protected
 WP45-50 modules, standard-axiom audit. The upstream compiled cache
 is reused. Internal verification, not independent public certification.
+
+Exact candidate 86837d100214ad4659b69d99d0f47bb4fcbb9f0c.
+All fifteen theorem declarations and standard-axiom audit passed on
+the first Lean replay. Eight protected predecessor modules freshly
+rebuilt. Ten stages took 182.889 seconds, with 14725 major page faults and
+1558960 filesystem input blocks. WP51 and audit took 29.385 seconds.
+Separate finite regression passed 2240 adaptive trees, seven tight
+scans and seven dense-coordinate controls. These are author-side
+checks, not independent attestation. Raw receipts retained.
+No HDD compilation. Protected admission remains a separate gate.

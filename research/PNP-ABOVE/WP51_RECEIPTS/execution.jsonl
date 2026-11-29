@@ -1,0 +1,10 @@
+{"elapsed_seconds": 19.71, "exit_code": 0, "fs_input_blocks": 1404408, "log": "WP45TotalClock.lean.log", "major_faults": 13247, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 6.211, "exit_code": 0, "fs_input_blocks": 3168, "log": "WP45Enumeration.lean.log", "major_faults": 92, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 7.753, "exit_code": 0, "fs_input_blocks": 127792, "log": "WP45Selector.lean.log", "major_faults": 1158, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 6.86, "exit_code": 0, "fs_input_blocks": 1856, "log": "WP46Batch.lean.log", "major_faults": 27, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 53.293, "exit_code": 0, "fs_input_blocks": 7512, "log": "WP47Interface.lean.log", "major_faults": 61, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 44.679, "exit_code": 0, "fs_input_blocks": 1312, "log": "WP48Compatibility.lean.log", "major_faults": 14, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 5.897, "exit_code": 0, "fs_input_blocks": 1864, "log": "WP49Average.lean.log", "major_faults": 21, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 9.101, "exit_code": 0, "fs_input_blocks": 6680, "log": "WP50Marked.lean.log", "major_faults": 59, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 6.412, "exit_code": 0, "fs_input_blocks": 4368, "log": "WP51Demand.lean.log", "major_faults": 46, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 22.973, "exit_code": 0, "fs_input_blocks": 0, "log": "axioms.log", "major_faults": 0, "outcome": "passed", "timeout_seconds": 330}
