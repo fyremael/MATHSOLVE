@@ -91,3 +91,12 @@ Exact locked native source and managed SSD replay, rebuilding protected
 WP45–48 predecessors. Existing upstream compiled dependencies are
 reused, not independently rebuilt. Internal Lean verification is
 not independent public certification.
+
+Exact replay launch candidate cf4470252b8d6dbc9631c7a2260f70af864cda63;
+subsequent documentation-only candidate d11aa90. All 16 theorem
+declarations and standard-axiom audit passed, after correcting two
+local elaboration failures in the initial candidate. Six protected
+predecessor modules freshly rebuilt. Eight stages took 85.218 seconds
+total, 10 major page faults, 984 filesystem input blocks. WP49 module
+and audit took 13.223 seconds. Raw receipts retained in WP49_RECEIPTS;
+protected admission remains a separate gate. No HDD compilation.
