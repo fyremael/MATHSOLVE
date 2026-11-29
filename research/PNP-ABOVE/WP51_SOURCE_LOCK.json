@@ -1,0 +1,61 @@
+{
+  "module_order": [
+    "WP51Demand.lean"
+  ],
+  "modules": {
+    "WP51Demand.lean": {
+      "git_blob": "4d8472e54df107a7a344b9aa13da8dba61a9f480",
+      "path": "research/PNP-ABOVE/WP51_Demand.lean",
+      "sha256": "2aa9ca0c4d509980776eac170553f1a51bc27c3a9a244995b2040a8d478252a0",
+      "theorems": [
+        "elimination_ceiling",
+        "residual_conservation",
+        "unique_residual_demand",
+        "success_mass",
+        "sparse_mass",
+        "sparse_success",
+        "sparse_exact_demand",
+        "random_sparse_success",
+        "exposed_unique",
+        "exposed_polynomial",
+        "bit_challenge_demand"
+      ]
+    }
+  },
+  "original_upstream": "vidick/MIPRE-formalization@5926bdff5db621f44682a101007ef2fe3ae8d970",
+  "predecessors": [
+    {
+      "merge": "e24feab62c7b86851b1d1ed157c40b2292494359",
+      "path": "research/PNP-ABOVE/WP45_SOURCE_LOCK.json",
+      "sha256": "f55ea2c6805249712d94b00e5402607e9e7f41ac33449854ca565da05fa5ef74"
+    },
+    {
+      "merge": "e43add65649526c75f588e7d33568a0a8c6acf4b",
+      "path": "research/PNP-ABOVE/WP46_SOURCE_LOCK.json",
+      "sha256": "c95675c5bb5a9dc4b646419f68a79eac1c5c26feef920431c1d42decc2916c4d"
+    },
+    {
+      "merge": "a1e703d09197f6f369b144bbff75a1d881540b66",
+      "path": "research/PNP-ABOVE/WP47_SOURCE_LOCK.json",
+      "sha256": "a537f8c42e54d0f40a7c5c1362ef2e7245059ac74ca67e6ae945e10f8519022b"
+    },
+    {
+      "merge": "2c27d8e1e839150944cb44b9d0736317c36c99f4",
+      "path": "research/PNP-ABOVE/WP48_SOURCE_LOCK.json",
+      "sha256": "c9e0007da9a5ad379cce7bff7ecc97f4884ba9f3f30ae6665151429ca51d5ac2"
+    },
+    {
+      "merge": "556d5c54247af8feb0033dd8f450a63072ab0f7e",
+      "path": "research/PNP-ABOVE/WP49_SOURCE_LOCK.json",
+      "sha256": "0eeee742e4e652460ec83c85f2198934b292d145817291b7ee594e8345a6e345"
+    },
+    {
+      "merge": "8bc6e3b9038582b6766278c75248be74ecfb08c0",
+      "path": "research/PNP-ABOVE/WP50_SOURCE_LOCK.json",
+      "sha256": "c84a78c5310eed617c7241ea7d76293ef46e546cfd204b741905fd4bd1d46c9b"
+    }
+  ],
+  "protected_parent": "8bc6e3b9038582b6766278c75248be74ecfb08c0",
+  "schema": "PNP-ABOVE-WP51-SOURCE-LOCK/1",
+  "theorem_count": 11
+}
