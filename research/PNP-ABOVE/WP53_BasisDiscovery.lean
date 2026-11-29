@@ -5,6 +5,8 @@ namespace PNPAbove.WP53
 open MIPRE MIPRE.Cost MIPRE.Cost.PolyTimeFun
 open Module
 
+set_option maxHeartbeats 2000000
+
 abbrev Row (m : Nat) := Fin m → ZMod 2
 
 def sampledSpan {α : Type} {m : Nat} (f : α → Row m) (S : Set α) :
@@ -25,7 +27,7 @@ theorem missing_row_iff {α : Type} {m : Nat} (f : α → Row m) (S : Set α) :
   constructor
   · intro h
     by_contra hn
-    push_neg at hn
+    push Not at hn
     apply h
     apply le_antisymm (sample_le_full f S)
     apply Submodule.span_le.mpr
@@ -52,7 +54,7 @@ theorem pivot_rank_increases {α : Type} {m : Nat} (f : α → Row m)
     (S : Set α) (x : α) (h : f x ∉ sampledSpan f S) :
     finrank (ZMod 2) (sampledSpan f S) <
       finrank (ZMod 2) (sampledSpan f (insert x S)) :=
-  Submodule.finrank_lt_finrank_of_lt (pivot_strict f S x h)
+  Submodule.finrank_lt_finrank_of_lt (K := ZMod 2) (V := Row m) (pivot_strict f S x h)
 
 inductive PivotTrace {α : Type} {m : Nat} (f : α → Row m) : Nat → Set α → Prop
   | empty : PivotTrace f 0 ∅
@@ -72,8 +74,9 @@ theorem trace_length_bound {α : Type} {m : Nat} (f : α → Row m)
     (k : Nat) (S : Set α) (h : PivotTrace f k S) :
     k ≤ m := by
   have hk := trace_rank_bound f k S h
-  have hr := Submodule.finrank_strictMono.monotone
-    (show sampledSpan f S ≤ ⊤ from le_top)
+  have hr : finrank (ZMod 2) (sampledSpan f S) ≤
+      finrank (ZMod 2) (⊤ : Submodule (ZMod 2) (Row m)) :=
+    (Submodule.finrank_strictMono (K := ZMod 2) (V := Row m)).monotone le_top
   rw [finrank_top,Module.finrank_fintype_fun_eq_card,Fintype.card_fin] at hr
   omega
 
@@ -94,13 +97,19 @@ def verifierRow (V : PolyTimeFun (α × BitStr) Bool) (x : α) (w : BitStr) : Ro
 
 theorem verifierRow_zero (V : PolyTimeFun (α × BitStr) Bool) (x : α) (w : BitStr) :
     verifierRow V x w = 0 ↔ V (x,w) = false := by
-  cases h : V (x,w)
-  · simp [verifierRow,h]
-  · constructor
-    · intro hz
-      have hh := congrFun hz (0 : Fin 1)
-      simp [verifierRow,h] at hh
-    · simp [h]
+  constructor
+  · intro hz
+    cases h : V (x,w)
+    · rfl
+    · have hh := congrFun hz (0 : Fin 1)
+      change (if V (x,w) then (1 : ZMod 2) else 0) = 0 at hh
+      rw [h] at hh
+      simp at hh
+  · intro h
+    funext i
+    change (if V (x,w) then (1 : ZMod 2) else 0) = 0
+    rw [h]
+    rfl
 
 theorem zero_span_iff_no_witness (V : PolyTimeFun (α × BitStr) Bool) (x : α) :
     fullSpan (verifierRow V x) = ⊥ ↔ ¬ WP45.HasWitness V x := by
@@ -127,7 +136,7 @@ theorem complete_samples_contains_witness (V : PolyTimeFun (α × BitStr) Bool)
     (hv : WP45.HasWitness V x) :
     ∃ w ∈ ws, V (x,w) = true := by
   by_contra h
-  push_neg at h
+  push Not at h
   have hz : sampledSpan (verifierRow V x) {w | w ∈ ws} = ⊥ := by
     rw [sampledSpan,Submodule.span_eq_bot]
     rintro y ⟨w,hw,rfl⟩
@@ -173,7 +182,11 @@ theorem witness_singleton_complete (V : PolyTimeFun (α × BitStr) Bool)
   rintro y ⟨a,_,rfl⟩
   by_cases ha : V (x,a) = true
   · have hw := h ⟨a,ha⟩
-    have he : verifierRow V x a = verifierRow V x w := by simp [verifierRow,ha,hw]
+    have he : verifierRow V x a = verifierRow V x w := by
+      funext i
+      change (if V (x,a) then (1 : ZMod 2) else 0) =
+        (if V (x,w) then (1 : ZMod 2) else 0)
+      rw [ha,hw]
     rw [he]
     exact Submodule.subset_span ⟨w,by simp,rfl⟩
   · have hz : V (x,a) = false := by cases hh : V (x,a) <;> simp_all
