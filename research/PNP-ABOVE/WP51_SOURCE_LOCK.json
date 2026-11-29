@@ -4,9 +4,9 @@
   ],
   "modules": {
     "WP51Demand.lean": {
-      "git_blob": "4d8472e54df107a7a344b9aa13da8dba61a9f480",
+      "git_blob": "dac05aedcece115b8767ddfd00ebcf4ba1fbd440",
       "path": "research/PNP-ABOVE/WP51_Demand.lean",
-      "sha256": "2aa9ca0c4d509980776eac170553f1a51bc27c3a9a244995b2040a8d478252a0",
+      "sha256": "8d35506a0d728f35b183ad66a2fcd4e07cfdde890ba62e814b98f89e33bdd6e6",
       "theorems": [
         "elimination_ceiling",
         "residual_conservation",
@@ -18,7 +18,11 @@
         "random_sparse_success",
         "exposed_unique",
         "exposed_polynomial",
-        "bit_challenge_demand"
+        "bit_challenge_demand",
+        "scan_depth",
+        "scan_sparse",
+        "scan_correct",
+        "exact_singleton_depth"
       ]
     }
   },
@@ -57,5 +61,5 @@
   ],
   "protected_parent": "8bc6e3b9038582b6766278c75248be74ecfb08c0",
   "schema": "PNP-ABOVE-WP51-SOURCE-LOCK/1",
-  "theorem_count": 11
+  "theorem_count": 15
 }

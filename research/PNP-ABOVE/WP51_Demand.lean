@@ -157,4 +157,47 @@ theorem bit_challenge_demand (n : Nat) (T : ProbeTree BitStr)
   rw [WP49.challenge_count _ (fun a b h => h),Nat.one_mul] at hc
   exact hc
 
+/-- The singleton-probe lower bound is attained by a chain of guesses
+with the final remaining point as the default. -/
+def scan (g : α) : List α → ProbeTree α
+  | [] => .stop g
+  | x :: xs => .probe {x} (.stop x) (scan g xs)
+
+theorem scan_depth (g : α) (xs : List α) : (scan g xs).depth = xs.length := by
+  induction xs with
+  | nil => rfl
+  | cons x xs ih => simp [scan,ProbeTree.depth,ih,Nat.add_comm]
+
+theorem scan_sparse (g : α) (xs : List α) : (scan g xs).sparse 1 := by
+  induction xs with
+  | nil => trivial
+  | cons x xs ih => simp [scan,ProbeTree.sparse,ih]
+
+theorem scan_correct (g x : α) (xs : List α) (h : x = g ∨ x ∈ xs) :
+    (scan g xs).answer x = x := by
+  induction xs with
+  | nil =>
+    have hx : x = g := by simpa using h
+    exact hx.symm
+  | cons a xs ih =>
+    by_cases he : x = a
+    · simp [scan,ProbeTree.answer,he]
+    · have hh : x = g ∨ x ∈ xs := by simpa [he] using h
+      simpa [scan,ProbeTree.answer,he] using ih hh
+
+theorem exact_singleton_depth (E : Finset α) (g : α) (hg : g ∈ E) :
+    ∃ T : ProbeTree α, T.sparse 1 ∧ T.depth+1 = E.card ∧
+      ∀ x ∈ E, T.answer x = x := by
+  let xs := (E.erase g).toList
+  refine ⟨scan g xs,scan_sparse _ _,?_,?_⟩
+  · rw [scan_depth]
+    simp [xs,Finset.card_erase_of_mem hg]
+    have h := Finset.card_pos.mpr ⟨g,hg⟩
+    omega
+  · intro x hx
+    apply scan_correct
+    by_cases he : x = g
+    · exact Or.inl he
+    · exact Or.inr (by simp [xs,he,hx])
+
 end PNPAbove.WP51
