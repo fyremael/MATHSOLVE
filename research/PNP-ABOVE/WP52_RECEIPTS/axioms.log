@@ -1,0 +1,11 @@
+SSD_WORKSPACE=/mnt/gcl-lean-work/workspaces/pnp-mipre-5926bdff-wp47 TOOLCHAIN=/mnt/gcl-lean-ssd/toolchains/leanprover--lean4---v4.35.0-rc3
+'PNPAbove.WP52.pack_length' depends on axioms: [propext, Quot.sound]
+'PNPAbove.WP52.unpack_pack' depends on axioms: [propext, Quot.sound]
+'PNPAbove.WP52.pack_nonzero' depends on axioms: [propext]
+'PNPAbove.WP52.bounded_states_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP52.binary_family_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP52.response_state_injective' does not depend on any axioms
+'PNPAbove.WP52.acquisition_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP52.acquisition_with_transcript' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP52.native_acquisition_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP52.source_information_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,65 @@
+{
+  "module_order": [
+    "WP52Acquisition.lean"
+  ],
+  "modules": {
+    "WP52Acquisition.lean": {
+      "git_blob": "38ca3b24efc82cc3c857383bb522536884ebf0a5",
+      "path": "research/PNP-ABOVE/WP52_Acquisition.lean",
+      "sha256": "f857fc4f087a37099d76cfae3b8c79258e2aa6a970e86c0957ab456f7101e98f",
+      "theorems": [
+        "pack_length",
+        "unpack_pack",
+        "pack_nonzero",
+        "bounded_states_count",
+        "binary_family_bound",
+        "response_state_injective",
+        "acquisition_bits",
+        "acquisition_with_transcript",
+        "native_acquisition_time",
+        "source_information_ceiling"
+      ]
+    }
+  },
+  "original_upstream": "vidick/MIPRE-formalization@5926bdff5db621f44682a101007ef2fe3ae8d970",
+  "predecessors": [
+    {
+      "merge": "e24feab62c7b86851b1d1ed157c40b2292494359",
+      "path": "research/PNP-ABOVE/WP45_SOURCE_LOCK.json",
+      "sha256": "f55ea2c6805249712d94b00e5402607e9e7f41ac33449854ca565da05fa5ef74"
+    },
+    {
+      "merge": "e43add65649526c75f588e7d33568a0a8c6acf4b",
+      "path": "research/PNP-ABOVE/WP46_SOURCE_LOCK.json",
+      "sha256": "c95675c5bb5a9dc4b646419f68a79eac1c5c26feef920431c1d42decc2916c4d"
+    },
+    {
+      "merge": "a1e703d09197f6f369b144bbff75a1d881540b66",
+      "path": "research/PNP-ABOVE/WP47_SOURCE_LOCK.json",
+      "sha256": "a537f8c42e54d0f40a7c5c1362ef2e7245059ac74ca67e6ae945e10f8519022b"
+    },
+    {
+      "merge": "2c27d8e1e839150944cb44b9d0736317c36c99f4",
+      "path": "research/PNP-ABOVE/WP48_SOURCE_LOCK.json",
+      "sha256": "c9e0007da9a5ad379cce7bff7ecc97f4884ba9f3f30ae6665151429ca51d5ac2"
+    },
+    {
+      "merge": "556d5c54247af8feb0033dd8f450a63072ab0f7e",
+      "path": "research/PNP-ABOVE/WP49_SOURCE_LOCK.json",
+      "sha256": "0eeee742e4e652460ec83c85f2198934b292d145817291b7ee594e8345a6e345"
+    },
+    {
+      "merge": "8bc6e3b9038582b6766278c75248be74ecfb08c0",
+      "path": "research/PNP-ABOVE/WP50_SOURCE_LOCK.json",
+      "sha256": "c84a78c5310eed617c7241ea7d76293ef46e546cfd204b741905fd4bd1d46c9b"
+    },
+    {
+      "merge": "2d311a0368391351dcf93c54d7c5f2367dc6cd9d",
+      "path": "research/PNP-ABOVE/WP51_SOURCE_LOCK.json",
+      "sha256": "6b2ddf752ac3eba5ad5a2d9d97de752d435dd74a4d68ba3b25cf3cd3b2bf538d"
+    }
+  ],
+  "protected_parent": "422dd2dc3d86c8e9e97868ecc39b35a325088ef7",
+  "schema": "PNP-ABOVE-WP52-SOURCE-LOCK/1",
+  "theorem_count": 10
+}
