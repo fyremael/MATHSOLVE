@@ -117,3 +117,14 @@ instances test correctness and avoid explicit expansion, not a
 performance or hardness benchmark. Exact native Lean replay on the
 managed SSD uses all ten source-locked protected predecessor modules;
 the pinned upstream compiled library cache is retained.
+
+Exact replay candidate 916dee4f6fb648b4128719f086bc037425d05f11.
+All fourteen theorem declarations and standard-axiom audit passed.
+Ten protected predecessors freshly rebuilt. Twelve stages took 71.688
+seconds, with 34 major faults and 3152 filesystem input blocks. WP53
+and audit took 10.014 seconds. Earlier concrete field inference timed
+out; generic field proof and explicit field import resolved it. Two
+unused-section-variable linter warnings remain. Author-side 282 SAT
+calls passed. No independent attestation, HDD compilation, or
+unrestricted lower bound. Raw receipts retained. Protected admission
+is a separate gate.
