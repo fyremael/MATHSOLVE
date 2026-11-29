@@ -53,6 +53,22 @@ def validate() -> list[str]:
         errors.append("reservation return protocol drift")
     if reservation.get("execute_before_reservation_confirmation") is not False:
         errors.append("reservation mode permits execution before confirmation")
+    expected_staging = {
+        "banner": "STAGED ONLY; NOT CLAIMABLE",
+        "registry_path": ".gcl/worker_queue/JOBS.json",
+        "registry_ref": "main",
+        "match": ["issue_number", "dispatch_id"],
+        "require_unique_match": True,
+        "require_self_claimable": True,
+        "require_open_available_issue": True,
+        "preserve_issue_body": True,
+        "permits": "reservation_request_only",
+        "controller_grant_required": True,
+        "missing_or_mismatched": "fail_closed",
+    }
+    if reservation.get("historical_staging") != expected_staging:
+        errors.append("historical staging admission precedence drift")
+
     if reservation.get("forbidden_label") != DIRECT_LABEL:
         errors.append("reservation/direct pickup boundary label drift")
 
@@ -112,6 +128,10 @@ def validate() -> list[str]:
         "authenticated GitHub identity",
         "stop and report a queue-integrity blocker",
         "do not default an unknown job to `/claim`",
+        "STAGED ONLY; NOT CLAIMABLE",
+        "self_claimable: true",
+        "Do not edit the original issue body",
+        "its actual grant is required",
     ):
         if needle not in workers:
             errors.append(f"WORKERS.md missing {needle!r}")
@@ -123,6 +143,10 @@ def validate() -> list[str]:
     for needle in (
         "Reservation-controlled mode",
         "Direct-editorial mode",
+        "STAGED ONLY; NOT CLAIMABLE",
+        "self_claimable: true",
+        "Preserve the issue body and its intake hash",
+        "actual controller grant remains mandatory",
         "gcl-pickup:direct-editorial",
         "Do not post",
         "/claim",
