@@ -22,6 +22,19 @@
     "reservation_controlled": {
       "selector": "configured repository pickup mode reservation_controlled",
       "forbidden_label": "gcl-pickup:direct-editorial",
+      "historical_staging": {
+        "banner": "STAGED ONLY; NOT CLAIMABLE",
+        "registry_path": ".gcl/worker_queue/JOBS.json",
+        "registry_ref": "main",
+        "match": ["issue_number", "dispatch_id"],
+        "require_unique_match": true,
+        "require_self_claimable": true,
+        "require_open_available_issue": true,
+        "preserve_issue_body": true,
+        "permits": "reservation_request_only",
+        "controller_grant_required": true,
+        "missing_or_mismatched": "fail_closed"
+      },
       "claim_command": "/claim",
       "release_command": "/release",
       "controller_response_protocol": "GCL-WORKER-RESERVATION/1",

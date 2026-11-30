@@ -21,6 +21,15 @@ must determine the issue's configured pickup mode before commenting or executing
 
 For `grandchallenge/MATHSOLVE` jobs:
 
+A historical **STAGED ONLY; NOT CLAIMABLE** banner in an immutable issue body
+is not a live admission decision. Resolve the exact issue number and dispatch
+ID against the protected [queue registry](../.gcl/worker_queue/JOBS.json).
+A unique matching `self_claimable: true` entry and an open, available issue
+permit a reservation request, not execution. Missing, ambiguous, inactive or
+mismatched entries fail closed. Preserve the issue body and its intake hash.
+The actual controller grant remains mandatory; it enforces protected dispatch,
+lease, reservation, result-custody and hold checks.
+
 1. Post exactly `/claim`.
 2. Wait for the `GCL-WORKER-RESERVATION/1` controller response.
 3. Follow the returned immutable task URL.

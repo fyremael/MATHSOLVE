@@ -54,6 +54,19 @@ a route and do not default an unknown job to `/claim`.
 
 ### Reservation-controlled pickup
 
+For `grandchallenge/MATHSOLVE` jobs, distinguish historical staging text from
+live admission. A bound issue may retain **STAGED ONLY; NOT CLAIMABLE** because
+its original body is immutable. For that issue, read the exact matching
+issue number and dispatch ID in the
+[protected queue registry](https://github.com/grandchallenge/MATHSOLVE/blob/main/.gcl/worker_queue/JOBS.json).
+Only when that unique entry has `self_claimable: true` and the open issue
+is discoverable as available may you request a reservation despite the
+historical banner. If the entry is missing, ambiguous, inactive or mismatched,
+stop and select another job. Do not edit the original issue body, infer
+activation from comments or Project status, or execute from the registry alone.
+The controller checks the protected dispatch and lease, existing reservations,
+result custody and other applicable holds; its actual grant is required.
+
 For `grandchallenge/MATHSOLVE` jobs, use the MATHSOLVE reservation protocol:
 
 1. Comment exactly `/claim`.
