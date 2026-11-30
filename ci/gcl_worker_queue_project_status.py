@@ -274,6 +274,25 @@ def project_items() -> list[dict]:
     return items
 
 
+def live_status_options(binding):
+    field_id = binding["project_status_field"]["field_id"]
+    rows = json.loads(gh(["project", "field-list", str(PROJECT_NUMBER),
+                         "--owner", ORG, "--format", "json", "--limit", "100"]))["fields"]
+    matches = [r for r in rows if r.get("name") == "Status"]
+    if len(matches) != 1 or matches[0].get("id") != field_id:
+        raise ValueError("Project Status field identity drift")
+    options = matches[0]["options"]
+    result = {}
+    for name in ("Todo", "In Progress", "Done"):
+        ids = [r.get("id") for r in options if r.get("name") == name]
+        if len(ids) != 1 or not ids[0]:
+            raise ValueError("missing or ambiguous Status option: " + name)
+        result[name] = ids[0]
+    if len(set(result.values())) != 3:
+        raise ValueError("duplicate Status option identity")
+    return result
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument(
@@ -343,6 +362,8 @@ def main() -> int:
     print("STATUS_UPDATES", len(changes), flush=True)
 
     if args.apply:
+        binding = json.loads(PROJECT_BINDING.read_text(encoding="utf-8"))
+        live_options = live_status_options(binding)
         for index, item in enumerate(changes, 1):
             # Reject concurrent lifecycle or pickup changes; never replay a stale plan.
             current_item = {
@@ -368,7 +389,7 @@ def main() -> int:
             project_id = str((binding.get("project") or {}).get("id") or "")
             status_binding = binding.get("project_status_field") or {}
             field_id = str(status_binding.get("field_id") or "")
-            option_id = str((status_binding.get("options") or {}).get(item["to_status"]) or "")
+            option_id = live_options[item["to_status"]]
             if not project_id or not field_id or not option_id:
                 raise RuntimeError("Project Status mutation binding is incomplete")
 
