@@ -1,0 +1,13 @@
+{"elapsed_seconds": 5.782, "exit_code": 0, "fs_input_blocks": 1048, "log": "WP45TotalClock.lean.log", "major_faults": 19, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 5.33, "exit_code": 0, "fs_input_blocks": 504, "log": "WP45Enumeration.lean.log", "major_faults": 9, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 5.982, "exit_code": 0, "fs_input_blocks": 2608, "log": "WP45Selector.lean.log", "major_faults": 32, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 5.78, "exit_code": 0, "fs_input_blocks": 1352, "log": "WP46Batch.lean.log", "major_faults": 29, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 5.782, "exit_code": 0, "fs_input_blocks": 6744, "log": "WP47Interface.lean.log", "major_faults": 82, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 5.58, "exit_code": 0, "fs_input_blocks": 0, "log": "WP48Compatibility.lean.log", "major_faults": 0, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 5.33, "exit_code": 0, "fs_input_blocks": 856, "log": "WP49Average.lean.log", "major_faults": 14, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 6.783, "exit_code": 0, "fs_input_blocks": 4552, "log": "WP50Marked.lean.log", "major_faults": 49, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 5.132, "exit_code": 0, "fs_input_blocks": 9496, "log": "WP51Demand.lean.log", "major_faults": 64, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 5.179, "exit_code": 0, "fs_input_blocks": 48, "log": "WP52Acquisition.lean.log", "major_faults": 3, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 5.129, "exit_code": 0, "fs_input_blocks": 2392, "log": "WP53Basis.lean.log", "major_faults": 31, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 5.182, "exit_code": 0, "fs_input_blocks": 0, "log": "WP54Necessity.lean.log", "major_faults": 0, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 4.928, "exit_code": 0, "fs_input_blocks": 168, "log": "axioms.log", "major_faults": 1, "outcome": "passed", "timeout_seconds": 330}
