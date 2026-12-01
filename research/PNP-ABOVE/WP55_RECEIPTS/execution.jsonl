@@ -1,0 +1,14 @@
+{"elapsed_seconds": 5.581, "exit_code": 0, "fs_input_blocks": 0, "log": "WP45TotalClock.lean.log", "major_faults": 0, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 5.287, "exit_code": 0, "fs_input_blocks": 0, "log": "WP45Enumeration.lean.log", "major_faults": 0, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 6.284, "exit_code": 0, "fs_input_blocks": 0, "log": "WP45Selector.lean.log", "major_faults": 0, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 6.839, "exit_code": 0, "fs_input_blocks": 0, "log": "WP46Batch.lean.log", "major_faults": 0, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 6.244, "exit_code": 0, "fs_input_blocks": 0, "log": "WP47Interface.lean.log", "major_faults": 0, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 5.686, "exit_code": 0, "fs_input_blocks": 400, "log": "WP48Compatibility.lean.log", "major_faults": 0, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 6.444, "exit_code": 0, "fs_input_blocks": 0, "log": "WP49Average.lean.log", "major_faults": 0, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 6.734, "exit_code": 0, "fs_input_blocks": 0, "log": "WP50Marked.lean.log", "major_faults": 0, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 5.933, "exit_code": 0, "fs_input_blocks": 0, "log": "WP51Demand.lean.log", "major_faults": 0, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 5.833, "exit_code": 0, "fs_input_blocks": 24, "log": "WP52Acquisition.lean.log", "major_faults": 2, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 5.934, "exit_code": 0, "fs_input_blocks": 0, "log": "WP53Basis.lean.log", "major_faults": 0, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 5.532, "exit_code": 0, "fs_input_blocks": 32, "log": "WP54Necessity.lean.log", "major_faults": 1, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 5.982, "exit_code": 0, "fs_input_blocks": 8, "log": "WP55Diagonal.lean.log", "major_faults": 0, "outcome": "passed", "timeout_seconds": 330}
+{"elapsed_seconds": 5.382, "exit_code": 0, "fs_input_blocks": 0, "log": "axioms.log", "major_faults": 0, "outcome": "passed", "timeout_seconds": 330}

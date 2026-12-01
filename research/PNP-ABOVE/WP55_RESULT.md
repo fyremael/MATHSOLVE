@@ -111,3 +111,13 @@ source-locked protected predecessor modules WP45–54. Existing pinned
 upstream compiled libraries are reused. No independent attestation
 or certification, and no empirical benchmark of the universal
 interpreter's runtime.
+
+Exact replay candidate f94f6b67ac7217159a645329429336f57e4b5381.
+All 19 declarations and standard-axiom audit passed. Twelve locked
+predecessor modules freshly rebuilt. Fourteen stages took 83.695
+seconds, 3 major faults, 464 filesystem input blocks; WP55 plus audit
+took 11.364 seconds. Initial replay failed two local elaboration
+steps, corrected in the final candidate; density and compact-input
+lemmas added. Three harmless linter warnings remain. No new empirical
+interpreter benchmark or independent certification. No HDD compilation.
+Protected admission is a separate gate.
