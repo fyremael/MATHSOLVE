@@ -4,9 +4,9 @@
   ],
   "modules": {
     "WP55Diagonal.lean": {
-      "git_blob": "3418b2f5d22c1043c5b2d19efcf81544eb5194e1",
+      "git_blob": "c34c112398ba618b0a5155b585ce7e5255733881",
       "path": "research/PNP-ABOVE/WP55_DiagonalAcquisition.lean",
-      "sha256": "bb129eaea8b813a3848005f80aab5ed1c89f8cf1518b57dd9a2ac5ad7620c63d",
+      "sha256": "bfbd4000ee54ac296682b52765b60dac905ce6785f8a1c622d97226ce2297777",
       "theorems": [
         "attempted_count",
         "boolOr_growth",
@@ -21,7 +21,12 @@
         "acquisition_calibration",
         "succinct_escape_boundary",
         "padded_polynomial_bound",
-        "padded_has_solver"
+        "padded_has_solver",
+        "shortAccepted_iff",
+        "shortAccepted_count",
+        "dense_escape",
+        "compact_escape_exists",
+        "compact_verifier_boundary"
       ]
     }
   },
@@ -80,5 +85,5 @@
   ],
   "protected_parent": "180915fa06f17b0e890f75c8085c940db53c022a",
   "schema": "PNP-ABOVE-WP55-SOURCE-LOCK/1",
-  "theorem_count": 14
+  "theorem_count": 19
 }

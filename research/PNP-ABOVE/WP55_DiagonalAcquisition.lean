@@ -17,7 +17,9 @@ noncomputable def boolOr : PolyTimeFun (Bool × Bool) Bool :=
 
 theorem boolOr_growth (a b : Bool) :
     esize (boolOr (a,b)) ≤ esize a + (C 3 : Polynomial Nat).eval (esize b) := by
-  cases a <;> cases b <;> decide
+  rw [Polynomial.eval_C]
+  have hb : esize (boolOr (a,b)) ≤ 3 := Data.size_ofBool _
+  omega
 
 noncomputable def anyTrue : PolyTimeFun (List Bool) Bool :=
   (foldlAdd boolOr (C 3) boolOr_growth).comp
@@ -130,7 +132,7 @@ theorem padded_polynomial_bound :
         Nat.mul_le_mul_left _ (Nat.pow_le_pow_left (binary_power_le _) 4)
       _ = _ := by ring
   have hsmall : Nat.size (2*u.length) ≤ 2*u.length :=
-    Nat.size_le.mpr (Nat.lt_two_pow_self _)
+    Nat.size_le.mpr Nat.lt_two_pow_self
   have hu : u.length ≤ esize u := length_le_esize_list u
   have hcode : esize (Prog.const (encode w)) = esize w+14 := by
     change (Prog.const (encode w)).toData.size = esize w+14
@@ -149,5 +151,75 @@ theorem padded_polynomial_bound :
 theorem padded_has_solver :
     ∃ S : PolyTimeFun Unary BitStr, WP45.Solves avoidVerifier S :=
   (WP45.weightedBound_iff_solver_native avoidVerifier).1 padded_polynomial_bound
+
+noncomputable def shortAccepted (u : Unary) (n : Nat) : Finset BitStr :=
+  WP49.challenges (PolyTimeFun.id BitStr) n \ (attempted u).toFinset
+
+theorem shortAccepted_iff (u : Unary) (n : Nat) (w : BitStr) :
+    w ∈ shortAccepted u n ↔
+      w ∈ WP49.challenges (PolyTimeFun.id BitStr) n ∧ avoidVerifier (u,w) = true := by
+  classical
+  simp [shortAccepted,avoid_iff]
+
+theorem shortAccepted_count (u : Unary) (n : Nat) :
+    2^n ≤ (shortAccepted u n).card+2*u.length := by
+  classical
+  have he := WP51.elimination_ceiling
+    (WP49.challenges (PolyTimeFun.id BitStr) n) (attempted u).toFinset
+  rw [WP49.challenge_count _ (fun a b h => h)] at he
+  have hl := List.toFinset_card_le (attempted u)
+  rw [attempted_count] at hl
+  change 2^n ≤ (shortAccepted u n).card+(attempted u).toFinset.card at he
+  omega
+
+theorem dense_escape (u : Unary) :
+    2^(Nat.size (4*u.length)) ≤ 2*(shortAccepted u (Nat.size (4*u.length))).card := by
+  have hc := shortAccepted_count u (Nat.size (4*u.length))
+  have hp := Nat.lt_size_self (4*u.length)
+  omega
+
+/-- The clock runs on the compact input itself, not a padded encoding
+of it. A short escape always exists, independent of verifier efficiency. -/
+theorem compact_escape_exists (B : Nat) :
+    ∃ w : BitStr, w.length = Nat.size (2*B) ∧
+      w ∉ WP45.attemptsP selfClockedUniversal (unary B,B) := by
+  classical
+  let xs := WP45.attemptsP selfClockedUniversal (unary B,B)
+  have hlen : xs.length = 2*B := by
+    change ((WP45.codeListP (unary B)).map
+      (fun d => WP45.rawAttempt selfClockedUniversal (d,unary B,B))).length = _
+    rw [List.length_map,WP45.codeList_count,length_unary]
+  let E := WP49.challenges (PolyTimeFun.id BitStr) (Nat.size (2*B))
+  have hc : E.card = 2^(Nat.size (2*B)) := WP49.challenge_count _ (fun a b h => h) _
+  have hl := List.toFinset_card_le xs
+  have hp := Nat.lt_size_self (2*B)
+  have he : ¬ E ⊆ xs.toFinset := by
+    intro hs
+    have hh := Finset.card_le_card hs
+    omega
+  obtain ⟨w,hw,hm⟩ := Finset.not_subset.mp he
+  exact ⟨w,WP49.challenge_length _ (fun _ => rfl) _ w hw,by simpa using hm⟩
+
+/-- The cofinal premise isolates the elementary growth comparison:
+binary input size grows logarithmically in the numerical budget.
+Efficient exact compact verification is the unproved premise. -/
+theorem compact_verifier_boundary (V : PolyTimeFun (Nat × BitStr) Bool)
+    (correct : ∀ B w, V (B,w) = true ↔
+      w ∉ WP45.attemptsP selfClockedUniversal (unary B,B))
+    (cofinal : ∀ p : Polynomial Nat, ∃ B, p.eval (esize B) ≤ B) :
+    ¬ ∃ S : PolyTimeFun Nat BitStr, WP45.Solves V S := by
+  apply succinct_escape_boundary V
+  intro p
+  obtain ⟨B,hB⟩ := cofinal p
+  obtain ⟨w,_,hw⟩ := compact_escape_exists B
+  refine ⟨B,⟨w,(correct B w).2 hw⟩,?_⟩
+  rintro ⟨c,v,t,_,hr,hv,hcost⟩
+  have hb := hcost.trans hB
+  have hp : 0 < 2^(esize c) := by positivity
+  have hc := (Nat.le_mul_of_pos_right (2^(esize c)) (by omega : 0 < t+1)).trans hb
+  have ht := (Nat.le_mul_of_pos_left (t+1) hp).trans hb
+  exact (correct B v).1 hv
+    (WP45.attempts_contains selfClockedUniversal c (unary B) B v t hr
+      (by simpa using hc) (by simp; omega))
 
 end PNPAbove.WP55
