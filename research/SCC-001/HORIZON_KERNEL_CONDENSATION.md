@@ -1,0 +1,54 @@
+# SCC-001: horizon-uniform kernel condensation and sparse-observation obstruction
+
+Status: exploratory author-derived propositions and exact finite regression, not independent adjudication, Lean certification or novelty claim. Continues FULL_SUPPORT_MEASUREMENT_BARRIER.md (#1381, protected 8214ad1e29215ec4989c5f840f4e01299ee108bd). Boolean functions of n>=2 inputs, one output, unrestricted AND reuse, free affine operations. The objective is to bound the reachable kernel intersection rather than its ambient dimension.
+
+## 1. Uniform reachable-kernel bound
+
+Let B=F2^(F2^n), V0 the affine input space, Q=B/V0, D=dim Q=2^n-n-1. A nonredundant history of l gates reaches a subspace V_l containing V0 with dim(V_l/V0)=l. For 1<=t<=D and 0<eps<1 set
+    m=t+ceil((2n+t+3)/eps).
+There exists a linear map L:Q->F2^m such that for every nonredundant history of l<=t gates,
+    dim((V_l/V0) intersect ker L)<=floor(eps*l).
+The composition lambda:B->Q->F2^m annihilates V0, and on all such states its rank is at least ceil((1-eps)*l). If m>=D use the identity on Q followed by zero padding (zero kernel). The useful proper regime is m<D.
+
+Proof: the number of distinct l-gate reachable states is at most 2^C_l, with C_l=l*(2n+l+1). At step j starting at j=0 the feature dimension is n+1+j, and there are at most 2^(2(n+1+j)) ordered operand pairs. Multiplying the bounds gives C_l. This overcounts histories and does not require an actual enumeration. For one reachable l-dimensional subspace W of Q put h=floor(eps*l)+1. The number of h-dimensional subspaces of W is at most 2^(l*h), by counting ordered spanning tuples. For a uniform random linear map L, the probability that it annihilates any fixed h-dimensional subspace is 2^(-m*h), since its values on an independent basis are independent uniform output vectors. Hence the chance that the kernel intersects W in dimension >=h is at most 2^(-(m-l)*h). Union over all states of length l yields failure probability at most
+    2^(C_l-(m-l)*h) <= 2^(-2l),
+because h>eps*l and m-l>=(2n+t+3)/eps. The sum over 1<=l<=t is at most 1/3, and in particular below one. This proves the claim, with probability at least 2/3 for a uniform random map. The state of length zero is automatic. Redundant gates may be discarded since they do not change the state; the conclusion is about nonredundant acquisitions, not elapsed gate count.
+
+At eps=1/2 we have m=4n+3t+6. The measurement is chosen independently of the target. Despite the exponentially large ambient kernel, its intersection with every short reachable feature space has bounded relative dimension. No support or atom-detection assumption is used. Conversely m>=ceil((1-eps)*t) is necessary, since a t-dimensional reachable prefix exists: compute monomials in increasing degree, one gate per nonaffine monomial, and stop at t. Thus the dependence on t is optimal up to constants for fixed eps when t>=n, in the nontrivial regime.
+
+## 2. Simultaneous target-relative faithfulness
+
+For any target f define lambda_f to be lambda followed by quotienting its output space by span(lambda(f)). This removes at most one measured dimension, and annihilates both f and V0. It is the evaluation of a dual measurement A_f (up to unused output coordinates). On every l<=t reachable state,
+    dim lambda_f(V_l)>=max(0,ceil((1-eps)*l)-1).
+For a nonaffine target with ordinary multiplicative complexity s, every successful history contains a nonredundant prefix of length min(s,t), and measured rank cannot decrease. Hence
+    max(0,ceil((1-eps)*min(s,t))-1) <= delta_A_f(V0,f)
+    <= min(s-1,rank(lambda_f)).
+The upper bound is the terminal-gate lemma of JOINT_COMPATIBILITY_DEFECT.md: on a nonredundant first-completion history the final gate has the same syndrome as an already available feature. The lower bound holds for the minimum leakage over all successful continuations, even arbitrarily long ones. Affine targets have zero demand. One common L works for every target, with the one-dimensional quotient depending on the target. A target already annihilated by lambda needs no quotient, and the lower bound then improves to ceil((1-eps)*min(s,t)). These are faithfulness bounds relative to ordinary complexity, not independent estimates of s for a named target.
+
+## 3. Polynomial-size randomized description
+
+The uniform matrix of section 1 requires m*D random bits. It can be replaced by a two-stage random construction of polynomial description length in n,t for fixed eps. This does not make it efficiently evaluable on a succinct circuit.
+
+For a coset of Q take its unique ANF representative with constant and linear coefficients removed. Encode it as a polynomial P(Z)=sum_(|I|>=2) c_I Z^(sum_(i in I)2^i), indexing i=0,...,n-1. This is a binary linear embedding into polynomials of degree <=2^n-1. Let
+    M=C_t+t+n+ceil(log2(t+1))+3.
+Choose a uniform a in the finite field F_(2^M) and use the binary linear evaluation J(v)=P_v(a). A nonzero polynomial has at most 2^n-1 roots, so probability J(v)=0 is <2^(n-M). Every l<=t reachable state has <=2^l cosets; counting all states gives fewer than (t+1)*2^(C_t+t) candidate nonzero vectors. Thus with probability at least 7/8 the evaluation is injective on every such state. This counts reachable vectors, not all of Q. The finite field may be specified by a monic irreducible binary polynomial of degree M, which exists; no deterministic polynomial-time choice of a good evaluation point is asserted.
+
+Conditional on such an evaluation, a uniform binary m-by-M matrix applied to J has the same independent-values property on each independent basis of each reachable subspace. The argument of section 1 gives conditional success probability >=2/3. Combined success probability >=7/12. The field representation, evaluation point and matrix require O(M+m*M) bits, polynomial in n,t,1/eps. If M>D or m>=D, one may instead use an explicit coordinate representation or the identity as appropriate. A sampled construction is not automatically certified good: checking its simultaneous property may be expensive. In particular ANF evaluation at a field point is not an algebra homomorphism on the Boolean function algebra; replacing input bits by field elements in an AND/XOR circuit without Boolean reduction would not compute it.
+
+## 4. Sparse-observation obstruction
+
+The uniform property above requires measurements with sufficiently broad collective support. Let a linear measurement lambda annihilate V0, and let P be the union of the truth-table supports of its coordinate functionals. Write q=|P|. Fix 2<=t<=n-1 and put r=t-floor(eps*t)+1, so 2<=r<=t+1<=n. If q<2^r, then some assignment to the first r input coordinates is absent from P. Let e be its indicator, a product of r affine literals.
+
+Compute e in r-1 nonredundant AND gates by successively multiplying these literals. Then compute e*x_j for t-(r-1) distinct remaining coordinates. There are enough remaining coordinates because t<=n-1. All t acquisitions are independent modulo V0: their highest-degree monomials have distinct supports, with degrees increasing along the chain and then distinct one-variable extensions of the final chain support. The indicator e and all its extensions vanish on P, so their measured rank is zero. This history has at most r-2 independent measured directions, and at least t-r+2=floor(eps*t)+1 kernel directions. It violates the uniform property of section 1.
+
+Consequently any such horizon condenser must have collective support at least 2^(t-floor(eps*t)+1) for 2<=t<=n-1. At half loss and t=n-1 this is exponential in n. This covers ordinary point observations, their linear combinations, and sparse parity measurements with union support below the stated bound, regardless of their number. It does not contradict the dense algebraic existence construction. Even a measurement with few output coordinates may need exponentially extensive truth-table access if implemented as direct sparse observation.
+
+## 5. Exact finite replay
+
+Run python3 research/SCC-001/horizon_kernel_condensation_replay.py. Seed 120126. Exhausts all 4,096 three-by-four binary matrices on the three-input quotient against the 59-state exact reachable-state graph; 1,344 preserve at least half the acquired dimensions at every state. These are genuine compressed maps (three outputs versus four quotient dimensions), below the conservative general sufficient bound. For twelve valid maps checks the exact minimum target-relative leakage of all fifteen nonaffine target cosets by dynamic programming over the actual state graph (180 comparisons), and 10,620 target-state rank checks after target quotient. Verifies four exact fixed-subspace annihilation probability counts by matrix enumeration. On eight inputs and horizon three constructs a verified irreducible field modulus of degree 76, a sampled ANF fingerprint and a 47-row rank-47 compression of the 247-dimensional quotient. Independently checks the composed truth-table measurement against the two-stage map, fingerprint injectivity and the half-loss inequality on 160 actual three-gate histories (480 prefix checks). These larger checks are sampled, not an exhaustive certification of the particular matrix on every history. Tests 189 sparse-observation witnesses on three through eight inputs for loss fractions 1/3, 1/2 and 2/3, with 693 actual nonredundant gates and 538 hidden directions; measurements include the entire annihilator of affine restrictions supported on the selected observations. All passed, initial capture e64ac30f862a49d18476ae0a47b2a508. Finite author-side evidence only, not independent attestation or proof by enumeration.
+
+## 6. Research consequence and limitation
+
+There are two distinct ways to quantify hidden acquisition. The previous ambient bound charges the entire dimension of the kernel, including inaccessible directions. Here a horizon-uniform measurement provably controls the intersection with every actually reachable prefix by a fixed fraction of its gate count. For a single target this yields a noncircular *capacity* comparison with its unknown minimum complexity, valid also for long low-leakage completions; it does not independently establish a large target demand. For example, choosing t beyond a polynomial budget and an independently established large transversal demand would certify a lower bound, but the independent demand estimate is still missing. The polynomial-description randomized construction is an existence argument, not a polynomial-time evaluator for arbitrary Boolean circuits or a certified explicit target-specific condenser. A deterministic construction with an independently evaluable target obstruction remains open.
+
+Boundary: HORIZON_UNIFORM_REACHABLE_KERNEL_CONTROL__TARGET_RELATIVE_FAITHFULNESS__SPARSE_OBSERVATION_EXPONENTIAL_SUPPORT_BARRIER__EXPLICIT_DEMAND_OPEN.
