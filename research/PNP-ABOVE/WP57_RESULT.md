@@ -144,3 +144,10 @@ The exact replay rebuilds fourteen protected predecessors with
 the pinned upstream compiled libraries retained on managed SSD.
 Development corrected local clock unfolding, namespace and
 size-bound proof steps before the final locked candidate.
+
+Exact replay candidate 66a9f3daa7a6e9c6930afea9d0240dd4318545e8.
+All 26 theorem declarations and standard-axiom audit passed. Fourteen
+protected predecessor modules freshly rebuilt; 16 stages took 109.318
+seconds, 278 major faults and 20720 filesystem input blocks. WP57 plus
+audit took 13.631 seconds. Raw control log retained. No HDD compilation
+or independent attestation. Protected admission is a separate gate.
