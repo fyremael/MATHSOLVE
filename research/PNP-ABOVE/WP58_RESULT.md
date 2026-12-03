@@ -89,3 +89,17 @@ states and a 128-bit exponentiated counter without expanding that
 counter. Initial development timeout recovered with bounded logged
 run; proof simplification, namespace/size and guard rewrites
 corrected before exact replay.
+
+Exact replay candidate eac3edac25a8ec66f7169133c0a36da05bc3cdbd.
+All 32 theorem declarations and standard-axiom audit passed. Fifteen
+protected predecessor modules freshly rebuilt; 17 stages took 121.660
+seconds, 44 major faults and 2936 filesystem input blocks. WP58 and audit
+took 14.835 seconds. Two unused-simp-argument linter warnings remain.
+Executable controls run against the exact replayed module: 17,576 raw
+configurations, 75 compressed run cases, 375 typed configurations, and
+128-exponent huge-counter charge/guard/termination checks all passed.
+For B=2^128 the unary descriptor uses 131 units and represents
+680564733841876926926749214863536422913 logical tree nodes, without
+expansion in the huge-counter check. Raw check log and source retained.
+No HDD compilation or independent attestation. Protected admission is
+a separate gate.
