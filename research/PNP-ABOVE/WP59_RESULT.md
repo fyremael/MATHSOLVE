@@ -110,3 +110,17 @@ small native machine/packed-clock comparisons and huge-counter
 arithmetic-only certificates; no enormous native trace is run.
 Development fixed local composition/coercion proof steps before
 the locked replay.
+
+Exact replay candidate dc214875ce8c2b3305d7ca4687b6606b29c3e92c.
+All 21 theorem declarations and standard-axiom audit passed. Sixteen
+protected predecessor modules freshly rebuilt; 18 stages took 127.925
+seconds, 283 major faults and 15416 filesystem input blocks. WP59 and audit
+took 13.277 seconds. Local proof-composition errors were resolved; two
+unnecessary-sequencing linter warnings remain. Exact executable controls:
+32 pairs of packed-clock success and insufficient-budget tests, 256 native
+range/charge comparisons with deliberately incorrect certificate checks,
+four arithmetic-only huge ranges with exponents 128,256,512,1024, and
+64 oracle chains of lengths 0 to 63 (2016
+actual changed-edge cases, since sum of range lengths is 2016).
+All passed. Raw check log retained. No independent certification or
+full-run enumeration for huge counters. Protected admission separate.
