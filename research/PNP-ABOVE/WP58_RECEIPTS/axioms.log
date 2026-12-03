@@ -1,0 +1,33 @@
+SSD_WORKSPACE=/mnt/gcl-lean-work/workspaces/pnp-mipre-5926bdff-wp47 TOOLCHAIN=/mnt/gcl-lean-ssd/toolchains/leanprover--lean4---v4.35.0-rc3
+'PNPAbove.WP58.decode_cons' does not depend on any axioms
+'PNPAbove.WP58.decode_nil' does not depend on any axioms
+'PNPAbove.WP58.decode_pack' depends on axioms: [propext]
+'PNPAbove.WP58.repeat_unary' depends on axioms: [propext]
+'PNPAbove.WP58.decode_ofNat' depends on axioms: [propext]
+'PNPAbove.WP58.repeat_size' depends on axioms: [propext, Quot.sound]
+'PNPAbove.WP58.size_exact' depends on axioms: [propext, Quot.sound]
+'PNPAbove.WP58.decode_left' does not depend on any axioms
+'PNPAbove.WP58.decode_right' does not depend on any axioms
+'PNPAbove.WP58.nil_iff' depends on axioms: [propext]
+'PNPAbove.WP58.repeat_spine' depends on axioms: [propext, Quot.sound]
+'PNPAbove.WP58.spine_exact' depends on axioms: [propext, Quot.sound]
+'PNPAbove.WP58.repeat_get' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP58.get_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP58.ev_exact' does not depend on any axioms
+'PNPAbove.WP58.ret_exact' does not depend on any axioms
+'PNPAbove.WP58.stepEv_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP58.stepRet_exact' depends on axioms: [propext, Quot.sound]
+'PNPAbove.WP58.step_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP58.step_cfg_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP58.iterate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP58.charge_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP58.compact_input_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP58.compact_input_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP58.units_pack' depends on axioms: [propext, Quot.sound]
+'PNPAbove.WP58.units_unary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP58.compact_input_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP58.final_exact' depends on axioms: [propext, Quot.sound]
+'PNPAbove.WP58.tick_related' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP58.iterate_related' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP58.initial_related' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP58.compact_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,117 @@
+{
+  "module_order": [
+    "WP58Compressed.lean"
+  ],
+  "modules": {
+    "WP58Compressed.lean": {
+      "git_blob": "71a0fe730b90cfe8479dc663fc0d09ab6b35c9bd",
+      "path": "research/PNP-ABOVE/WP58_Compressed.lean",
+      "sha256": "ef8ce3eaa31e99bbda90eb43a9e4a6e1d417f09de7c5b00914b26b04282ec2ad",
+      "theorems": [
+        "decode_cons",
+        "decode_nil",
+        "decode_pack",
+        "repeat_unary",
+        "decode_ofNat",
+        "repeat_size",
+        "size_exact",
+        "decode_left",
+        "decode_right",
+        "nil_iff",
+        "repeat_spine",
+        "spine_exact",
+        "repeat_get",
+        "get_exact",
+        "ev_exact",
+        "ret_exact",
+        "stepEv_exact",
+        "stepRet_exact",
+        "step_exact",
+        "step_cfg_exact",
+        "iterate_exact",
+        "charge_exact",
+        "compact_input_exact",
+        "compact_input_size",
+        "units_pack",
+        "units_unary",
+        "compact_input_units",
+        "final_exact",
+        "tick_related",
+        "iterate_related",
+        "initial_related",
+        "compact_terminal"
+      ]
+    }
+  },
+  "original_upstream": "vidick/MIPRE-formalization@5926bdff5db621f44682a101007ef2fe3ae8d970",
+  "predecessors": [
+    {
+      "merge": "e24feab62c7b86851b1d1ed157c40b2292494359",
+      "path": "research/PNP-ABOVE/WP45_SOURCE_LOCK.json",
+      "sha256": "f55ea2c6805249712d94b00e5402607e9e7f41ac33449854ca565da05fa5ef74"
+    },
+    {
+      "merge": "e43add65649526c75f588e7d33568a0a8c6acf4b",
+      "path": "research/PNP-ABOVE/WP46_SOURCE_LOCK.json",
+      "sha256": "c95675c5bb5a9dc4b646419f68a79eac1c5c26feef920431c1d42decc2916c4d"
+    },
+    {
+      "merge": "a1e703d09197f6f369b144bbff75a1d881540b66",
+      "path": "research/PNP-ABOVE/WP47_SOURCE_LOCK.json",
+      "sha256": "a537f8c42e54d0f40a7c5c1362ef2e7245059ac74ca67e6ae945e10f8519022b"
+    },
+    {
+      "merge": "2c27d8e1e839150944cb44b9d0736317c36c99f4",
+      "path": "research/PNP-ABOVE/WP48_SOURCE_LOCK.json",
+      "sha256": "c9e0007da9a5ad379cce7bff7ecc97f4884ba9f3f30ae6665151429ca51d5ac2"
+    },
+    {
+      "merge": "556d5c54247af8feb0033dd8f450a63072ab0f7e",
+      "path": "research/PNP-ABOVE/WP49_SOURCE_LOCK.json",
+      "sha256": "0eeee742e4e652460ec83c85f2198934b292d145817291b7ee594e8345a6e345"
+    },
+    {
+      "merge": "8bc6e3b9038582b6766278c75248be74ecfb08c0",
+      "path": "research/PNP-ABOVE/WP50_SOURCE_LOCK.json",
+      "sha256": "c84a78c5310eed617c7241ea7d76293ef46e546cfd204b741905fd4bd1d46c9b"
+    },
+    {
+      "merge": "2d311a0368391351dcf93c54d7c5f2367dc6cd9d",
+      "path": "research/PNP-ABOVE/WP51_SOURCE_LOCK.json",
+      "sha256": "6b2ddf752ac3eba5ad5a2d9d97de752d435dd74a4d68ba3b25cf3cd3b2bf538d"
+    },
+    {
+      "merge": "23cfd297d83c56427948bea6216ba711feed9fcd",
+      "path": "research/PNP-ABOVE/WP52_SOURCE_LOCK.json",
+      "sha256": "b7208d1fa309ed58ac6834d064ba904403c09fe045222def1ad6e3580a3f0386"
+    },
+    {
+      "merge": "d3edf71085711a0258276cf833988986cf3ea44e",
+      "path": "research/PNP-ABOVE/WP53_SOURCE_LOCK.json",
+      "sha256": "f9f2e3b16e0794574505c54cf9ddbe51cae3ae8dcf2769eedf8bbc2d9b022575"
+    },
+    {
+      "merge": "154aad2d89d4f91c755f3da418338ed6941649f8",
+      "path": "research/PNP-ABOVE/WP54_SOURCE_LOCK.json",
+      "sha256": "18a6f721235c9e30633c5b621fafe86ba6b7406c52fea749ad65a07f499967fe"
+    },
+    {
+      "merge": "d26027cdd73d17e1c4498e2ae2716883476a2aec",
+      "path": "research/PNP-ABOVE/WP55_SOURCE_LOCK.json",
+      "sha256": "f21b76ef7a54817e460e2793477c2e7ee983b164e8e083689735d73a34130bcc"
+    },
+    {
+      "merge": "3d989e475c3b248ef9bc0f0f8f5a5f854901310d",
+      "path": "research/PNP-ABOVE/WP56_SOURCE_LOCK.json",
+      "sha256": "30e97b21e155ea27fce456e606f481a820070a161f8156e9ab9067ddccd0bbf8"
+    },
+    {
+      "merge": "9a0a74afe085724700c0b18a7576e7a5a2bfe206",
+      "path": "research/PNP-ABOVE/WP57_SOURCE_LOCK.json",
+      "sha256": "c99aae1cdcd6b720ce03dcf59f3c81f2b648deeb36c1a4aef6070f173d5a7b8c"
+    }
+  ],
+  "protected_parent": "1d109efe223873498b0685c2d08cb5835423a54e",
+  "schema": "PNP-ABOVE-WP58-SOURCE-LOCK/1",
+  "theorem_count": 32
+}
