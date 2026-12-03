@@ -81,10 +81,22 @@ def worker_guidance_only(paths):
     return bool(paths) and set(paths) <= {"AGENTS.md", "WORKERS.md"}
 
 
+# Native YM proof prose is separate from manifest/Cert/dispatch/source inputs.
+# Audited against the existing campaign validator consumers; do not extend this
+# to controller JSON, executable code, arbitrary work_packages or shared files.
+_YM_PROOF = re.compile(r"work_packages/YM_D[0-9]{3}_[A-Z0-9_]+(?:/[A-Z0-9_]+)?\.md")
+
+
+def ym_proof_only(paths):
+    """Only positively identified native Yang–Mills proof Markdown."""
+    return bool(paths) and all(_YM_PROOF.fullmatch(p) for p in paths)
+
+
 def campaign_ledgers_required(paths):
-    # All other and mixed transitions, including manual replay, retain
+    # Unknown, mixed and shared changes, including manual replay, retain
     # campaign-specific evidence. Global worker and integrity gates never skip.
-    return not (isolated_research_only(paths) or worker_guidance_only(paths))
+    return not (isolated_research_only(paths) or worker_guidance_only(paths)
+                or ym_proof_only(paths))
 
 
 def classify(paths, before, after):

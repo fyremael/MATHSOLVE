@@ -2,7 +2,7 @@ import sys
 import unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "ci"))
-from solve_ci_impact import classify, LANES, workflow_impact, native_pnp_only, isolated_research_only, worker_guidance_only, campaign_ledgers_required
+from solve_ci_impact import classify, LANES, workflow_impact, native_pnp_only, isolated_research_only, worker_guidance_only, campaign_ledgers_required, ym_proof_only
 
 class ImpactTests(unittest.TestCase):
     def route(self, paths, old="", new=""):
@@ -63,12 +63,38 @@ class ImpactTests(unittest.TestCase):
         for paths in (["research/PNP-ABOVE/Proof.lean"], ["research/SCC-001/a.py"]):
             self.assertFalse(campaign_ledgers_required(paths))
 
+    def test_ym_native_proof_scope_regression(self):
+        # Actual changed paths from merged PRs #1405 and #1408.
+        marked = "work_packages/YM_D003_MRS_R002_R2P1_C4_MARKED_RESPONSE.md"
+        mixed = "work_packages/YM_D003_MRS_R002_R2P1_C4_MIXED_MARK.md"
+        other = "work_packages/YM_D001_REFERENCE_SCALE_QUOTIENT/01_REFERENCE_SCALE_QUOTIENT.md"
+        for paths in ([marked], [mixed], [marked, mixed], [other]):
+            self.assertTrue(ym_proof_only(paths), paths)
+            self.assertFalse(campaign_ledgers_required(paths), paths)
+            self.assertEqual(self.route(paths), (set(), False))
+        for paths in ([], ["work_packages/UNKNOWN/proof.md"],
+                      ["work_packages/YM_D003_MRS_R002_foo.py"],
+                      ["work_packages/YM_D003_MRS_PROOF_COMPLETENESS_CLOSURE/03_CONTROLLER_STATE.json"],
+                      ["work_packages/YM_D003_MRS_R002_R2P1_C4_MARKED_RESPONSE.md.bak"],
+                      ["campaign_manifests/YM-001.json"], ["cert_handoffs/YM-001.json"],
+                      ["contributions/YM-001/result.md"], ["handoffs/YM-001/README.md"],
+                      ["ci/ym_mrs_github_contribution_intake.py"],
+                      [marked, "ci/solve_ci_impact.py"], [marked, "MathSolve.lean"],
+                      [mixed, "work_packages/OPENAI_TEN_PROOFS_WP00/a.md"],
+                      [mixed, "research/SCC-001/a.py"],
+                      [mixed, "work_packages/YM_D003_A/02_CLAIM_LEDGER.yaml"]):
+            self.assertFalse(ym_proof_only(paths), paths)
+            self.assertTrue(campaign_ledgers_required(paths), paths)
+
     def test_ledger_gate_bindings(self):
         import yaml
         root = Path(__file__).resolve().parents[1]
         jobs = yaml.safe_load((root / ".github/workflows/ci.yml").read_text())["jobs"]
         steps = {s.get("name"): s for s in jobs["ledgers"]["steps"]}
-        for name in ("Validate global worker-queue controls",
+        for name in ("Validate repository path portability",
+                     "Validate claim ledgers, programme references, and bounded tactic routing",
+                     "Validate governed external catalog intake boundary",
+                     "Validate global worker-queue controls",
                      "Validate recursive campaign manifests and Cert boundaries",
                      "Validate Lean compiler execution safety",
                      "Require successful impact classification"):

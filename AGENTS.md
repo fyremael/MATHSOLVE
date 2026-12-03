@@ -86,6 +86,13 @@ or shared-control changes retain the conservative ledger coverage.
 This does not establish the dependency closure of every other research tree;
 extend the positive scope list only with evidence and negative controls.
 
+Native Yang–Mills proof-only Markdown in the established `work_packages/YM_Dnnn_...`
+namespace also uses the isolated campaign-ledger route. The exact-path
+regression controls are PRs #1405 and #1408. JSON controller state, claim
+ledgers, manifests, Cert handoffs, dispatch/intake data, source code, unknown
+paths and mixed changes remain conservative. Global claim, recursive manifest,
+compiler-integrity, worker, policy and security checks remain mandatory.
+
 ## Public research disclosure
 
 For already-authorized research using authenticated CONTROL, follow the [shared protected open-research instruction](https://github.com/grandchallenge/.github/blob/834c958f103360a1f3319b911c1215b57aa5d0b3/AGENTS.md#open-research-execution-and-disclosure). Use MATHSOLVE's exact public source revision when it owns the research. The admitted runner and complete reviewed-transcript fallback preserve existing task custody, Lean placement and evidence requirements. External workers without CONTROL retain their existing durable result/return contract; no additional authentication or publication requirement is imposed.
