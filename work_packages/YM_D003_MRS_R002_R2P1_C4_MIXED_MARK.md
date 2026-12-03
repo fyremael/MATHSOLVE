@@ -96,3 +96,5 @@ C4-FLOW and C4-BRIDGE remain open. No Schwinger convergence, infrared removal, O
 
 CONTROL capture 11969d10a474479ea34366c63db2936f, output SHA-256 363d80c858a9862e16b9af6ef5f7bbfdab07e28cd1a4fb5315b2d2be010ebdab: exact rational checks of 23104 scale exponent cases, label counts, weighted sums and UV row bounds. First replay 9495c3606416472fb5a06dff0bfdd408 failed an arbitrary overly tight auxiliary bound; replaced it with the proved geometric-series majorant and reran. The replay checks arithmetic, not the analytic inequalities or source concordance.
 
+
+<!-- Temporary CI routing negative control; no mathematical content or claim change. -->
