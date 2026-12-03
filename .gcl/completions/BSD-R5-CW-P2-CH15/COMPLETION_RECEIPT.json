@@ -1,0 +1,161 @@
+{
+  "schema_version": "0.2.0",
+  "record_type": "GCL_COMPLETION_RECEIPT",
+  "campaign": "BSD-001",
+  "operation": "BSD-R5-CW-P2-CH15",
+  "candidate_head": "7d6100a236a8b194ea78d4b2cb8fa6c74b781067",
+  "merge_sha": "605125b0a6c4461af727128a6e30c59bcbe64bd8",
+  "protected_readback_sha": "605125b0a6c4461af727128a6e30c59bcbe64bd8",
+  "provider_anchor": "78c18a47f0e6bdb5886c7ecfa1ba1b4c7ffff992",
+  "enforcement_standard": {
+    "identifier": "GCL-CEX-01",
+    "repository": "grandchallenge/gcl-standards",
+    "commit": "efe06a27aa594c63bd0489929ffd9fff1e2daeb9",
+    "programme_adoption_anchor": "grandchallenge/MATH-PROGRAMME@af6e1772e2d82b0b198d11c08e1369789ffbba3a"
+  },
+  "staffing_authority": {
+    "repository": "grandchallenge/INTELLECT",
+    "directive": "GI-STEWARD-0003",
+    "separation_model": "role_scoped_logical_passes",
+    "protected_anchor": "7e6b61ddf77e2d73309657d089a98cae84cc735f"
+  },
+  "adversary_record": {
+    "record_ref": "https://github.com/grandchallenge/MATHSOLVE/pull/340#pullrequestreview-5246688306",
+    "reviewer_system_id": "not_recorded_in_original_review",
+    "github_actor": "fyremael",
+    "logical_pass_id": "BSD-R5-CW-P2-CH15-ADV-7d6100a2-001",
+    "role": "Adversary",
+    "mode": "non_authoring_read_only",
+    "reviewed_repository": "grandchallenge/MATHSOLVE",
+    "reviewed_candidate_head": "7d6100a236a8b194ea78d4b2cb8fa6c74b781067",
+    "finding": "approved",
+    "unresolved_obligations": [],
+    "authority_claims": {
+      "human_authorized": false,
+      "mathcert_certified": false,
+      "claim_promotion": false
+    }
+  },
+  "referee_record": {
+    "record_ref": "https://github.com/grandchallenge/MATHSOLVE/pull/340#pullrequestreview-5246688828",
+    "reviewer_system_id": "not_recorded_in_original_review",
+    "github_actor": "fyremael",
+    "logical_pass_id": "BSD-R5-CW-P2-CH15-REF-7d6100a2-002",
+    "role": "Referee",
+    "mode": "non_authoring_read_only",
+    "reviewed_repository": "grandchallenge/MATHSOLVE",
+    "reviewed_candidate_head": "7d6100a236a8b194ea78d4b2cb8fa6c74b781067",
+    "finding": "approved",
+    "unresolved_obligations": [],
+    "authority_claims": {
+      "human_authorized": false,
+      "mathcert_certified": false,
+      "claim_promotion": false
+    }
+  },
+  "required_checks": [
+    {
+      "phase": "candidate",
+      "name": "BSD R5-CW-P2-CH15 certificate",
+      "run": 35333621880,
+      "check_run": 105563327838,
+      "result": "success",
+      "head": "7d6100a236a8b194ea78d4b2cb8fa6c74b781067"
+    },
+    {
+      "phase": "candidate",
+      "name": "ledgers",
+      "run": 35333621935,
+      "check_run": 105563328678,
+      "result": "success",
+      "head": "7d6100a236a8b194ea78d4b2cb8fa6c74b781067"
+    },
+    {
+      "phase": "candidate",
+      "name": "policy / policy",
+      "run": 35333622528,
+      "check_run": 105563330081,
+      "result": "success",
+      "head": "7d6100a236a8b194ea78d4b2cb8fa6c74b781067"
+    },
+    {
+      "phase": "candidate",
+      "name": "security / action-policy",
+      "run": 35333622528,
+      "check_run": 105563330356,
+      "result": "success",
+      "head": "7d6100a236a8b194ea78d4b2cb8fa6c74b781067"
+    },
+    {
+      "phase": "candidate",
+      "name": "routing-enforcement",
+      "run": 35333621433,
+      "check_run": 105563328050,
+      "result": "success",
+      "head": "7d6100a236a8b194ea78d4b2cb8fa6c74b781067"
+    },
+    {
+      "phase": "protected_readback",
+      "name": "BSD R5-CW-P2-CH15 certificate",
+      "run": 35333699131,
+      "check_run": 105563577414,
+      "result": "success",
+      "head": "605125b0a6c4461af727128a6e30c59bcbe64bd8"
+    },
+    {
+      "phase": "protected_readback",
+      "name": "ledgers",
+      "run": 35333699087,
+      "check_run": 105563577619,
+      "result": "success",
+      "head": "605125b0a6c4461af727128a6e30c59bcbe64bd8"
+    },
+    {
+      "phase": "protected_readback",
+      "name": "policy / policy",
+      "run": 35333699654,
+      "check_run": 105563579336,
+      "result": "success",
+      "head": "605125b0a6c4461af727128a6e30c59bcbe64bd8"
+    },
+    {
+      "phase": "protected_readback",
+      "name": "security / action-policy",
+      "run": 35333699654,
+      "check_run": 105563579641,
+      "result": "success",
+      "head": "605125b0a6c4461af727128a6e30c59bcbe64bd8"
+    }
+  ],
+  "disposition": {
+    "type": "BLOCKED",
+    "frontier": "MISSING_P2_COLMEZ_WANG_SQUARE_ROOT_COVER_CHAPTER15_GLOBALIZATION_COMPATIBILITY",
+    "proved_reduction": [
+      "BSD-R5-CW-P2-CH15-ETALE-001",
+      "BSD-R5-CW-P2-CH15-FLAT-PT-002",
+      "BSD-R5-CW-P2-CH15-DENSITY-PULLBACK-003",
+      "BSD-R5-CW-P2-CH15-CYCLOTOMIC-IRR-004",
+      "BSD-R5-CW-P2-CH15-LOCALIZATION-005",
+      "BSD-R5-CW-P2-CH15-REDUCTION-006"
+    ],
+    "blocked_on": "MISSING_P2_FULL_DEFORMATION_LOCALLY_IRREDUCIBLE_CLASSICAL_DENSITY_ON_SELECTED_S3_LANE",
+    "next_frontier": "MISSING_P2_FULL_DEFORMATION_LOCALLY_IRREDUCIBLE_CLASSICAL_DENSITY_ON_SELECTED_S3_LANE"
+  },
+  "preserved_false": [
+    "formal_higher_level_hypothesis_3_2_iii",
+    "full_bss_hypothesis_4_7",
+    "bss_hypothesis_4_7_iii",
+    "infinite_bss_h3",
+    "r5_prim",
+    "r5_res",
+    "d2d",
+    "bsd_r2_a1",
+    "mathcert_certification"
+  ],
+  "notes": [
+    "Reconstructed on 2026-12-03 from original GitHub reviews, successful affected and required checks, and historical exact candidate/merge tree freeze (12/12 blobs matched).",
+    "The seven historical predecessor failures are retained, not represented as successful; WP60T and WEIGHT logs confirm operation mismatch. Required branch checks and the affected CH15 certificate passed at the original candidate.",
+    "The reviewer model was not identified in the original review; actor and logical passes are retained without inventing a model identity.",
+    "No claim promotion; denominator removal and residual nonvanishing remain unresolved."
+  ]
+}
