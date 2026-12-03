@@ -52,9 +52,8 @@ jobs:
               .gcl/campaigns/BSD-001 \
               .gcl/operations/BSD-R5-CW-P2-CH15 \
               .gcl/admission/BSD-R5-CW-P2-CH15 \
-              .gcl/completions/BSD-R5-CW-P2-CH15 \
               tools/gcl_campaign_preflight_r5_cw_p2_ch15.py; then
-              echo 'active operation surfaces unchanged; replaying theorem and firewalls'
+              echo 'active mathematical surfaces unchanged; replaying theorem and validating completion overlay separately'
             else
               python tools/gcl_campaign_preflight_r5_cw_p2_ch15.py BSD-001 BSD-R5-CW-P2-CH15
             fi
