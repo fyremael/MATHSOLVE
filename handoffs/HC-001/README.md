@@ -38,35 +38,15 @@ The protected MATHCERT WP00 disposition remains `qualified_semantic_and_conditio
 
 ## Active Route A frontier
 
-The source ambiguity and parameter-space construction are resolved. The first open direct-route node is
+- L012–L015, previously retained as candidates, are internally adjudicated for Solve research use under the current role-scoped review policy. They are not certified.
+- L012 rules out all pure transitive-translation dimension-forcing exceptions by the exact RM bound.
+- L013/L014 give rank(ob_E)>=22 for exposed curve support, even arbitrarily thickened. The finite-incidence Example 11.2.7 family is excluded from D20: A0d closed negatively at Solve level.
+- L015 forces torsion-free F on a smooth reduced divisor to be locally free if both mixed classes vanish; rank one fails the target Chern character.
+- L016 gives global differential operators on End(F) along both Hamiltonian directions and computes the exact two-dimensional kernel of the resulting linear discriminant tests. The required discriminant belongs to that kernel.
+- L017 excludes a line-bundle direct summand if all eight relations vanish and gives a rank-two numerical interface: S=kD, N=2k, c1(F)=i^*S, i_*c2(F)=S^3/3+NqH^3/6, ch4 automatic.
+- A3 is the new direct-route frontier: construct or exclude a nonsplit higher-rank bundle with the numerical target and actual global partial connections; test all eight L007 relations. Consider alternative rays and singular/thickened supports separately. First-order success would still require A2 all-orders stability.
 
-```text
-HC-R021-P4-A0d: prove D20 != empty.
-```
-
-Equivalently, construct one admissible simple Example 11.2.7 gluing for which all eight `L007` Yoneda relations vanish.
-
-The direct route is
-
-```text
-S_adm nonempty                         [L010]
-  -> D20 closed determinantal          [L009]
-  -> prove D20 nonempty                [A0d OPEN]
-  -> choose E in D20; rank(ob_E)=20    [A1 conditional]
-  -> all-orders obstruction-image
-     stability                         [A2 conditional]
-```
-
-The desired minimal-rank locus is closed, not generically open. A specialization argument is valid only if the special point remains inside the admissible/simple family and the eight relations can be checked there.
-
-High-value routes to `A0d` are:
-
-1. construct a symmetric or otherwise tractable admissible gluing point and evaluate the eight relations;
-2. specialize within `S_adm` to a calculable point while preserving simplicity/admissibility;
-3. prove the eight relative Yoneda sections vanish identically on a parameter component;
-4. find a non-naive finite autoequivalence symmetry forcing the eight relations, linking Route A with Route G.
-
-The simplest pure transitive-translation strategy is now pruned by `L011`: dimension forcing only remains numerically possible at `(q,N)=(1,2)`, and full invariant-`Ext^2` semiregularity is excluded for `qN>=4`.
+Read [internal adjudication and source crosswalk](../../work_packages/HC_R021_INTERNAL_ADJUDICATION_20261203.md) and [global partial-connection result](../../work_packages/HC_R021_P4_GLOBAL_PARTIAL_CONNECTION.md). The November 2026 external preprint overlaps the reduced-curve exclusion and explicitly leaves smooth-divisor bundles; no novelty claim.
 
 ## Parallel Route G frontier
 
@@ -101,12 +81,7 @@ Perry's worked Markman application concerns the earlier abelian-sixfold construc
 
 ## Smallest safe next tranche
 
-Attack `P4-A0d` directly. General HKR/Atiyah theory supplies only the known inclusion `ker(ob_E) subset ker(c_ch(E))`; it does not make `D20` automatically nonempty. Therefore pursue one of two concrete routes:
-
-1. test the exceptional transitive-symmetry case `(q,N)=(1,2)` only if the source-admissible curve-class construction can actually realize `N=2`; or
-2. construct a different symmetry-controlled/specialized admissible point of `S_adm` and compute the eight `L007` Yoneda relations there.
-
-Do not infer Yoneda vanishing from the common Chern character or from finite equivariance alone.
+Attack P4-A3: the rank-two numerical interface is explicit. Construct or exclude nonsplit locally free F on Y, and evaluate the two Hamiltonian partial-connection equations on End(F) and the six other kernel directions. The Gauss-map degeneracy curves are the exact singular loci for the rank-two distribution; analyze actual Atiyah residues, not an assumed topological localization. A Hartshorne–Serre lci subcanonical-curve construction is a concrete numerical starting point, not a proven annihilator-compatible object. Preserve Route G and alternative secant rays.
 
 ## Material dependencies and boundaries
 
@@ -114,7 +89,7 @@ Do not infer Yoneda vanishing from the common Chern character or from finite equ
 - geometric category remains smooth projective complex varieties;
 - the target remains the Hodge-generic CM4 locus only;
 - Chern-character contraction is not the object-specific Atiyah obstruction map;
-- rank `20` is a closed determinantal condition whose nonemptiness must be proved;
+- rank `20` is a closed determinantal condition on the specified Ext strata; the finite-incidence family is excluded, and a different object must be found;
 - the universal gluing is constituent-wise over labeled incidence schemes, not an identification of the full direct-sum fiber with a line;
 - first-order restricted semiregularity is not an all-orders deformation theorem;
 - finite equivariance is not weak equivariant semiregularity;
@@ -127,4 +102,4 @@ Do not infer Yoneda vanishing from the common Chern character or from finite equ
 
 Stop or re-plan only for a material source correction; evidence that the selected target is known or vacuous; a genuine obstruction to both Route A and Route G; contradiction of the exact target formulation; a reserved INTELLECT transition; authentication or safety failure; or material theorem closure.
 
-`D20` nonemptiness is the current mathematical frontier, not a governance stop.
+A3 higher-rank construction or exclusion is the current mathematical frontier, not a governance stop.
