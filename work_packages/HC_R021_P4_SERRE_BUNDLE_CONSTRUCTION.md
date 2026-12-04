@@ -70,7 +70,7 @@ Hence sum_j j(k-j)n_j = k s-(2k-12)=k^2/3-2kT+12. All coefficients are positive 
 
     [i(Z)]= (k^3/3) D^3 + (kq/3) H^3.
 
-A finite witness for the arithmetic is t=3, T=47, q0=1, ell=19, k=2448, q=12996, n5=4, n6=24, n7=80. There are 109 complete-intersection pieces including the asymmetric one. This is a numerical fixture, not an assertion that an arbitrary t=3 Jacobian has been explicitly supplied or that the construction is computationally cheap. The general proof above, not the finite fixture, establishes the integer identities.
+A finite witness for the arithmetic is t=3, T=47, q0=1, ell=20, k=2682, q=14400, n5=4, n6=37, n7=80. There are 122 complete-intersection pieces including the asymmetric one. This is a numerical fixture, not an assertion that an arbitrary t=3 Jacobian has been explicitly supplied or that the construction is computationally cheap. The general proof above, not the finite fixture, establishes the integer identities.
 
 ## 4. Actual geometric existence
 
