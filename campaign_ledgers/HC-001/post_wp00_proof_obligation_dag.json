@@ -171,13 +171,18 @@
       "status": "complete_solve_not_certified"
     },
     {
+      "id": "HC-R021-L023",
+      "statement": "For general-position L018 small divisors (smooth reduced pairwise intersections with no shared curve components) and disjoint complementary CI correction curves, restriction lifting forces P_*:H^1(L)→H^1(I_Z(L+A)) injective. Both mixed classes independent; exact rank(ob_E)=22. General-position Serre family excluded from rank 20; no arbitrary special-member exclusion.",
+      "status": "complete_solve_not_certified"
+    },
+    {
       "id": "HC-R021-P4-A3",
-      "statement": "Evaluate L022's two section-dependent restriction-cokernel classes for L018, then actual mixed Ext classes if necessary. L020 proves nonsimplicity/instability (not an exclusion by Q11.2.2); L021 supplies pointwise rational isogeny bridge to fixed source component. If a later theorem requires simplicity, replace the bundle or justify nonsimple inputs.",
+      "statement": "L023 negatively closes A3-MIX for the general-position L018 Serre family (rank exactly 22). Seek a genuinely different higher-rank representative or a special member outside the proved hypotheses; test all eight actual relations. Route G and alternative supports/rays remain separate.",
       "status": "open"
     },
     {
       "id": "HC-R021-P4-A1",
-      "statement": "Find an admissible rank-20 representative. L018/L019 give rank 20..22; L020 shows nonsimplicity, L021 resolves rational component comparison, L022 gives necessary actual mixed test. Mixed rank remains open.",
+      "statement": "Find an admissible rank-20 representative outside the excluded finite-incidence and general-position L018 Serre families. L023 proves the latter rank 22; L021 supplies rational component comparison.",
       "status": "open"
     },
     {
@@ -477,6 +482,22 @@
     [
       "HC-R021-L022",
       "HC-R021-P4-A3"
+    ],
+    [
+      "HC-R021-L022",
+      "HC-R021-L023"
+    ],
+    [
+      "HC-R021-L020",
+      "HC-R021-L023"
+    ],
+    [
+      "HC-R021-L019",
+      "HC-R021-L023"
+    ],
+    [
+      "HC-R021-L023",
+      "HC-R021-P4-A3"
     ]
   ],
   "forbidden_shortcuts": [
@@ -500,7 +521,9 @@
     "Treat squareclass equality F(sqrt(-q))=F(sqrt(-q0)) as identity of marked polarized source components.",
     "Treat a nonsplit Serre extension or indecomposability as simplicity, or numerical discriminant compatibility as mixed characteristic vanishing.",
     "Infer mixed failure solely from nonsimplicity or instability, or from independence of the h_i before the section-dependent map P_*. Markman Q11.2.2 does not require simplicity.",
-    "Infer integral moduli equivalence or global algebraic family coverage from the pointwise rational isogeny bridge."
+    "Infer integral moduli equivalence or global algebraic family coverage from the pointwise rational isogeny bridge.",
+    "Repeat general-position complementary disjoint CI Serre sampling or change its orientations expecting rank 20; L023 proves exact rank 22.",
+    "Extrapolate the general-position restriction-lifting proof to singular or degenerate small divisors or all higher-rank objects without proof."
   ],
-  "claim_boundary": "HC-R021-A8-CM4-C2 remains unproved. L001-L017 are internal Solve-level results/reductions, not MATHCERT-certified. L014 excludes the finite-incidence gluing family, including arbitrary exposed curve multiplicities; L015 excludes rank-one smooth reduced divisorial representatives; L016/L017 identify the exact cohomological boundary and exclude line-bundle direct summands. A3 seeks a different higher-rank bundle or alternative object; A1/A2 and G3/G6 remain open. No claim of full Hodge conjecture closure, novelty, or certification. L018/L019 construct a smooth-divisor rank-two Serre bundle on a squareclass-preserving auxiliary ray and prove six actual first-order lifts, so 20<=rank(ob_E)<=22; the two mixed classes, simplicity, and marked component bridge remain open. L020 proves nonsimplicity and instability of L018; L021 supplies the pointwise rational-isogeny source component bridge for the source polarization datum; L022 identifies a necessary actual mixed restriction-cokernel test, but its rank is unevaluated. No mixed-class disposition."
+  "claim_boundary": "HC-R021-A8-CM4-C2 remains unproved. L001-L017 are internal Solve-level results/reductions, not MATHCERT-certified. L014 excludes the finite-incidence gluing family, including arbitrary exposed curve multiplicities; L015 excludes rank-one smooth reduced divisorial representatives; L016/L017 identify the exact cohomological boundary and exclude line-bundle direct summands. A3 seeks a different higher-rank bundle or alternative object; A1/A2 and G3/G6 remain open. No claim of full Hodge conjecture closure, novelty, or certification. L018/L019 construct a smooth-divisor rank-two Serre bundle on a squareclass-preserving auxiliary ray and prove six actual first-order lifts, so 20<=rank(ob_E)<=22; at that stage the two mixed classes, simplicity, and marked component bridge were open. L020 proves nonsimplicity and instability of L018; L021 supplies the pointwise rational-isogeny source component bridge for the source polarization datum; L022 identifies the necessary actual mixed restriction-cokernel test. L023 evaluates it: rank 22 for the general-position complementary disjoint complete-intersection Serre family. Other direct and equivariant routes remain open."
 }
