@@ -156,13 +156,28 @@
       "status": "complete_solve_not_certified"
     },
     {
+      "id": "HC-R021-L020",
+      "statement": "All L018 bundles are unstable and nonsimple: product small divisor gives line subsheaf M and a square-zero subspace of End(F) of dimension [(k-2s)^2-12T(k-2s)+144]^2. Nonsimplicity alone does not exclude Markman Q11.2.2.",
+      "status": "complete_solve_not_certified"
+    },
+    {
+      "id": "HC-R021-L021",
+      "statement": "Positive square scaling q=m^2 q0 identifies the source period components via rational similitude diag(m,1) and pointwise isogenies; preserves rational algebraicity, Weil and divisor-product classes. No integral marking or global carrier claim.",
+      "status": "complete_solve_not_certified"
+    },
+    {
+      "id": "HC-R021-L022",
+      "statement": "Necessary mixed object-level test: normalized bundle partial operator implies P_*h_i=0 in restriction cokernel on Z, h_i independent block classes in H^1(L). Rank e of two cokernel vectors implies rank(ob_E)>=20+e; their rank not evaluated.",
+      "status": "complete_solve_not_certified"
+    },
+    {
       "id": "HC-R021-P4-A3",
-      "statement": "L018/L019 construct an indecomposable rank-two bundle and kill six actual ordinary directions on a squareclass-preserving ray. Compute both mixed characteristic classes, decide simplicity, and identify fixed marked component or construct on exact q0. Singular/thickened supports and alternative rays remain separate.",
+      "statement": "Evaluate L022's two section-dependent restriction-cokernel classes for L018, then actual mixed Ext classes if necessary. L020 proves nonsimplicity/instability (not an exclusion by Q11.2.2); L021 supplies pointwise rational isogeny bridge to fixed source component. If a later theorem requires simplicity, replace the bundle or justify nonsimple inputs.",
       "status": "open"
     },
     {
       "id": "HC-R021-P4-A1",
-      "statement": "Find an admissible rank-20 representative outside the excluded finite-incidence family. L018/L019 supply a rank-two object with rank 20..22; the two mixed directions remain decisive, with simplicity and fixed-component bridge outstanding.",
+      "statement": "Find an admissible rank-20 representative. L018/L019 give rank 20..22; L020 shows nonsimplicity, L021 resolves rational component comparison, L022 gives necessary actual mixed test. Mixed rank remains open.",
       "status": "open"
     },
     {
@@ -434,6 +449,34 @@
     [
       "HC-R021-L019",
       "HC-R021-P4-A3"
+    ],
+    [
+      "HC-R021-L019",
+      "HC-R021-L020"
+    ],
+    [
+      "HC-R021-L018",
+      "HC-R021-L021"
+    ],
+    [
+      "HC-R021-L020",
+      "HC-R021-L022"
+    ],
+    [
+      "HC-R021-L016",
+      "HC-R021-L022"
+    ],
+    [
+      "HC-R021-L020",
+      "HC-R021-P4-A3"
+    ],
+    [
+      "HC-R021-L021",
+      "HC-R021-P4-A3"
+    ],
+    [
+      "HC-R021-L022",
+      "HC-R021-P4-A3"
     ]
   ],
   "forbidden_shortcuts": [
@@ -455,7 +498,9 @@
     "Infer de Rham localization or a combination of fundamental curve classes solely from Dolbeault vanishing on an open noncompact locus.",
     "Promote internal Solve adjudication to independent mathematical certification or an external novelty claim.",
     "Treat squareclass equality F(sqrt(-q))=F(sqrt(-q0)) as identity of marked polarized source components.",
-    "Treat a nonsplit Serre extension or indecomposability as simplicity, or numerical discriminant compatibility as mixed characteristic vanishing."
+    "Treat a nonsplit Serre extension or indecomposability as simplicity, or numerical discriminant compatibility as mixed characteristic vanishing.",
+    "Infer mixed failure solely from nonsimplicity or instability, or from independence of the h_i before the section-dependent map P_*. Markman Q11.2.2 does not require simplicity.",
+    "Infer integral moduli equivalence or global algebraic family coverage from the pointwise rational isogeny bridge."
   ],
-  "claim_boundary": "HC-R021-A8-CM4-C2 remains unproved. L001-L017 are internal Solve-level results/reductions, not MATHCERT-certified. L014 excludes the finite-incidence gluing family, including arbitrary exposed curve multiplicities; L015 excludes rank-one smooth reduced divisorial representatives; L016/L017 identify the exact cohomological boundary and exclude line-bundle direct summands. A3 seeks a different higher-rank bundle or alternative object; A1/A2 and G3/G6 remain open. No claim of full Hodge conjecture closure, novelty, or certification. L018/L019 construct a smooth-divisor rank-two Serre bundle on a squareclass-preserving auxiliary ray and prove six actual first-order lifts, so 20<=rank(ob_E)<=22; the two mixed classes, simplicity, and marked component bridge remain open."
+  "claim_boundary": "HC-R021-A8-CM4-C2 remains unproved. L001-L017 are internal Solve-level results/reductions, not MATHCERT-certified. L014 excludes the finite-incidence gluing family, including arbitrary exposed curve multiplicities; L015 excludes rank-one smooth reduced divisorial representatives; L016/L017 identify the exact cohomological boundary and exclude line-bundle direct summands. A3 seeks a different higher-rank bundle or alternative object; A1/A2 and G3/G6 remain open. No claim of full Hodge conjecture closure, novelty, or certification. L018/L019 construct a smooth-divisor rank-two Serre bundle on a squareclass-preserving auxiliary ray and prove six actual first-order lifts, so 20<=rank(ob_E)<=22; the two mixed classes, simplicity, and marked component bridge remain open. L020 proves nonsimplicity and instability of L018; L021 supplies the pointwise rational-isogeny source component bridge for the source polarization datum; L022 identifies a necessary actual mixed restriction-cokernel test, but its rank is unevaluated. No mixed-class disposition."
 }

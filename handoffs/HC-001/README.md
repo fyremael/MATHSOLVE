@@ -38,6 +38,8 @@ The protected MATHCERT WP00 disposition remains `qualified_semantic_and_conditio
 
 ## Active Route A frontier
 
+- **L020–L022 (2026-12-04):** [Serre bundle endomorphism and mixed test](../../work_packages/HC_R021_P4_SERRE_ENDOMORPHISM_AND_MIXED_TEST.md). The L018 family is unstable and nonsimple, with explicit square-zero endomorphism space; Markman Q11.2.2 does not require simplicity. Rational similitude diag(m,1) identifies source period components under q=m²q0 and gives pointwise isogeny comparison; no integral marking or global carrier claim. Mixed vanishing implies two explicit restriction-cokernel classes P_*h_i vanish. Their rank has not been evaluated; rank 20..22 remains.
+
 - **L018/L019 (2026-12-04):** [rank-two Serre bundle construction](../../work_packages/HC_R021_P4_SERRE_BUNDLE_CONSTRUCTION.md). Disjoint complementary complete intersections yield an actual indecomposable rank-two bundle with required ch(E) for q=(6ell)^2 q0; six ordinary directions vanish by lifting the entire oriented extension. Rank 20..22. Two mixed classes, simplicity and fixed marked-component bridge remain open; abstract CM field equality alone is insufficient.
 
 - L012–L015, previously retained as candidates, are internally adjudicated for Solve research use under the current role-scoped review policy. They are not certified.
@@ -83,7 +85,7 @@ Perry's worked Markman application concerns the earlier abelian-sixfold construc
 
 ## Smallest safe next tranche
 
-Attack A3 on the actual L018/L019 Serre construction: compute the mixed characteristic classes of its oriented extension via Cech–Koszul gluing and both local-to-global Ext filtration pieces; test the normalized bundle's Hamiltonian partial operators, and decide simplicity. Rank 20 holds iff the two mixed classes vanish. For the exact fixed source q0 establish the marked-component bridge or construct at exact q0. Do not reopen the finite-incidence family or substitute numerical discriminant compatibility. Preserve Route G.
+Evaluate L022's two restriction-cokernel classes on the actual L018 disjoint CI product section using its Cech–Koszul presentation. Rank two excludes that object, rank one excludes rank 20, rank zero leaves the full characteristic calculation open. L020 has closed simplicity negatively for this family; seek a substitute only if required by the transport theorem. L021 supplies the rational source component bridge; G6 remains open for global family coverage. Preserve Route G.
 
 ## Material dependencies and boundaries
 
