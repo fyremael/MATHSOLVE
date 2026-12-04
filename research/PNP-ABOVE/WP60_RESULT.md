@@ -118,3 +118,14 @@ plans. Initial worktree creation timed out after branch creation;
 the existing branch was verified against the fetched head and
 checkout recovered. Development arithmetic normalization errors
 were corrected before the locked replay.
+
+Exact replay candidate d98791b1daf49b7499c06cfb72d45f925efa95db.
+All 24 theorem declarations and standard-axiom audit passed. Seventeen
+protected predecessor modules freshly rebuilt; 19 stages took 107.659
+seconds, 226 major faults and 15072 filesystem input blocks. WP60 and audit
+took 11.815 seconds. Four harmless unnecessary-sequencing linter warnings
+remain. Executable controls: 625 single-loop, 2880 two-loop, and 1024
+three-loop comparisons to the native small-step machine (4529 total);
+four binary-count checks at exponents 128,256,512,1024; six unsupported
+source shapes and one altered-return plan rejected. Raw log retained.
+No independent certification. Protected admission is a separate gate.
