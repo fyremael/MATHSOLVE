@@ -38,6 +38,8 @@ The protected MATHCERT WP00 disposition remains `qualified_semantic_and_conditio
 
 ## Active Route A frontier
 
+- **L026/L027:** [Hamiltonian residue coupling](../../work_packages/HC_R021_P4_HAMILTONIAN_RESIDUE_COUPLING.md). For any target smooth-divisor bundle both Atiyah projections are nonzero; mixed vanishing requires both nonzero residues modulo global restrictions. Exact coupled compatibility via difference of Koszul boundary maps. Surjective restriction rejects the corresponding mixed direction, Gauss-only classes miss H³. No realization or rank-20 claim.
+
 - **L024/L025 (2026-12-04):** [intrinsic monads and incident-residue obstruction](../../work_packages/HC_R021_P4_INTRINSIC_MONAD_OBSTRUCTION.md). A genuinely nonambient normal-derivative monad matches the character and lifts six ordinary directions. Its split middle-term projector still detects a mixed obstruction: rank 22 for generic residue, at least 21 for all nonzero residues. The criterion excludes the specified positive split rank-two RM family with 2C-S ample. Seek intrinsically coupled nonsplit terms or different support, not enlarged Serre or split monads. External October rStation manuscript overlap recorded, no priority claim.
 
 - **L023 (2026-12-04):** [general-position Serre rank-22 proof](../../work_packages/HC_R021_P4_SERRE_GENERAL_POSITION_RANK22.md). A restriction-lifting argument on the reduced union of small divisors proves P_* injective, hence both mixed classes independent and exact rank 22. A3-MIX closed negatively for this general-position family, not arbitrary degenerations or all rank-two bundles. Seek a different object; preserve L021 and Route G.
@@ -89,7 +91,7 @@ Perry's worked Markman application concerns the earlier abelian-sixfold construc
 
 ## Smallest safe next tranche
 
-L023 and L025 exclude the tested general-position Serre and positive split rank-two monad mechanisms. Develop a genuinely intrinsic nonsplit complex or different geometry whose two Hamiltonian partial operators are built into the object. Apply the incident-residue criterion where appropriate; passing it is not sufficient. Test both full mixed Ext classes and six ordinary directions. Preserve L021 and the distinct equivariant Route G3/G6. No certification or all-orders result yet.
+Construct a bundle with compatible nonzero residue pair under L026/L027, identify its actual trace-free Atiyah class and test both full mixed Ext classes and six ordinary relations. Reject surjective restriction and Gauss-only candidates; do not treat abstract compatibility as existence. Preserve L021 and Route G3/G6. Other support remains open.
 
 ## Material dependencies and boundaries
 
