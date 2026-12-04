@@ -38,9 +38,11 @@ The protected MATHCERT WP00 disposition remains `qualified_semantic_and_conditio
 
 ## Active Route A frontier
 
-- **L020–L022 (2026-12-04):** [Serre bundle endomorphism and mixed test](../../work_packages/HC_R021_P4_SERRE_ENDOMORPHISM_AND_MIXED_TEST.md). The L018 family is unstable and nonsimple, with explicit square-zero endomorphism space; Markman Q11.2.2 does not require simplicity. Rational similitude diag(m,1) identifies source period components under q=m²q0 and gives pointwise isogeny comparison; no integral marking or global carrier claim. Mixed vanishing implies two explicit restriction-cokernel classes P_*h_i vanish. Their rank has not been evaluated; rank 20..22 remains.
+- **L023 (2026-12-04):** [general-position Serre rank-22 proof](../../work_packages/HC_R021_P4_SERRE_GENERAL_POSITION_RANK22.md). A restriction-lifting argument on the reduced union of small divisors proves P_* injective, hence both mixed classes independent and exact rank 22. A3-MIX closed negatively for this general-position family, not arbitrary degenerations or all rank-two bundles. Seek a different object; preserve L021 and Route G.
 
-- **L018/L019 (2026-12-04):** [rank-two Serre bundle construction](../../work_packages/HC_R021_P4_SERRE_BUNDLE_CONSTRUCTION.md). Disjoint complementary complete intersections yield an actual indecomposable rank-two bundle with required ch(E) for q=(6ell)^2 q0; six ordinary directions vanish by lifting the entire oriented extension. Rank 20..22. Two mixed classes, simplicity and fixed marked-component bridge remain open; abstract CM field equality alone is insufficient.
+- **L020–L022 (2026-12-04):** [Serre bundle endomorphism and mixed test](../../work_packages/HC_R021_P4_SERRE_ENDOMORPHISM_AND_MIXED_TEST.md). The L018 family is unstable and nonsimple, with explicit square-zero endomorphism space; Markman Q11.2.2 does not require simplicity. Rational similitude diag(m,1) identifies source period components under q=m²q0 and gives pointwise isogeny comparison; no integral marking or global carrier claim. Mixed vanishing implies two explicit restriction-cokernel classes P_*h_i vanish. Their rank is evaluated by L023 on the general-position subfamily: two.
+
+- **L018/L019 (2026-12-04):** [rank-two Serre bundle construction](../../work_packages/HC_R021_P4_SERRE_BUNDLE_CONSTRUCTION.md). Disjoint complementary complete intersections yield an actual indecomposable rank-two bundle with required ch(E) for q=(6ell)^2 q0; six ordinary directions vanish by lifting the entire oriented extension. Initially rank 20..22; L020–L023 resolve nonsimplicity, rational isogeny comparison and the general-position mixed rank (22).
 
 - L012–L015, previously retained as candidates, are internally adjudicated for Solve research use under the current role-scoped review policy. They are not certified.
 - L012 rules out all pure transitive-translation dimension-forcing exceptions by the exact RM bound.
@@ -85,7 +87,7 @@ Perry's worked Markman application concerns the earlier abelian-sixfold construc
 
 ## Smallest safe next tranche
 
-Evaluate L022's two restriction-cokernel classes on the actual L018 disjoint CI product section using its Cech–Koszul presentation. Rank two excludes that object, rank one excludes rank 20, rank zero leaves the full characteristic calculation open. L020 has closed simplicity negatively for this family; seek a substitute only if required by the transport theorem. L021 supplies the rational source component bridge; G6 remains open for global family coverage. Preserve Route G.
+L023 proves rank 22 for the general-position L018 complementary disjoint CI Serre family. Do not spend further resources sampling that family. Seek a genuinely different higher-rank representative or a special member outside L023's hypotheses, and test all eight actual characteristic relations, or advance Route G3/G6. A2 remains conditional on a positive first-order result. L021 pointwise rational source comparison survives; global family coverage remains open.
 
 ## Material dependencies and boundaries
 
