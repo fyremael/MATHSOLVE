@@ -1,0 +1,6 @@
+SSD_WORKSPACE=/mnt/gcl-lean-work/workspaces/pnp-mipre-5926bdff-wp47 TOOLCHAIN=/mnt/gcl-lean-ssd/toolchains/leanprover--lean4---v4.35.0-rc3
+(625, true)
+(2880, true)
+(1024, true)
+[(128, true), (256, true), (512, true), (1024, true)]
+true
