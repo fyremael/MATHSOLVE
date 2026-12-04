@@ -1,0 +1,11 @@
+SSD_WORKSPACE=/mnt/gcl-lean-work/workspaces/pnp-mipre-5926bdff-wp47 TOOLCHAIN=/mnt/gcl-lean-ssd/toolchains/leanprover--lean4---v4.35.0-rc3
+'PNPAbove.WP61.closure_iterate' depends on axioms: [propext, Quot.sound]
+'PNPAbove.WP61.charged_closure' depends on axioms: [propext, Quot.sound]
+'PNPAbove.WP61.orbit_span_le' depends on axioms: [propext, Quot.sound]
+'PNPAbove.WP61.block_exact' depends on axioms: [propext, Quot.sound]
+'PNPAbove.WP61.range_exact' depends on axioms: [propext, Quot.sound]
+'PNPAbove.WP61.exit_exact' depends on axioms: [propext, Quot.sound]
+'PNPAbove.WP61.whole_execution' depends on axioms: [propext, Quot.sound]
+'PNPAbove.WP61.native_operator' depends on axioms: [propext]
+'PNPAbove.WP61.op_conserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPAbove.WP61.operator_range' depends on axioms: [propext, Quot.sound]

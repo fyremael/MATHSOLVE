@@ -1,0 +1,24 @@
+native closure basis ['r', 'a', 'z', '1']
+native augmented operator [[1, 0, 0, -1], [0, 1, 0, 1], [2, 2, 1, 12], [0, 0, 0, 1]]
+native arithmetic cases 2176
+native huge 128 rank 4 products 129
+native huge 256 rank 4 products 257
+native huge 512 rank 4 products 513
+native huge 1024 rank 4 products 1025
+nonlinear 2 1 rank 5
+nonlinear 2 2 rank 5
+nonlinear 3 1 rank 6
+nonlinear 3 2 rank 6
+nonlinear 4 1 rank 7
+nonlinear 4 2 rank 7
+nonlinear 5 1 rank 8
+nonlinear 5 2 rank 8
+nonlinear 6 1 rank 9
+nonlinear 6 2 rank 9
+nonlinear arithmetic cases 1080 tampered certificates rejected 20
+nonlinear huge 128 rank 5 products 129
+nonlinear huge 256 rank 5 products 257
+nonlinear huge 512 rank 5 products 513
+nonlinear huge 1024 rank 5 products 1025
+unresolved squaring: degree
+PASS
