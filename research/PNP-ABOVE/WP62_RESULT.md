@@ -133,3 +133,16 @@ on managed SSD. Initial local proof failures concerned symbolic
 lookup normalization and branch rewrites; these were corrected
 before locking the final candidate. No mathematical claim of
 external certification.
+
+Exact replay candidate 7bbe694be62d20d77ad667f8f2c0a9bae4a584ef.
+All 14 theorem declarations and standard-axiom audit passed. Nineteen
+protected predecessor modules freshly rebuilt; 21 stages took 156.337
+seconds, 335 major faults and 28536 filesystem input blocks. WP62 and audit
+took 12.322 seconds. Harmless simp/sequence linter warnings remain.
+Executable controls: 30 native source variants, 1920 exact comparisons
+against native small-step execution, 60 altered fee reports rejected,
+two unsupported shapes rejected. The extracted reports fed WP61 closure
+acquisition: 30 checked operators, 8640 guarded range comparisons and
+120 huge-input terminal checks at exponents 128,256,512,1024. Raw logs
+and control hashes retained. No huge native traces executed. Protected
+admission is a separate gate; no independent certification.
