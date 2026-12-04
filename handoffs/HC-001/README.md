@@ -38,6 +38,8 @@ The protected MATHCERT WP00 disposition remains `qualified_semantic_and_conditio
 
 ## Active Route A frontier
 
+- **L024/L025 (2026-12-04):** [intrinsic monads and incident-residue obstruction](../../work_packages/HC_R021_P4_INTRINSIC_MONAD_OBSTRUCTION.md). A genuinely nonambient normal-derivative monad matches the character and lifts six ordinary directions. Its split middle-term projector still detects a mixed obstruction: rank 22 for generic residue, at least 21 for all nonzero residues. The criterion excludes the specified positive split rank-two RM family with 2C-S ample. Seek intrinsically coupled nonsplit terms or different support, not enlarged Serre or split monads. External October rStation manuscript overlap recorded, no priority claim.
+
 - **L023 (2026-12-04):** [general-position Serre rank-22 proof](../../work_packages/HC_R021_P4_SERRE_GENERAL_POSITION_RANK22.md). A restriction-lifting argument on the reduced union of small divisors proves P_* injective, hence both mixed classes independent and exact rank 22. A3-MIX closed negatively for this general-position family, not arbitrary degenerations or all rank-two bundles. Seek a different object; preserve L021 and Route G.
 
 - **L020–L022 (2026-12-04):** [Serre bundle endomorphism and mixed test](../../work_packages/HC_R021_P4_SERRE_ENDOMORPHISM_AND_MIXED_TEST.md). The L018 family is unstable and nonsimple, with explicit square-zero endomorphism space; Markman Q11.2.2 does not require simplicity. Rational similitude diag(m,1) identifies source period components under q=m²q0 and gives pointwise isogeny comparison; no integral marking or global carrier claim. Mixed vanishing implies two explicit restriction-cokernel classes P_*h_i vanish. Their rank is evaluated by L023 on the general-position subfamily: two.
@@ -87,7 +89,7 @@ Perry's worked Markman application concerns the earlier abelian-sixfold construc
 
 ## Smallest safe next tranche
 
-L023 proves rank 22 for the general-position L018 complementary disjoint CI Serre family. Do not spend further resources sampling that family. Seek a genuinely different higher-rank representative or a special member outside L023's hypotheses, and test all eight actual characteristic relations, or advance Route G3/G6. A2 remains conditional on a positive first-order result. L021 pointwise rational source comparison survives; global family coverage remains open.
+L023 and L025 exclude the tested general-position Serre and positive split rank-two monad mechanisms. Develop a genuinely intrinsic nonsplit complex or different geometry whose two Hamiltonian partial operators are built into the object. Apply the incident-residue criterion where appropriate; passing it is not sufficient. Test both full mixed Ext classes and six ordinary directions. Preserve L021 and the distinct equivariant Route G3/G6. No certification or all-orders result yet.
 
 ## Material dependencies and boundaries
 
