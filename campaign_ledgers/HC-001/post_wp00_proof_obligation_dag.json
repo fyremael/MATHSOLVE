@@ -146,13 +146,23 @@
       "status": "closed_negative_solve_not_certified"
     },
     {
+      "id": "HC-R021-L018",
+      "statement": "Construct an actual rank-two Serre bundle on smooth S=kD by disjoint complementary complete intersections; for each positive q0 choose squareclass-preserving q=(6ell)^2 q0 with ch(E)=2k beta-prime. Fixed marked component not identified.",
+      "status": "complete_solve_not_certified"
+    },
+    {
+      "id": "HC-R021-L019",
+      "statement": "The oriented Serre extension lifts in all six block-symmetric ordinary complex directions; indecomposable by the effective-summand index/connectedness argument. Rank(ob_E) in [20,22]; mixed classes and simplicity open.",
+      "status": "complete_solve_not_certified"
+    },
+    {
       "id": "HC-R021-P4-A3",
-      "statement": "Construct or exclude a nonsplit higher-rank vector bundle on a smooth reduced divisor, beginning with rank-two L017 numerical interface and testing the full global partial-connection equations (including degeneration residues) and eight Yoneda relations. Singular/thickened support and alternative rays remain separate routes.",
+      "statement": "L018/L019 construct an indecomposable rank-two bundle and kill six actual ordinary directions on a squareclass-preserving ray. Compute both mixed characteristic classes, decide simplicity, and identify fixed marked component or construct on exact q0. Singular/thickened supports and alternative rays remain separate.",
       "status": "open"
     },
     {
       "id": "HC-R021-P4-A1",
-      "statement": "Find an admissible rank-20 object outside the excluded finite-incidence family; satisfy all eight L007 relations.",
+      "statement": "Find an admissible rank-20 representative outside the excluded finite-incidence family. L018/L019 supply a rank-two object with rank 20..22; the two mixed directions remain decisive, with simplicity and fixed-component bridge outstanding.",
       "status": "open"
     },
     {
@@ -412,6 +422,18 @@
     [
       "HC-R021-L012",
       "HC-R021-P4-G3"
+    ],
+    [
+      "HC-R021-L017",
+      "HC-R021-L018"
+    ],
+    [
+      "HC-R021-L018",
+      "HC-R021-L019"
+    ],
+    [
+      "HC-R021-L019",
+      "HC-R021-P4-A3"
     ]
   ],
   "forbidden_shortcuts": [
@@ -431,7 +453,9 @@
     "Treat numerical, Tate, absolute-Hodge, or motivated evidence as an algebraic-cycle construction.",
     "Infer that the two partial connections force the discriminant to vanish: L016 computes the exact common kernel of the linear contraction tests and the required class lies in it.",
     "Infer de Rham localization or a combination of fundamental curve classes solely from Dolbeault vanishing on an open noncompact locus.",
-    "Promote internal Solve adjudication to independent mathematical certification or an external novelty claim."
+    "Promote internal Solve adjudication to independent mathematical certification or an external novelty claim.",
+    "Treat squareclass equality F(sqrt(-q))=F(sqrt(-q0)) as identity of marked polarized source components.",
+    "Treat a nonsplit Serre extension or indecomposability as simplicity, or numerical discriminant compatibility as mixed characteristic vanishing."
   ],
-  "claim_boundary": "HC-R021-A8-CM4-C2 remains unproved. L001-L017 are internal Solve-level results/reductions, not MATHCERT-certified. L014 excludes the finite-incidence gluing family, including arbitrary exposed curve multiplicities; L015 excludes rank-one smooth reduced divisorial representatives; L016/L017 identify the exact cohomological boundary and exclude line-bundle direct summands. A3 seeks a different higher-rank bundle or alternative object; A1/A2 and G3/G6 remain open. No claim of full Hodge conjecture closure, novelty, or certification."
+  "claim_boundary": "HC-R021-A8-CM4-C2 remains unproved. L001-L017 are internal Solve-level results/reductions, not MATHCERT-certified. L014 excludes the finite-incidence gluing family, including arbitrary exposed curve multiplicities; L015 excludes rank-one smooth reduced divisorial representatives; L016/L017 identify the exact cohomological boundary and exclude line-bundle direct summands. A3 seeks a different higher-rank bundle or alternative object; A1/A2 and G3/G6 remain open. No claim of full Hodge conjecture closure, novelty, or certification. L018/L019 construct a smooth-divisor rank-two Serre bundle on a squareclass-preserving auxiliary ray and prove six actual first-order lifts, so 20<=rank(ob_E)<=22; the two mixed classes, simplicity, and marked component bridge remain open."
 }

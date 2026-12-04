@@ -38,6 +38,8 @@ The protected MATHCERT WP00 disposition remains `qualified_semantic_and_conditio
 
 ## Active Route A frontier
 
+- **L018/L019 (2026-12-04):** [rank-two Serre bundle construction](../../work_packages/HC_R021_P4_SERRE_BUNDLE_CONSTRUCTION.md). Disjoint complementary complete intersections yield an actual indecomposable rank-two bundle with required ch(E) for q=(6ell)^2 q0; six ordinary directions vanish by lifting the entire oriented extension. Rank 20..22. Two mixed classes, simplicity and fixed marked-component bridge remain open; abstract CM field equality alone is insufficient.
+
 - L012–L015, previously retained as candidates, are internally adjudicated for Solve research use under the current role-scoped review policy. They are not certified.
 - L012 rules out all pure transitive-translation dimension-forcing exceptions by the exact RM bound.
 - L013/L014 give rank(ob_E)>=22 for exposed curve support, even arbitrarily thickened. The finite-incidence Example 11.2.7 family is excluded from D20: A0d closed negatively at Solve level.
@@ -81,7 +83,7 @@ Perry's worked Markman application concerns the earlier abelian-sixfold construc
 
 ## Smallest safe next tranche
 
-Attack P4-A3: the rank-two numerical interface is explicit. Construct or exclude nonsplit locally free F on Y, and evaluate the two Hamiltonian partial-connection equations on End(F) and the six other kernel directions. The Gauss-map degeneracy curves are the exact singular loci for the rank-two distribution; analyze actual Atiyah residues, not an assumed topological localization. A Hartshorne–Serre lci subcanonical-curve construction is a concrete numerical starting point, not a proven annihilator-compatible object. Preserve Route G and alternative secant rays.
+Attack A3 on the actual L018/L019 Serre construction: compute the mixed characteristic classes of its oriented extension via Cech–Koszul gluing and both local-to-global Ext filtration pieces; test the normalized bundle's Hamiltonian partial operators, and decide simplicity. Rank 20 holds iff the two mixed classes vanish. For the exact fixed source q0 establish the marked-component bridge or construct at exact q0. Do not reopen the finite-incidence family or substitute numerical discriminant compatibility. Preserve Route G.
 
 ## Material dependencies and boundaries
 
