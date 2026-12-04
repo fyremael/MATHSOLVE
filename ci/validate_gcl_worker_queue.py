@@ -4,6 +4,10 @@ from __future__ import annotations
 import hashlib
 import json
 from pathlib import Path
+try:
+    from ci.gcl_rh_legacy_terminal import terminal_required, terminal_valid
+except ModuleNotFoundError:
+    from gcl_rh_legacy_terminal import terminal_required, terminal_valid
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = ROOT / ".gcl/worker_queue/CONFIG.json"
@@ -139,9 +143,9 @@ def validate() -> list[str]:
             errors.append(f"{did}: cohort missing for Project projection")
         if d.get("github_issue_number") != job.get("issue_number"):
             errors.append(f"{did}: issue binding mismatch")
-        if d.get("dispatch_status") != "READY_FOR_GITHUB_COMMENT":
+        if (terminal_required(ROOT, job) or d.get("dispatch_status") != "READY_FOR_GITHUB_COMMENT") and not terminal_valid(ROOT, job, d):
             errors.append(f"{did}: protected dispatch not ready")
-        if d.get("lease_state") != "ACTIVE":
+        if d.get("lease_state") != "ACTIVE" and not terminal_valid(ROOT, job, d):
             errors.append(f"{did}: protected lease not active")
         if d.get("canonical_mutation_authorized") is not False or d.get("certification_authorized") is not False:
             errors.append(f"{did}: authority inflation")

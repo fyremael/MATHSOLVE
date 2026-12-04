@@ -20,12 +20,13 @@
   "canonical_mutation_authorized": false,
   "certification_authorized": false,
   "protected_lease_required": true,
-  "lease_state": "ACTIVE",
-  "dispatch_status": "READY_FOR_GITHUB_COMMENT",
+  "lease_state": "RELEASED",
+  "dispatch_status": "CLOSED",
   "first_valid_result_lock": "dispatch_level_protected_raw_existence",
   "external_sources_policy": "TASK_SPECIFIC",
   "supplementary_artifacts_allowed": false,
   "claim_boundary": "Evidence only. No mathematical, certification, publication, priority, novelty, or protected-branch authority is conferred.",
   "task_commit": "33b7a6dc01ce882804b336a9d44ea1863efb177f",
-  "task_url": "https://github.com/grandchallenge/MATHSOLVE/blob/33b7a6dc01ce882804b336a9d44ea1863efb177f/handoffs/GCL-WORKER-QUEUE/launch/2026-10-08/RH-R080-WP-A-IA-001.md"
+  "task_url": "https://github.com/grandchallenge/MATHSOLVE/blob/33b7a6dc01ce882804b336a9d44ea1863efb177f/handoffs/GCL-WORKER-QUEUE/launch/2026-10-08/RH-R080-WP-A-IA-001.md",
+  "terminal_record_path": "contributions/RH-001/RH_LEGACY_QUEUE_CLOSEOUT_2026_12_04.json"
 }

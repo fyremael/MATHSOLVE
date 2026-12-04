@@ -145,6 +145,22 @@ def projection(
             "clear_field_ids": [],
         }
 
+    dispatch = load_json(ROOT / job["dispatch_path"])
+    from ci.gcl_rh_legacy_terminal import terminal_required, terminal_valid
+    if terminal_required(ROOT, job) or dispatch.get("dispatch_status") == "CLOSED":
+        if not terminal_valid(ROOT, job, dispatch):
+            raise ValueError("invalid protected RH terminal custody record")
+        return {
+            "queue_managed": True,
+            "dispatch_id": dispatch_id,
+            "issue_number": job["issue_number"],
+            "reservation_state": "CLOSED",
+            "issue_field_values": project_metadata_updates(job, project)
+                + [{"field_id": field_id(project, "state"), "value": "CLOSED"}],
+            "clear_field_ids": [field_id(project, "worker"),
+                                field_id(project, "reservation_expires")],
+        }
+
     held = qtr_local_candidate_held(load_json(CONFIG), job)
     updates: list[dict[str, Any]] = project_metadata_updates(job, project)
     clears: list[int] = []
