@@ -6,7 +6,7 @@
 | Conditional on | Ordinary Euclidean covariant gauge, canonical action normalization, flat constant external field, scalar cutoff per propagator, fixed coupling and other counterterms, explicit gluon mass mark only |
 | Strongest supported claim | The uncut interior-shell one-loop marked gluon coefficient is nonzero for every nonnegative inverse gauge parameter; its cutoff polynomial is explicit. |
 | Not claimed | Full MRS differentiated shell, large-field determinant cancellation, uniform mass response, convergence, mass gap |
-| Support-route class | Native analytic derivation with exact arithmetic replay (not formal certification) |
+| Support-route class | Negative result (ordinary-sector noncancellation); supporting exact finite verification |
 | Foundational profile | Classical real/complex finite matrix algebra, Euclidean perturbative momentum integration; inherited constructive measure and source-correspondence gaps |
 | Certification state | Provisional research; arithmetic replay, not independent certification |
 | First executable step | Match the MRS running counterterm and cutoff normalization to the computed ordinary-gauge marked term; identify the additional derivative terms and their shell coefficients. |
@@ -75,3 +75,17 @@ Next: compute the source-specific chain-rule response of the gauge-restoring coe
 
 CONTROL capture ef10e0a397ce4486800808d8ac2f2b19; output SHA256 e40ce21cbf1108899d57dc4c3f375827a4f4f604c04a93b2ed6828a496655e07. Exact rational 4x4 products in 1500 cases (125 rational unit directions, 4 inverse gauge parameters including Landau, 3 cutoff weights); independent arithmetic angular average via the four coordinate axes, exact for this quadratic angular polynomial. Reader can reproduce c=1 and c=0 by hand: at chi=1 the per-color difference is 9 for c=1 and z-2 for c=0; averaging one parallel and three perpendicular values yields 3(1+z)/4. The replay is a matrix identity check, not an MRS numerical simulation or certification.
 
+
+## Trust quartet and debt register
+
+**Proved:** reference-sector noncancellation on an isotropic plateau shell, with stated action and mass-mark conventions. **Checked:** rational matrix products and angular averaging. **Open:** actual MRS marked shell and uniform normalized response. **External verification:** independent analytic scrutiny and source-semantic correspondence before promotion.
+
+| Debt class | Blocked node | Discharge criterion |
+|---|---|---|
+| SEMANTIC_CORRESPONDENCE | C4-MARK | Match t, g, gauge, cutoff and local projector to MRS |
+| MISSING_LEMMA | C4-MARK | Derive all additional chain-rule and determinant marks with full subtraction |
+| ANALYTIC_ESTIMATE | C4-FLOW/BRIDGE | Bound the differentiated remainder uniformly and prove invariant normalized flow |
+| FOUNDATIONAL_PROFILE_GAP | C4-BRIDGE | Establish the actual fixed-IR source chart and measure/convergence interface |
+| EXTERNAL_SOURCE | C4-MARK | Independently validate exact primary-source equations and conventions |
+
+First executable step: from MRS III.1 and V.E, tabulate the t derivatives of the complete running quadratic and quartic counterterms; output the projected additional shell coefficients or an exact missing normalization datum. Completion test: all explicit and implicit t dependencies typed, with no double-counting of the bare mass.
