@@ -38,6 +38,8 @@ The protected MATHCERT WP00 disposition remains `qualified_semantic_and_conditio
 
 ## Active Route A frontier
 
+- **L033/L034:** [reverse-morphism trace radical](../../work_packages/HC_R021_P4_REVERSE_MORPHISM_TRACE_RADICAL.md). Simultaneous operators imply ell1 b2=ell2 b1 and categorical trace-radical maps, excluding semisimple common half-normal twists. Actual mixed-sign simple nonsplit graded construction matches exact target character at q itself; every extension fails every nonzero contracted symbol, six ordinary lifts unproved. Seek distinct/nonsemisimple graded objects and viable reverse maps before searching e.
+
 - **L030–L032:** [relational extension realization](../../work_packages/HC_R021_P4_RELATIONAL_EXTENSION_REALIZATION.md). Exact composition equations for an actual extension and reverse partial operator maps. Genuine RM intrinsic one-direction control has nonzero conormal boundary ±j(epsilon(e)), one nonzero residue, six ordinary lifts, wrong character; both directions impossible for two-level block-scalar line extensions even with multiplicity. No target simultaneous realization. Seek higher-rank graded constituents, solve both diagonal and upper residual equations.
 
 - **L028/L029:** [ambient realization and genuine RM obstruction](../../work_packages/HC_R021_P4_AMBIENT_RESIDUE_REALIZATION.md). Actual coupled nonzero residues on split surface-product control, common boundary zero, via ambient skew Kodaira–Spencer bridge; not target character/full mixed vanishing. Stable ambient determinant-trivial restriction with H²(End_0 G(-S))=0 cannot meet all eight relations in irrational RM (pure-block HYM/holonomy/Galois flatness). Seek intrinsic realization, possibly nonzero common boundary, or other ambient/support/Route G regime.
@@ -95,7 +97,7 @@ Perry's worked Markman application concerns the earlier abelian-sixfold construc
 
 ## Smallest safe next tranche
 
-L030 gives the actual extension operator equations; L031 realizes a genuine RM one-direction control with nonzero conormal boundary; L032 excludes two-level block-scalar line extensions with arbitrary constant multiplicity. Choose genuinely higher-rank graded constituents P,Q with target-compatible summed character; solve the two primary composition equations for one common extension e and reverse maps b_i, then both upper residuals and full mixed Ext classes plus six ordinary relations. Other support, L021 and Route G3/G6 remain. No target realization or certification.
+L033 forces the reverse-morphism cup compatibility and trace radical; L034 gives exact-character higher-rank extensions with simple nonsplit constituents but excludes all their e. Choose genuinely different or nonsemisimple graded objects, compute reverse trace pairing and cup compatibility before selecting e, then solve both L030 equations and upper residuals; test actual target character and full two mixed/six ordinary classes. L021 and distinct Route G3/G6 remain. No rank-20 object or certification.
 
 ## Material dependencies and boundaries
 
