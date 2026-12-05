@@ -221,8 +221,18 @@
       "status": "complete_solve_not_certified"
     },
     {
+      "id": "HC-R021-L033",
+      "statement": "Atiyah naturality forces ell1 b2=ell2 b1 for simultaneous L030 operators, hence both reverse maps lie in categorical trace radical. No split-detectable maps or invertible pencil member. Common half-normal twist with semisimple global End algebra excluded; no general trace-radical exclusion.",
+      "status": "complete_solve_not_certified"
+    },
+    {
+      "id": "HC-R021-L034",
+      "statement": "Actual simple nonsplit rank-two mixed RM line extensions assembled as graded G, P=G⊗L^1/2,Q=G⊗L^-1/2. Exact rational multiplicities match target ch at every integral q; all e fail every nonzero contracted Hamiltonian symbol by multiplicity trace and L032. Six ordinary lifts unproved; no exact full rank or universal higher-rank exclusion.",
+      "status": "complete_solve_not_certified"
+    },
+    {
       "id": "HC-R021-P4-A3",
-      "statement": "L028 simultaneous split control; L029 stable ambient exclusion; L030 relative extension composition test; L031 genuine RM intrinsic one-direction nonzero boundary control (wrong character); L032 excludes two-level block-scalar line types even with multiplicity. Construct genuinely coupled higher-rank graded constituents and one extension satisfying both operator equations plus upper residual and target character, then full mixed Ext and ordinary relations; other supports and Route G open.",
+      "statement": "L033 reverse-map cup compatibility and trace radical precede extension search; L034 actual target-character higher-rank graded construction fails for all e even one contracted symbol. Seek distinct/nonsemisimple graded objects with viable trace-radical reverse maps satisfying L033 and both L030 systems plus upper residuals, then full mixed and six ordinary relations; alternative support and Route G open.",
       "status": "open"
     },
     {
@@ -615,6 +625,26 @@
     [
       "HC-R021-L032",
       "HC-R021-P4-A3"
+    ],
+    [
+      "HC-R021-L030",
+      "HC-R021-L033"
+    ],
+    [
+      "HC-R021-L031",
+      "HC-R021-L033"
+    ],
+    [
+      "HC-R021-L032",
+      "HC-R021-L034"
+    ],
+    [
+      "HC-R021-L033",
+      "HC-R021-L034"
+    ],
+    [
+      "HC-R021-L034",
+      "HC-R021-P4-A3"
     ]
   ],
   "forbidden_shortcuts": [
@@ -648,7 +678,9 @@
     "Treat split abelian-surface factor bundles as genuine irrational RM eigenplane bundles, or infer full mixed vanishing/target character from the L028 split residue realization.",
     "Extrapolate L029's stable ambient restriction obstruction to all intrinsically defined bundles or every ambient bundle without the stated cohomology hypotheses.",
     "Treat a nonzero conormal boundary or one intrinsic partial connection as simultaneous residue realization; L031 has only one pure-block residue and wrong character.",
-    "Increase multiplicity of the same two block-scalar line types or assume diagonal extension composition cancels the upper residual automatically; L030/L032 give exact restrictions."
+    "Increase multiplicity of the same two block-scalar line types or assume diagonal extension composition cancels the upper residual automatically; L030/L032 give exact restrictions.",
+    "Choose split-detectable reverse maps or invertible pencil members for simultaneous L030 relations; L033 forces trace-radical maps.",
+    "Treat L034 exact target character as an all-eight solution, infer six ordinary lifts or exact full obstruction rank, or resample its semisimple common-twist family."
   ],
-  "claim_boundary": "HC-R021-A8-CM4-C2 remains unproved. L001-L017 are internal Solve-level results/reductions, not MATHCERT-certified. L014 excludes the finite-incidence gluing family, including arbitrary exposed curve multiplicities; L015 excludes rank-one smooth reduced divisorial representatives; L016/L017 identify the exact cohomological boundary and exclude line-bundle direct summands. A3 seeks a different higher-rank bundle or alternative object; A1/A2 and G3/G6 remain open. No claim of full Hodge conjecture closure, novelty, or certification. L018/L019 construct a smooth-divisor rank-two Serre bundle on a squareclass-preserving auxiliary ray and prove six actual first-order lifts, so 20<=rank(ob_E)<=22; at that stage the two mixed classes, simplicity, and marked component bridge were open. L020 proves nonsimplicity and instability of L018; L021 supplies the pointwise rational-isogeny source component bridge for the source polarization datum; L022 identifies the necessary actual mixed restriction-cokernel test. L023 evaluates it: rank 22 for the general-position complementary disjoint complete-intersection Serre family. Other direct and equivariant routes remain open. L024 constructs a different intrinsic symplectic monad with six ordinary lifts; L025 excludes the positive split rank-two RM monad family with 2C-S ample and gives exact rank 22 for L024 with generic normal residue. No rank-20 representative, nonsplit middle-term exclusion or all-orders result. L026/L027 identify two required nonextendable trace-free residues and exact coupled compatibility for smooth-divisor representatives; no realization theorem, general no-go, or full mixed-class vanishing. L028 realizes both nonzero residues with zero common boundary on a split geometric control; not target character or full mixed vanishing. L029 excludes stable ambient restrictions under the specified H2 vanishing in genuine RM, not all bundles on Y. L030 gives the relative extension composition calculus; L031 realizes one intrinsic Hamiltonian residue with nonzero conormal boundary on genuine RM but not target character or simultaneous connection; L032 excludes the stated two-level block-scalar line extension family. Actual target existence remains open."
+  "claim_boundary": "HC-R021-A8-CM4-C2 remains unproved. L001-L017 are internal Solve-level results/reductions, not MATHCERT-certified. L014 excludes the finite-incidence gluing family, including arbitrary exposed curve multiplicities; L015 excludes rank-one smooth reduced divisorial representatives; L016/L017 identify the exact cohomological boundary and exclude line-bundle direct summands. A3 seeks a different higher-rank bundle or alternative object; A1/A2 and G3/G6 remain open. No claim of full Hodge conjecture closure, novelty, or certification. L018/L019 construct a smooth-divisor rank-two Serre bundle on a squareclass-preserving auxiliary ray and prove six actual first-order lifts, so 20<=rank(ob_E)<=22; at that stage the two mixed classes, simplicity, and marked component bridge were open. L020 proves nonsimplicity and instability of L018; L021 supplies the pointwise rational-isogeny source component bridge for the source polarization datum; L022 identifies the necessary actual mixed restriction-cokernel test. L023 evaluates it: rank 22 for the general-position complementary disjoint complete-intersection Serre family. Other direct and equivariant routes remain open. L024 constructs a different intrinsic symplectic monad with six ordinary lifts; L025 excludes the positive split rank-two RM monad family with 2C-S ample and gives exact rank 22 for L024 with generic normal residue. No rank-20 representative, nonsplit middle-term exclusion or all-orders result. L026/L027 identify two required nonextendable trace-free residues and exact coupled compatibility for smooth-divisor representatives; no realization theorem, general no-go, or full mixed-class vanishing. L028 realizes both nonzero residues with zero common boundary on a split geometric control; not target character or full mixed vanishing. L029 excludes stable ambient restrictions under the specified H2 vanishing in genuine RM, not all bundles on Y. L030 gives the relative extension composition calculus; L031 realizes one intrinsic Hamiltonian residue with nonzero conormal boundary on genuine RM but not target character or simultaneous connection; L032 excludes the stated two-level block-scalar line extension family. Actual target existence remains open. L033 establishes necessary reverse-morphism cup compatibility and trace radical. L034 gives exact-character higher-rank extensions from actual nonsplit simple constituents and excludes every nonzero contracted symbol in that family. No ordinary-lift or full rank claim for L034; genuine target remains open."
 }
