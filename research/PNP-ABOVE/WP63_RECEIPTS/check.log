@@ -1,0 +1,14 @@
+SSD_WORKSPACE=/mnt/gcl-lean-work/workspaces/pnp-mipre-5926bdff-wp47 TOOLCHAIN=/mnt/gcl-lean-ssd/toolchains/leanprover--lean4---v4.35.0-rc3
+DUP 0 1 1 1 1
+DUP 1 5 2 2 3
+DUP 2 9 3 3 5
+DUP 4 17 5 5 7
+DUP 8 33 9 9 11
+DUP 16 65 17 17 19
+DUP 32 129 33 33 35
+DUP 64 257 65 65 67
+DUP 128 513 129 129 131
+DUP 256 1025 257 257 259
+DUP 512 2049 513 513 515
+DUP 1024 4097 1025 1025 1027
+PASS 12 duplication depths; 5 expanded comparisons; 60 source/guard comparisons; 120 altered report rejections; 4 invalid graphs; 3 unsupported sources
