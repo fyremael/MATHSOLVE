@@ -38,6 +38,8 @@ The protected MATHCERT WP00 disposition remains `qualified_semantic_and_conditio
 
 ## Active Route A frontier
 
+- **L028/L029:** [ambient realization and genuine RM obstruction](../../work_packages/HC_R021_P4_AMBIENT_RESIDUE_REALIZATION.md). Actual coupled nonzero residues on split surface-product control, common boundary zero, via ambient skew Kodaira–Spencer bridge; not target character/full mixed vanishing. Stable ambient determinant-trivial restriction with H²(End_0 G(-S))=0 cannot meet all eight relations in irrational RM (pure-block HYM/holonomy/Galois flatness). Seek intrinsic realization, possibly nonzero common boundary, or other ambient/support/Route G regime.
+
 - **L026/L027:** [Hamiltonian residue coupling](../../work_packages/HC_R021_P4_HAMILTONIAN_RESIDUE_COUPLING.md). For any target smooth-divisor bundle both Atiyah projections are nonzero; mixed vanishing requires both nonzero residues modulo global restrictions. Exact coupled compatibility via difference of Koszul boundary maps. Surjective restriction rejects the corresponding mixed direction, Gauss-only classes miss H³. No realization or rank-20 claim.
 
 - **L024/L025 (2026-12-04):** [intrinsic monads and incident-residue obstruction](../../work_packages/HC_R021_P4_INTRINSIC_MONAD_OBSTRUCTION.md). A genuinely nonambient normal-derivative monad matches the character and lifts six ordinary directions. Its split middle-term projector still detects a mixed obstruction: rank 22 for generic residue, at least 21 for all nonzero residues. The criterion excludes the specified positive split rank-two RM family with 2C-S ample. Seek intrinsically coupled nonsplit terms or different support, not enlarged Serre or split monads. External October rStation manuscript overlap recorded, no priority claim.
@@ -91,7 +93,7 @@ Perry's worked Markman application concerns the earlier abelian-sixfold construc
 
 ## Smallest safe next tranche
 
-Construct a bundle with compatible nonzero residue pair under L026/L027, identify its actual trace-free Atiyah class and test both full mixed Ext classes and six ordinary relations. Reject surjective restriction and Gauss-only candidates; do not treat abstract compatibility as existence. Preserve L021 and Route G3/G6. Other support remains open.
+L028 realizes the two coupled nonzero residues on a split product control; L029 excludes the specified stable ambient restriction mechanism on genuine RM. Construct an intrinsically defined target bundle with compatible actual residues (nonzero common Koszul boundary is a useful design target, not universally necessary), or a candidate outside the ambient exclusion hypotheses. Prove the full two mixed Ext classes and six ordinary relations. Preserve L021 and Route G3/G6; no target realization yet.
 
 ## Material dependencies and boundaries
 

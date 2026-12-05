@@ -196,8 +196,18 @@
       "status": "complete_solve_not_certified"
     },
     {
+      "id": "HC-R021-L028",
+      "statement": "Ambient Atiyah/normal connecting bridge identifies Hamiltonian contractions with skew-block ambient ordinary obstructions (equivalence under H1(A_X(S))=0). Split abelian-surface product tensor of stable bundles restricted to ample Y realizes both nonzero residues with zero matching boundaries; not target RM or exact secant character/full mixed vanishing.",
+      "status": "complete_solve_not_certified"
+    },
+    {
+      "id": "HC-R021-L029",
+      "statement": "D-stable ambient bundle with rational c1=0 and pure RM-block c2 is flat: mixed Chern-Weil energy, commuting restricted holonomies, Galois-pure adjoint c2 exclusion, finite-cover scalar weights. Under H2(End_0 G(-S))=0 the all-eight target restriction would force this pure block class, contradiction. Intrinsic and other ambient regimes open.",
+      "status": "complete_solve_not_certified"
+    },
+    {
       "id": "HC-R021-P4-A3",
-      "statement": "L026/L027 give presentation-independent residue requirements and exact coupling for any smooth reduced divisorial representative. Construct a bundle with compatible nonzero residue pair and its actual Atiyah class in the common kernel, then test full mixed Ext classes and six ordinary relations; reject surjective restriction and Gauss-only candidates. Other support and Route G remain open.",
+      "statement": "L028 gives actual paired nonzero residue realization on split control and ambient skew-obstruction bridge. L029 excludes stable determinant-trivial ambient restrictions with H2(A_X(-S))=0 on genuine RM. Seek intrinsic bundle with compatible residues (nonzero shared boundary is useful but not necessary), or an ambient candidate outside these hypotheses. Target character/full eight relations and Route G remain open.",
       "status": "open"
     },
     {
@@ -554,6 +564,18 @@
     [
       "HC-R021-L027",
       "HC-R021-P4-A3"
+    ],
+    [
+      "HC-R021-L027",
+      "HC-R021-L028"
+    ],
+    [
+      "HC-R021-L028",
+      "HC-R021-L029"
+    ],
+    [
+      "HC-R021-L029",
+      "HC-R021-P4-A3"
     ]
   ],
   "forbidden_shortcuts": [
@@ -583,7 +605,9 @@
     "Assume an intrinsic nonambient normal-derivative map or indecomposable middle cohomology defeats split-complex projector obstructions; apply L025's incident-residue test.",
     "Infer full mixed vanishing from silence of the incident test or a single Bott partial connection.",
     "Infer mixed vanishing from a compatible abstract residue pair without identifying the actual Atiyah class and remaining Ext obstruction; infer topological residue localization from L026/L027.",
-    "Assume Gauss-only bundles realize the H³ component or that surjectivity of both restrictions alone proves rank 22."
+    "Assume Gauss-only bundles realize the H³ component or that surjectivity of both restrictions alone proves rank 22.",
+    "Treat split abelian-surface factor bundles as genuine irrational RM eigenplane bundles, or infer full mixed vanishing/target character from the L028 split residue realization.",
+    "Extrapolate L029's stable ambient restriction obstruction to all intrinsically defined bundles or every ambient bundle without the stated cohomology hypotheses."
   ],
-  "claim_boundary": "HC-R021-A8-CM4-C2 remains unproved. L001-L017 are internal Solve-level results/reductions, not MATHCERT-certified. L014 excludes the finite-incidence gluing family, including arbitrary exposed curve multiplicities; L015 excludes rank-one smooth reduced divisorial representatives; L016/L017 identify the exact cohomological boundary and exclude line-bundle direct summands. A3 seeks a different higher-rank bundle or alternative object; A1/A2 and G3/G6 remain open. No claim of full Hodge conjecture closure, novelty, or certification. L018/L019 construct a smooth-divisor rank-two Serre bundle on a squareclass-preserving auxiliary ray and prove six actual first-order lifts, so 20<=rank(ob_E)<=22; at that stage the two mixed classes, simplicity, and marked component bridge were open. L020 proves nonsimplicity and instability of L018; L021 supplies the pointwise rational-isogeny source component bridge for the source polarization datum; L022 identifies the necessary actual mixed restriction-cokernel test. L023 evaluates it: rank 22 for the general-position complementary disjoint complete-intersection Serre family. Other direct and equivariant routes remain open. L024 constructs a different intrinsic symplectic monad with six ordinary lifts; L025 excludes the positive split rank-two RM monad family with 2C-S ample and gives exact rank 22 for L024 with generic normal residue. No rank-20 representative, nonsplit middle-term exclusion or all-orders result. L026/L027 identify two required nonextendable trace-free residues and exact coupled compatibility for smooth-divisor representatives; no realization theorem, general no-go, or full mixed-class vanishing."
+  "claim_boundary": "HC-R021-A8-CM4-C2 remains unproved. L001-L017 are internal Solve-level results/reductions, not MATHCERT-certified. L014 excludes the finite-incidence gluing family, including arbitrary exposed curve multiplicities; L015 excludes rank-one smooth reduced divisorial representatives; L016/L017 identify the exact cohomological boundary and exclude line-bundle direct summands. A3 seeks a different higher-rank bundle or alternative object; A1/A2 and G3/G6 remain open. No claim of full Hodge conjecture closure, novelty, or certification. L018/L019 construct a smooth-divisor rank-two Serre bundle on a squareclass-preserving auxiliary ray and prove six actual first-order lifts, so 20<=rank(ob_E)<=22; at that stage the two mixed classes, simplicity, and marked component bridge were open. L020 proves nonsimplicity and instability of L018; L021 supplies the pointwise rational-isogeny source component bridge for the source polarization datum; L022 identifies the necessary actual mixed restriction-cokernel test. L023 evaluates it: rank 22 for the general-position complementary disjoint complete-intersection Serre family. Other direct and equivariant routes remain open. L024 constructs a different intrinsic symplectic monad with six ordinary lifts; L025 excludes the positive split rank-two RM monad family with 2C-S ample and gives exact rank 22 for L024 with generic normal residue. No rank-20 representative, nonsplit middle-term exclusion or all-orders result. L026/L027 identify two required nonextendable trace-free residues and exact coupled compatibility for smooth-divisor representatives; no realization theorem, general no-go, or full mixed-class vanishing. L028 realizes both nonzero residues with zero common boundary on a split geometric control; not target character or full mixed vanishing. L029 excludes stable ambient restrictions under the specified H2 vanishing in genuine RM, not all bundles on Y."
 }
