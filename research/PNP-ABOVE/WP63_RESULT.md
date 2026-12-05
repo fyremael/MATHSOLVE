@@ -45,3 +45,16 @@ Next: a necessary acquisition measure for semantic relations invariant under cha
 ## Verification
 
 Twenty WP63 declarations passed development compilation after local Lean lookup/branch normalization and monadic induction corrections. Exact source locked for fresh replay. Executable controls ran on the byte-identical development source; these are separate from fresh proof replay.
+
+Exact replay candidate 32d838a27fa35c9b4aeba7794d72468c7e414232.
+All 20 theorem declarations and standard-axiom audit passed; twenty
+protected predecessor modules freshly rebuilt. 22 stages took 143.124
+seconds, 262 major faults and 14952 filesystem input blocks. WP63 and audit
+took 13.285 seconds. A harmless unused binder warning remains. Controls
+rerun against the exact replayed module: 12 duplication depths, 5
+expanded comparisons, 60 source/guard comparisons, 120 altered reports
+rejected, 4 invalid graphs and 3 unsupported sources rejected.
+At depth 1024: 4097 source units, 1025 graph records, 1025-bit logical
+size and 1027-bit exact fee. No giant native output expanded. Raw logs
+and control hash retained. Protected admission separate; no independent
+certification.
