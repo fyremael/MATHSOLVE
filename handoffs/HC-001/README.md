@@ -38,6 +38,8 @@ The protected MATHCERT WP00 disposition remains `qualified_semantic_and_conditio
 
 ## Active Route A frontier
 
+- **L030–L032:** [relational extension realization](../../work_packages/HC_R021_P4_RELATIONAL_EXTENSION_REALIZATION.md). Exact composition equations for an actual extension and reverse partial operator maps. Genuine RM intrinsic one-direction control has nonzero conormal boundary ±j(epsilon(e)), one nonzero residue, six ordinary lifts, wrong character; both directions impossible for two-level block-scalar line extensions even with multiplicity. No target simultaneous realization. Seek higher-rank graded constituents, solve both diagonal and upper residual equations.
+
 - **L028/L029:** [ambient realization and genuine RM obstruction](../../work_packages/HC_R021_P4_AMBIENT_RESIDUE_REALIZATION.md). Actual coupled nonzero residues on split surface-product control, common boundary zero, via ambient skew Kodaira–Spencer bridge; not target character/full mixed vanishing. Stable ambient determinant-trivial restriction with H²(End_0 G(-S))=0 cannot meet all eight relations in irrational RM (pure-block HYM/holonomy/Galois flatness). Seek intrinsic realization, possibly nonzero common boundary, or other ambient/support/Route G regime.
 
 - **L026/L027:** [Hamiltonian residue coupling](../../work_packages/HC_R021_P4_HAMILTONIAN_RESIDUE_COUPLING.md). For any target smooth-divisor bundle both Atiyah projections are nonzero; mixed vanishing requires both nonzero residues modulo global restrictions. Exact coupled compatibility via difference of Koszul boundary maps. Surjective restriction rejects the corresponding mixed direction, Gauss-only classes miss H³. No realization or rank-20 claim.
@@ -93,7 +95,7 @@ Perry's worked Markman application concerns the earlier abelian-sixfold construc
 
 ## Smallest safe next tranche
 
-L028 realizes the two coupled nonzero residues on a split product control; L029 excludes the specified stable ambient restriction mechanism on genuine RM. Construct an intrinsically defined target bundle with compatible actual residues (nonzero common Koszul boundary is a useful design target, not universally necessary), or a candidate outside the ambient exclusion hypotheses. Prove the full two mixed Ext classes and six ordinary relations. Preserve L021 and Route G3/G6; no target realization yet.
+L030 gives the actual extension operator equations; L031 realizes a genuine RM one-direction control with nonzero conormal boundary; L032 excludes two-level block-scalar line extensions with arbitrary constant multiplicity. Choose genuinely higher-rank graded constituents P,Q with target-compatible summed character; solve the two primary composition equations for one common extension e and reverse maps b_i, then both upper residuals and full mixed Ext classes plus six ordinary relations. Other support, L021 and Route G3/G6 remain. No target realization or certification.
 
 ## Material dependencies and boundaries
 

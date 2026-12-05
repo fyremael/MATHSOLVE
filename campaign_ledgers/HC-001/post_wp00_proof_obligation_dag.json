@@ -206,8 +206,23 @@
       "status": "complete_solve_not_certified"
     },
     {
+      "id": "HC-R021-L030",
+      "statement": "Actual extension criterion for projective partial operators: common e in Ext1(Q,P), reverse b:P→Q⊗L, trace-free diagonal compositions h_P+e b=0,h_Q-b e=0 and upper residual; sufficient if H1(Hom(Q,P)⊗L)=0.",
+      "status": "complete_solve_not_certified"
+    },
+    {
+      "id": "HC-R021-L031",
+      "statement": "On genuine RM with even k, V_e extension L^1/2 by inverse with e=h1 or h2 has actual chosen partial connection, intrinsic conormal obstruction ±j(epsilon(e)) nonzero by injectivity; both projected boundaries equal nonzero, only one comes from residue. Six ordinary lifts, wrong character 2S+S³/3; not full mixed or simultaneous realization.",
+      "status": "complete_solve_not_certified"
+    },
+    {
+      "id": "HC-R021-L032",
+      "statement": "All two-level extensions of copies of two block-scalar ambient line types are excluded from target all-eight condition: equal numerical types zero discriminant, mixed difference no reverse maps, exact L difference forces equal multiplicities and e=h(v) tensor isomorphism for a nonzero partial direction, cannot hold for both. No general higher-rank graded exclusion.",
+      "status": "complete_solve_not_certified"
+    },
+    {
       "id": "HC-R021-P4-A3",
-      "statement": "L028 gives actual paired nonzero residue realization on split control and ambient skew-obstruction bridge. L029 excludes stable determinant-trivial ambient restrictions with H2(A_X(-S))=0 on genuine RM. Seek intrinsic bundle with compatible residues (nonzero shared boundary is useful but not necessary), or an ambient candidate outside these hypotheses. Target character/full eight relations and Route G remain open.",
+      "statement": "L028 simultaneous split control; L029 stable ambient exclusion; L030 relative extension composition test; L031 genuine RM intrinsic one-direction nonzero boundary control (wrong character); L032 excludes two-level block-scalar line types even with multiplicity. Construct genuinely coupled higher-rank graded constituents and one extension satisfying both operator equations plus upper residual and target character, then full mixed Ext and ordinary relations; other supports and Route G open.",
       "status": "open"
     },
     {
@@ -576,6 +591,30 @@
     [
       "HC-R021-L029",
       "HC-R021-P4-A3"
+    ],
+    [
+      "HC-R021-L027",
+      "HC-R021-L030"
+    ],
+    [
+      "HC-R021-L030",
+      "HC-R021-L031"
+    ],
+    [
+      "HC-R021-L028",
+      "HC-R021-L031"
+    ],
+    [
+      "HC-R021-L030",
+      "HC-R021-L032"
+    ],
+    [
+      "HC-R021-L031",
+      "HC-R021-L032"
+    ],
+    [
+      "HC-R021-L032",
+      "HC-R021-P4-A3"
     ]
   ],
   "forbidden_shortcuts": [
@@ -607,7 +646,9 @@
     "Infer mixed vanishing from a compatible abstract residue pair without identifying the actual Atiyah class and remaining Ext obstruction; infer topological residue localization from L026/L027.",
     "Assume Gauss-only bundles realize the H³ component or that surjectivity of both restrictions alone proves rank 22.",
     "Treat split abelian-surface factor bundles as genuine irrational RM eigenplane bundles, or infer full mixed vanishing/target character from the L028 split residue realization.",
-    "Extrapolate L029's stable ambient restriction obstruction to all intrinsically defined bundles or every ambient bundle without the stated cohomology hypotheses."
+    "Extrapolate L029's stable ambient restriction obstruction to all intrinsically defined bundles or every ambient bundle without the stated cohomology hypotheses.",
+    "Treat a nonzero conormal boundary or one intrinsic partial connection as simultaneous residue realization; L031 has only one pure-block residue and wrong character.",
+    "Increase multiplicity of the same two block-scalar line types or assume diagonal extension composition cancels the upper residual automatically; L030/L032 give exact restrictions."
   ],
-  "claim_boundary": "HC-R021-A8-CM4-C2 remains unproved. L001-L017 are internal Solve-level results/reductions, not MATHCERT-certified. L014 excludes the finite-incidence gluing family, including arbitrary exposed curve multiplicities; L015 excludes rank-one smooth reduced divisorial representatives; L016/L017 identify the exact cohomological boundary and exclude line-bundle direct summands. A3 seeks a different higher-rank bundle or alternative object; A1/A2 and G3/G6 remain open. No claim of full Hodge conjecture closure, novelty, or certification. L018/L019 construct a smooth-divisor rank-two Serre bundle on a squareclass-preserving auxiliary ray and prove six actual first-order lifts, so 20<=rank(ob_E)<=22; at that stage the two mixed classes, simplicity, and marked component bridge were open. L020 proves nonsimplicity and instability of L018; L021 supplies the pointwise rational-isogeny source component bridge for the source polarization datum; L022 identifies the necessary actual mixed restriction-cokernel test. L023 evaluates it: rank 22 for the general-position complementary disjoint complete-intersection Serre family. Other direct and equivariant routes remain open. L024 constructs a different intrinsic symplectic monad with six ordinary lifts; L025 excludes the positive split rank-two RM monad family with 2C-S ample and gives exact rank 22 for L024 with generic normal residue. No rank-20 representative, nonsplit middle-term exclusion or all-orders result. L026/L027 identify two required nonextendable trace-free residues and exact coupled compatibility for smooth-divisor representatives; no realization theorem, general no-go, or full mixed-class vanishing. L028 realizes both nonzero residues with zero common boundary on a split geometric control; not target character or full mixed vanishing. L029 excludes stable ambient restrictions under the specified H2 vanishing in genuine RM, not all bundles on Y."
+  "claim_boundary": "HC-R021-A8-CM4-C2 remains unproved. L001-L017 are internal Solve-level results/reductions, not MATHCERT-certified. L014 excludes the finite-incidence gluing family, including arbitrary exposed curve multiplicities; L015 excludes rank-one smooth reduced divisorial representatives; L016/L017 identify the exact cohomological boundary and exclude line-bundle direct summands. A3 seeks a different higher-rank bundle or alternative object; A1/A2 and G3/G6 remain open. No claim of full Hodge conjecture closure, novelty, or certification. L018/L019 construct a smooth-divisor rank-two Serre bundle on a squareclass-preserving auxiliary ray and prove six actual first-order lifts, so 20<=rank(ob_E)<=22; at that stage the two mixed classes, simplicity, and marked component bridge were open. L020 proves nonsimplicity and instability of L018; L021 supplies the pointwise rational-isogeny source component bridge for the source polarization datum; L022 identifies the necessary actual mixed restriction-cokernel test. L023 evaluates it: rank 22 for the general-position complementary disjoint complete-intersection Serre family. Other direct and equivariant routes remain open. L024 constructs a different intrinsic symplectic monad with six ordinary lifts; L025 excludes the positive split rank-two RM monad family with 2C-S ample and gives exact rank 22 for L024 with generic normal residue. No rank-20 representative, nonsplit middle-term exclusion or all-orders result. L026/L027 identify two required nonextendable trace-free residues and exact coupled compatibility for smooth-divisor representatives; no realization theorem, general no-go, or full mixed-class vanishing. L028 realizes both nonzero residues with zero common boundary on a split geometric control; not target character or full mixed vanishing. L029 excludes stable ambient restrictions under the specified H2 vanishing in genuine RM, not all bundles on Y. L030 gives the relative extension composition calculus; L031 realizes one intrinsic Hamiltonian residue with nonzero conormal boundary on genuine RM but not target character or simultaneous connection; L032 excludes the stated two-level block-scalar line extension family. Actual target existence remains open."
 }
