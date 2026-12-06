@@ -38,6 +38,8 @@ The protected MATHCERT WP00 disposition remains `qualified_semantic_and_conditio
 
 ## Active Route A frontier
 
+- **L039/L040:** [cotangent coupling obstruction](../../work_packages/HC_R021_P4_COTANGENT_COUPLING_OBSTRUCTION.md). Conormal pure-tensor kernel excludes K and dual for any nonzero contracted symbol, and every extension of O by K. Actual cotangent-tangent extensions with arbitrary constant multiplicity have wedge reverse maps; exterior cup compatibility forces both zero, excluding simultaneous operators. Wrong character, no general non-scalar exclusion. Seek non-ambient intrinsic graded geometry or other support.
+
 - **L037/L038:** [normal-line tower Lie rigidity](../../work_packages/HC_R021_P4_NORMAL_TOWER_LIE_RIGIDITY.md). Exact adjacent equation [E,b]=-ell J is sufficient as well as necessary by Kodaira; arbitrary adjacent gluing realizable. Two independent symbols force trivial grading by finite-dimensional sl2 adjoint weight argument. Symmetric powers of intrinsic L031 control give actual one-direction towers at any depth. No general filtration exclusion. Seek non-scalar graded geometry or other support.
 
 - **L035/L036:** [nilpotent reverse realization and subquotient test](../../work_packages/HC_R021_P4_NILPOTENT_REVERSE_REALIZATION.md). Genuine RM G0 has independent nonzero compatible radical maps; paired midpoint twists match exact q character with nonsemisimple global algebra. Strictly upper reverse maps force incompatible inner extension compositions, so every outer extension in L036 fails simultaneous partial operators. Seek distinct or genuinely multi-level graded objects; no full rank or six ordinary lifts established.
@@ -101,7 +103,7 @@ Perry's worked Markman application concerns the earlier abelian-sixfold construc
 
 ## Smallest safe next tranche
 
-L037/L038 close ordered normal-line towers of arbitrary depth and direct sums containing nontrivial towers. Seek distinct higher-rank graded constituents with genuinely non-scalar Atiyah defects or a different support/complex; evaluate actual reverse morphism and composition relations and residuals, then full eight characteristic relations. L021 and Route G remain intact. No target representative or certification.
+L039/L040 close the tested non-scalar Gauss cotangent/tangent extension mechanisms. Seek graded constituents with actual non-ambient section/cohomology data, or alternate support/complex; compute reverse-map cup kernel, both composition systems and upper residuals, require exact character and all eight characteristic relations. L021 and distinct Route G remain intact. No target or certification.
 
 ## Material dependencies and boundaries
 
