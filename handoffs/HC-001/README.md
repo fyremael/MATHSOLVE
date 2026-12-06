@@ -38,6 +38,8 @@ The protected MATHCERT WP00 disposition remains `qualified_semantic_and_conditio
 
 ## Active Route A frontier
 
+- **L041–L043:** [Hamiltonian category and modifications](../../work_packages/HC_R021_P4_HAMILTONIAN_CATEGORY_MODIFICATIONS.md). No common invariant proper support; horizontal maps constant rank, actual paired operator category neutral Tannakian. Non-horizontal divisor elementary transform of trivial bundle needs boundary image containing both tensor spans; actual nonextendable quotient-data family fails. Simple nonsplit rank-two paired-operator control exists but zero Chern classes/residues. Seek simple with nonzero ch2.
+
 - **L039/L040:** [cotangent coupling obstruction](../../work_packages/HC_R021_P4_COTANGENT_COUPLING_OBSTRUCTION.md). Conormal pure-tensor kernel excludes K and dual for any nonzero contracted symbol, and every extension of O by K. Actual cotangent-tangent extensions with arbitrary constant multiplicity have wedge reverse maps; exterior cup compatibility forces both zero, excluding simultaneous operators. Wrong character, no general non-scalar exclusion. Seek non-ambient intrinsic graded geometry or other support.
 
 - **L037/L038:** [normal-line tower Lie rigidity](../../work_packages/HC_R021_P4_NORMAL_TOWER_LIE_RIGIDITY.md). Exact adjacent equation [E,b]=-ell J is sufficient as well as necessary by Kodaira; arbitrary adjacent gluing realizable. Two independent symbols force trivial grading by finite-dimensional sl2 adjoint weight argument. Symmetric powers of intrinsic L031 control give actual one-direction towers at any depth. No general filtration exclusion. Seek non-scalar graded geometry or other support.
@@ -103,7 +105,7 @@ Perry's worked Markman application concerns the earlier abelian-sixfold construc
 
 ## Smallest safe next tranche
 
-L039/L040 close the tested non-scalar Gauss cotangent/tangent extension mechanisms. Seek graded constituents with actual non-ambient section/cohomology data, or alternate support/complex; compute reverse-map cup kernel, both composition systems and upper residuals, require exact character and all eight characteristic relations. L021 and distinct Route G remain intact. No target or certification.
+L041–L043 establish paired-operator categorical constraints, a non-horizontal modification test, and simple nonsplit two-operator control with zero Chern data. Construct simple paired-operator object with nonzero ch2, e.g. a non-horizontal modification with viable full boundary image or alternative support, then actual target character and full eight relations. L021 and Route G remain. No target or certification.
 
 ## Material dependencies and boundaries
 
