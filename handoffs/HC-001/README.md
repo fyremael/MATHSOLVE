@@ -38,6 +38,8 @@ The protected MATHCERT WP00 disposition remains `qualified_semantic_and_conditio
 
 ## Active Route A frontier
 
+- **L037/L038:** [normal-line tower Lie rigidity](../../work_packages/HC_R021_P4_NORMAL_TOWER_LIE_RIGIDITY.md). Exact adjacent equation [E,b]=-ell J is sufficient as well as necessary by Kodaira; arbitrary adjacent gluing realizable. Two independent symbols force trivial grading by finite-dimensional sl2 adjoint weight argument. Symmetric powers of intrinsic L031 control give actual one-direction towers at any depth. No general filtration exclusion. Seek non-scalar graded geometry or other support.
+
 - **L035/L036:** [nilpotent reverse realization and subquotient test](../../work_packages/HC_R021_P4_NILPOTENT_REVERSE_REALIZATION.md). Genuine RM G0 has independent nonzero compatible radical maps; paired midpoint twists match exact q character with nonsemisimple global algebra. Strictly upper reverse maps force incompatible inner extension compositions, so every outer extension in L036 fails simultaneous partial operators. Seek distinct or genuinely multi-level graded objects; no full rank or six ordinary lifts established.
 
 - **L033/L034:** [reverse-morphism trace radical](../../work_packages/HC_R021_P4_REVERSE_MORPHISM_TRACE_RADICAL.md). Simultaneous operators imply ell1 b2=ell2 b1 and categorical trace-radical maps, excluding semisimple common half-normal twists. Actual mixed-sign simple nonsplit graded construction matches exact target character at q itself; every extension fails every nonzero contracted symbol, six ordinary lifts unproved. Seek distinct/nonsemisimple graded objects and viable reverse maps before searching e.
@@ -99,7 +101,7 @@ Perry's worked Markman application concerns the earlier abelian-sixfold construc
 
 ## Smallest safe next tranche
 
-L035/L036 realize compatible radical maps even with exact character, but their common two-step subquotient factorization prevents simultaneous operators. Seek distinct or genuinely multi-level graded objects outside this obstruction; test induced subquotient compositions and both L030 equations plus upper residuals. Require actual residues and full mixed and six ordinary characteristic relations. L021, other support and Route G remain open; no certification.
+L037/L038 close ordered normal-line towers of arbitrary depth and direct sums containing nontrivial towers. Seek distinct higher-rank graded constituents with genuinely non-scalar Atiyah defects or a different support/complex; evaluate actual reverse morphism and composition relations and residuals, then full eight characteristic relations. L021 and Route G remain intact. No target representative or certification.
 
 ## Material dependencies and boundaries
 
