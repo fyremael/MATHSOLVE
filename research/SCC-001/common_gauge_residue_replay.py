@@ -147,6 +147,35 @@ def reuse_fixture(k):
         assert dual_demand([int(z<0) for z in W1])==m
     return {"m":m,"prefix_gates":m+2*k,"new_gates":1,"demand_jump":m}
 
+
+def gate_lattice_replay():
+    from itertools import product
+    H=((1,1,1,-1),(1,1,-1,1),(1,-1,1,1),(-1,1,1,1))
+    mul=lambda a:tuple(sum(x*y for x,y in zip(row,a)) for row in H)
+    for i in range(4):assert mul(mul(tuple(int(j==i) for j in range(4))))==tuple(4*int(j==i) for j in range(4))
+    cardinalities=[]
+    for mod in (2,4,8,16):
+        space=list(product(range(mod),repeat=4))
+        image={tuple(x%mod for x in mul(a)) for a in space}
+        assert len(image)==(2 if mod==2 else mod**4//16)
+        if mod>=4:assert image=={a for a in space if all(x%4==0 for x in mul(a))}
+        cardinalities.append((mod,len(image)))
+    rng=Random(20261207);checks=0;histories=0
+    for n in range(1,5):
+        for trial in range(12):
+            N=1<<n;one=(1<<N)-1
+            V=[one]+[sum(1<<x for x in range(N) if x>>i&1) for i in range(n)]
+            for t in range(4):
+                u,v,f=[lin(V,rng.randrange(1<<len(V))) for _ in range(3)]
+                g=u&v
+                A=[walsh([(-1)**(a>>x&1) for x in range(N)]) for a in (f,f^u,f^v,f^u^v)]
+                B=[walsh([(-1)**(a>>x&1) for x in range(N)]) for a in (f^g,f^u^g,f^v^g,f^u^v^g)]
+                for i in range(N):
+                    assert mul(tuple(a[i] for a in A))==tuple(2*b[i] for b in B)
+                    checks+=4
+                V.append(g);histories+=1
+    return {"modular_image_cardinalities":cardinalities,"actual_gate_transitions":histories,"signed_four_tuple_checks":checks}
+
 if __name__=="__main__":
     rng=Random(20261206);stats={"circuits":0,"residue_checks":0,"nontrivial_cutoffs":0,"max_invariant_dimension":0,"cutoffs":0,"bent":0}
     for t in range(1,5):
@@ -158,4 +187,4 @@ if __name__=="__main__":
         d=3*(m//3);s=0
         while bound(s)<d:s+=1
         examples.append({"m":m,"demand":d,"minimum_slack_by_bound":s,"lower":m+s})
-    print(json.dumps({"status":"PASS","stats":stats,"fixtures":[family(m) for m in range(3,7)],"reuse":[reuse_fixture(k) for k in range(1,4)],"examples":examples},indent=2))
+    print(json.dumps({"status":"PASS","gate_lattice":gate_lattice_replay(),"stats":stats,"fixtures":[family(m) for m in range(3,7)],"reuse":[reuse_fixture(k) for k in range(1,4)],"examples":examples},indent=2))
