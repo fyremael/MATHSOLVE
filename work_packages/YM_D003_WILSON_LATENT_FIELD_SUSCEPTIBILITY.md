@@ -2,9 +2,9 @@
 
 | Field | Result |
 |---|---|
-| Status | Exact stationary conditional field mixture; dimension-independent covariance-metric derivative budget and sufficient instantaneous coercivity criterion; growing coherent-history falsifier using actual conditional Wilson laws |
+| Status | Exact stationary conditional field mixture; dimension-independent covariance-metric derivative budget and sufficient instantaneous coercivity criterion; growing coherent-history falsifier using actual conditional Wilson laws; exact pinned-history relative density and extensive free-energy cost |
 | Conditional on | Finite stationary fundamental SU(2) Wilson transfer chart of PR 1478/1488; independent hidden spatial link set; temporal-gauge representative |
-| Strongest claim | A bound M on the actual conditional staple-field variance relative to its inverse Fisher metric yields I-K >= [2(1+M)]^-1 Q_R. M=o(1/a) suffices for physical-time fine coercivity and vanishing relative Schur charge. Arbitrarily aligned retained histories can nevertheless have between-history collective variance tending to the entire hidden variance in a test mixture of genuine conditional Wilson laws. |
+| Strongest claim | A bound M on the actual conditional staple-field variance relative to its inverse Fisher metric yields I-K >= [2(1+M)]^-1 Q_R. M=o(1/a) suffices for physical-time fine coercivity and vanishing relative Schur charge. Arbitrarily aligned retained histories can nevertheless have between-history collective variance tending to the entire hidden variance in a test mixture of genuine conditional Wilson laws. The corresponding displaced pinned history has actual relative density exp[-r(122 theta^2/17+o(1))]. |
 | Not claimed | Actual field-law bound M=o(1/a), occurrence of coherent histories with specified weights in the true stationary measure, unconditional history reconstruction lower bound, coarse gap, assessed phase equivalence, novelty or certification |
 | Foundation | Haar SU(2), conditional variance, Fisher covariance, product law, compact Laplace asymptotics |
 | Support route | Actual stationary conditional identities, analytic covariance inequality, actual fixed-boundary test laws with explicitly artificial mixing, exact finite controls |
@@ -115,6 +115,25 @@ $$
 \frac{1/4}{1/4+156/(289r)}=\frac{289r}{289r+624}.
 $$
 In a joint limit with beta->infinity and any r->infinity, this fraction tends to one: for sufficiently large beta the per-line means differ by at least 1/2 and their variances are bounded by a common constant, independently of r. The conditional kernel and its moments have no hidden dependence on r. The two histories differ by O(beta^-1/2) angles in the retained geometry. The anchor domination and Gaussian moment convergence imply O(beta^-1) mean deficit on each hidden-incident spatial or temporal plaquette; the retained-only plaquettes are deterministic with deficit O(beta^-1) as well, including the endpoint temporal links. Thus marginal small local energy and conditional tensorization cannot alone exclude almost complete collective reconstruction from nearby retained histories. The same warning applies to bounds on the number of frustrated links or pointwise covariance of a single hidden link. The actual conditional field and history mixing weights must be controlled. A positive-weight claim about these two coherent boundary patterns would require new analysis of their actual probabilities. In particular no inference about the physical mass gap from the artificial mixture is made.
+
+### Actual relative density of the two pinned retained histories
+
+The artificial equal weights above can be tested against the actual conditional path density, rather than left as an unsupported picture of typicality. Keep full endpoints at identity and retained midpoint z at identity. View the retained interior history as the variable, with the hidden paths integrated out. Write I_theta(beta) for the single hidden-line integral with exponent minus beta times its nonnegative spatial and temporal deficits, including four spatial anchors at each interior time and four temporal edges. It differs from the exponential expression in section 4 only by a constant independent of theta. The reference is theta=0. Every retained-only spatial plaquette has zero deficit in both histories: if it contains x-links both are retained and equal, while the other directions are identity. There are exactly 3r retained x-links, each with four temporal edges connecting the prescribed alternating values 1,q_theta,1,q_theta,1. Hence the exact ratio of the actual conditional retained-history densities relative to the same product Haar measure is
+$$
+\frac{p_\beta(\text{history }\theta)}{p_\beta(\text{history }0)}
+=e^{-12\beta r(1-\cos(\theta/\sqrt\beta))}
+\left(\frac{I_\theta(\beta)}{I_0(\beta)}\right)^r.
+$$
+The endpoint ground-state and spatial factors, retained midpoint terms and conditional normalization cancel. This is a pointwise ratio of continuous conditional densities, not the ratio of probabilities of singleton histories.
+
+The dominated Laplace calculation above also gives the ratio of the hidden partition integrals. Their Gaussian precisions are identical. In the displaced direction the quadratic energy is (1/2)x^T L x - b^T x +4 theta^2 with b=(4 theta,0,4 theta). The minimizing x=L^-1 b=(12 theta/17,4 theta/17,12 theta/17); the minimum is 4 theta^2-(1/2)b^T L^-1 b=20 theta^2/17. Thus I_theta/I_0 tends to exp(-20 theta^2/17). Including the retained temporal action yields
+$$
+\lim_{\beta\to\infty}\frac1r\log\frac{p_\beta(\text{history }\theta)}{p_\beta(\text{history }0)}
+=-\frac{122}{17}\theta^2.
+$$
+This limit is uniform in the size of this selected hidden set, because the exact per-line expression has no r dependence. For theta=17/4 the coefficient is -1037/8. In particular for any fixed nonzero theta and sufficiently large beta, the specified shifted coherent history has conditional density exponentially suppressed in r relative to the reference. This is a genuine energy cost of this coherent disturbance in the pinned chart, not a consequence of artificial mixture weights. The mixture test demonstrates information amplification IF both histories carry substantial weight; the actual relative density calculation exhibits a mechanism suppressing that possibility for this precise pair of pinned patterns. Neither result estimates the total mass of neighborhoods of histories, their entropy, a different endpoint environment, or the stationary conditional susceptibility. In particular a pointwise density ratio cannot prove a uniform Poincare inequality. The remaining task is a free-energy and covariance estimate on the true mixing law, including competing coherent configurations and their entropy.
+
+Exact-head replay at 8c902f77182f62e09e8e58ed8e9ef0f4b2ca74b0, CONTROL 8e2f618004f1441b91bfb113518cd4b7, SHA256 2107d3b4e56a9065b74fea92ff6f0fb94e47ff916faa35785a42186b670b3fe7: five exact retained-only incidence enumerations, 12r retained temporal factors, exact hidden minimum 20 theta^2/17 and total coefficient 122 theta^2/17.
 
 ## 5. Exact checks, limits and proof debt
 
