@@ -38,6 +38,8 @@ The protected MATHCERT WP00 disposition remains `qualified_semantic_and_conditio
 
 ## Active Route A frontier
 
+- **L044/L045:** [primitive RM paired control](../../work_packages/HC_R021_P4_PRIMITIVE_RM_PAIRED_CONTROL.md). Trace-zero block divisor classes on irrational RM E^4 comparison give actual paired line objects; rank16 for every integral q, rank4 at square q, exact character and simple pair by graph corrections. Both residues nonzero, zero common boundary; extra NS classes not supplied on fixed Jacobian; ordinary line summand obstruction persists. Seek higher-rank primitive characteristic data on fixed source.
+
 - **L041–L043:** [Hamiltonian category and modifications](../../work_packages/HC_R021_P4_HAMILTONIAN_CATEGORY_MODIFICATIONS.md). No common invariant proper support; horizontal maps constant rank, actual paired operator category neutral Tannakian. Non-horizontal divisor elementary transform of trivial bundle needs boundary image containing both tensor spans; actual nonextendable quotient-data family fails. Simple nonsplit rank-two paired-operator control exists but zero Chern classes/residues. Seek simple with nonzero ch2.
 
 - **L039/L040:** [cotangent coupling obstruction](../../work_packages/HC_R021_P4_COTANGENT_COUPLING_OBSTRUCTION.md). Conormal pure-tensor kernel excludes K and dual for any nonzero contracted symbol, and every extension of O by K. Actual cotangent-tangent extensions with arbitrary constant multiplicity have wedge reverse maps; exterior cup compatibility forces both zero, excluding simultaneous operators. Wrong character, no general non-scalar exclusion. Seek non-ambient intrinsic graded geometry or other support.
@@ -105,7 +107,7 @@ Perry's worked Markman application concerns the earlier abelian-sixfold construc
 
 ## Smallest safe next tranche
 
-L041–L043 establish paired-operator categorical constraints, a non-horizontal modification test, and simple nonsplit two-operator control with zero Chern data. Construct simple paired-operator object with nonzero ch2, e.g. a non-horizontal modification with viable full boundary image or alternative support, then actual target character and full eight relations. L021 and Route G remain. No target or certification.
+L044/L045 establish an exact-character nonzero-Chern simple paired object on a special irrational RM comparison, not the fixed Jacobian; ordinary line-summand obstruction remains. Replace additional primitive divisor classes by intrinsic higher-rank characteristic data on prescribed source, test both actual partial operators, exact residues, full two mixed and six ordinary relations. L021 and Route G retained. No target solution or certification.
 
 ## Material dependencies and boundaries
 
