@@ -592,6 +592,23 @@
         "PROTECTED_PACKET_ONLY"
       ],
       "campaign": "QTR-C90-SWARM-001"
+    },
+    {
+      "dispatch_id": "QTR-C90-QUAL-SP-C002-B000-IA-001",
+      "dispatch_path": "contributions/QTR-C90-SWARM-001/dispatches/QTR-C90-QUAL-SP-C002-B000-IA-001.json",
+      "github_issue_number": 1497,
+      "issue_body_sha256": "72e7a851e59982abe76221ceb8e8f3b9767c34c8beca589fad6b0e089353534f",
+      "task_path": "handoffs/QTR-C90-SWARM-001/QTR-C90-QUAL-SP-C002-B000-IA-001.md",
+      "task_commit": "a2dd8746755cb8b48630250883e449b658813928",
+      "task_sha256": "3e85148f21ff93e6cad14de285a44426eb5b5fd0a270e19846bdb06dcaae7d2b",
+      "allowed_dispositions": [
+        "FINITE_CERTIFICATE",
+        "EXACT_BLOCKER"
+      ],
+      "allowed_external_sources": [
+        "PROTECTED_PACKET_ONLY"
+      ],
+      "campaign": "QTR-C90-SWARM-001"
     }
   ]
 }
