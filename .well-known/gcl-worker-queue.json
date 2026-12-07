@@ -26,7 +26,10 @@
         "banner": "STAGED ONLY; NOT CLAIMABLE",
         "registry_path": ".gcl/worker_queue/JOBS.json",
         "registry_ref": "main",
-        "match": ["issue_number", "dispatch_id"],
+        "match": [
+          "issue_number",
+          "dispatch_id"
+        ],
         "require_unique_match": true,
         "require_self_claimable": true,
         "require_open_available_issue": true,
@@ -189,6 +192,32 @@
       "return_protocol": "RESULT/1",
       "authority_effect": false,
       "note": "Discovery overlay for issue-bound mathematical source audits and bounded research design, not reservation-controlled MATHSOLVE dispatches."
+    },
+    "qtr_c90_cooperative_qualification": {
+      "repository": "grandchallenge/MATHSOLVE",
+      "pickup_mode": "reservation_controlled",
+      "available_label": "gcl-state:available",
+      "title_selector": "QTR-C90-QUAL",
+      "discovery_query_url": "https://github.com/grandchallenge/MATHSOLVE/issues?q=is%3Aissue+is%3Aopen+label%3Agcl-job+label%3Agcl-state%3Aavailable+QTR-C90-QUAL",
+      "qualification_issue": "https://github.com/grandchallenge/MATHSOLVE/issues/1497",
+      "machine_manifest": "https://grandchallenge.ai/assets/cooperate/agents.json",
+      "worker_url": "https://raw.githubusercontent.com/grandchallenge/QUANTUM-TECHNOLOGIES/16e7c561fac7874951dd352445a0ad82bf77d1c9/docs/cooperative/c90_worker.py",
+      "worker_sha256": "14adda6007aafea316dc82e8fa7f8546a123ab7dfe44e57faaa3b3f9f8e04ad7",
+      "discover_argv": [
+        "python3",
+        "c90_worker.py"
+      ],
+      "execute_argv": [
+        "python3",
+        "c90_worker.py",
+        "--once"
+      ],
+      "resource_owner_authorization_required": true,
+      "claim_command": "/claim",
+      "return_protocol": "GCL-CONTRIBUTION-RESULT/1",
+      "authority_effect": false,
+      "production_authorized": false,
+      "note": "Qualification only. Obtain actual controller grant; no scientific coverage, no resource provisioning."
     }
   }
 }
