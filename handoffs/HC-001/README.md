@@ -38,6 +38,8 @@ The protected MATHCERT WP00 disposition remains `qualified_semantic_and_conditio
 
 ## Active Route A frontier
 
+- **L046–L048:** [normal-line cancellation sectors and first-jet test](../../work_packages/HC_R021_P4_CANCELLATION_SECTORS_AND_JETS.md). Conditional on block-scalar NS, only O and L line differences can contribute to diagonal cancellation; tracing arbitrary split-line extension sectors excludes positive target even for one symbol. Non-horizontal elementary transforms admit an exact polar coefficient/first-jet criterion; extended quotient boundary factors through joint cup, and sufficiently positive extended line quotients (r>=3) fail. Seek higher-rank or intrinsic quotient data passing full image and first-jet tests. Verify NS hypothesis on individual source.
+
 - **L044/L045:** [primitive RM paired control](../../work_packages/HC_R021_P4_PRIMITIVE_RM_PAIRED_CONTROL.md). Trace-zero block divisor classes on irrational RM E^4 comparison give actual paired line objects; rank16 for every integral q, rank4 at square q, exact character and simple pair by graph corrections. Both residues nonzero, zero common boundary; extra NS classes not supplied on fixed Jacobian; ordinary line summand obstruction persists. Seek higher-rank primitive characteristic data on fixed source.
 
 - **L041–L043:** [Hamiltonian category and modifications](../../work_packages/HC_R021_P4_HAMILTONIAN_CATEGORY_MODIFICATIONS.md). No common invariant proper support; horizontal maps constant rank, actual paired operator category neutral Tannakian. Non-horizontal divisor elementary transform of trivial bundle needs boundary image containing both tensor spans; actual nonextendable quotient-data family fails. Simple nonsplit rank-two paired-operator control exists but zero Chern classes/residues. Seek simple with nonzero ch2.
@@ -107,7 +109,7 @@ Perry's worked Markman application concerns the earlier abelian-sixfold construc
 
 ## Smallest safe next tranche
 
-L044/L045 establish an exact-character nonzero-Chern simple paired object on a special irrational RM comparison, not the fixed Jacobian; ordinary line-summand obstruction remains. Replace additional primitive divisor classes by intrinsic higher-rank characteristic data on prescribed source, test both actual partial operators, exact residues, full two mixed and six ordinary relations. L021 and Route G retained. No target solution or certification.
+L046–L048 close two-level split-line extensions and sufficiently positive extended-line elementary transforms in the block-scalar NS regime. Seek actual higher-rank extended or intrinsic quotient data passing the full joint cup-image and polar first-jet tests, then exact character and all eight characteristic relations. Verify NS hypothesis on prescribed source; L021 and Route G remain open. No target representative or certification.
 
 ## Material dependencies and boundaries
 
