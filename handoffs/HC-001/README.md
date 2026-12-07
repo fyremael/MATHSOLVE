@@ -38,6 +38,8 @@ The protected MATHCERT WP00 disposition remains `qualified_semantic_and_conditio
 
 ## Active Route A frontier
 
+- **L049/L050:** [higher-rank cup realization and quotient-residue trace](../../work_packages/HC_R021_P4_HIGHER_RANK_CUP_RESIDUE.md). Actual rank-four ambient syzygy R0 and six nonextendable generators realize entire joint 12-dimensional cup span on genuine RM; rank-six transform positive discriminant degree, not target. Global residue needs both generator and quotient matrix identities. For ambient syzygies whose extendable maps already realize full joint image, extra correction boundary forced zero; incompatible ambient and quotient ranks exclude even one nonzero symbol. No NS assumption. Seek intrinsically nonextendable corrections satisfying both residue equations, then first jets.
+
 - **L046–L048:** [normal-line cancellation sectors and first-jet test](../../work_packages/HC_R021_P4_CANCELLATION_SECTORS_AND_JETS.md). Conditional on block-scalar NS, only O and L line differences can contribute to diagonal cancellation; tracing arbitrary split-line extension sectors excludes positive target even for one symbol. Non-horizontal elementary transforms admit an exact polar coefficient/first-jet criterion; extended quotient boundary factors through joint cup, and sufficiently positive extended line quotients (r>=3) fail. Seek higher-rank or intrinsic quotient data passing full image and first-jet tests. Verify NS hypothesis on individual source.
 
 - **L044/L045:** [primitive RM paired control](../../work_packages/HC_R021_P4_PRIMITIVE_RM_PAIRED_CONTROL.md). Trace-zero block divisor classes on irrational RM E^4 comparison give actual paired line objects; rank16 for every integral q, rank4 at square q, exact character and simple pair by graph corrections. Both residues nonzero, zero common boundary; extra NS classes not supplied on fixed Jacobian; ordinary line summand obstruction persists. Seek higher-rank primitive characteristic data on fixed source.
@@ -109,7 +111,7 @@ Perry's worked Markman application concerns the earlier abelian-sixfold construc
 
 ## Smallest safe next tranche
 
-L046–L048 close two-level split-line extensions and sufficiently positive extended-line elementary transforms in the block-scalar NS regime. Seek actual higher-rank extended or intrinsic quotient data passing the full joint cup-image and polar first-jet tests, then exact character and all eight characteristic relations. Verify NS hypothesis on prescribed source; L021 and Route G remain open. No target representative or certification.
+L049/L050 realize full joint cup-image geometry and identify the independent quotient matrix residue obstruction. Construct actual quotient data passing BOTH residue cup equations with global polar lift, without forcing corrections through a larger ambient trivial object; solve the exact first jets on the same data and check target character and all eight relations. NS hypothesis remains unverified for L046–L048 exclusions; L049/L050 do not need it. L021 and Route G remain open. No target or certification.
 
 ## Material dependencies and boundaries
 
