@@ -38,6 +38,8 @@ The protected MATHCERT WP00 disposition remains `qualified_semantic_and_conditio
 
 ## Active Route A frontier
 
+- **L051–L053:** [joint residue annihilation and geometric threshold](../../work_packages/HC_R021_P4_JOINT_RESIDUE_ANNIHILATION.md). Both matrix residue equations force all h_i cup e and h_i s_j zero. Ambient-extendable syzygies excluded without full-image hypothesis; actual high-B residue requires Hom(L,R)=0. Rank-four actual quotient data satisfy both matrix cup equations for one symbol only. General sufficiently positive Z with fixed R and d<r<=2d cannot have two actual residues; special Z, varying R, intrinsic quotients remain open. No positive simultaneous residue or operator.
+
 - **L049/L050:** [higher-rank cup realization and quotient-residue trace](../../work_packages/HC_R021_P4_HIGHER_RANK_CUP_RESIDUE.md). Actual rank-four ambient syzygy R0 and six nonextendable generators realize entire joint 12-dimensional cup span on genuine RM; rank-six transform positive discriminant degree, not target. Global residue needs both generator and quotient matrix identities. For ambient syzygies whose extendable maps already realize full joint image, extra correction boundary forced zero; incompatible ambient and quotient ranks exclude even one nonzero symbol. No NS assumption. Seek intrinsically nonextendable corrections satisfying both residue equations, then first jets.
 
 - **L046–L048:** [normal-line cancellation sectors and first-jet test](../../work_packages/HC_R021_P4_CANCELLATION_SECTORS_AND_JETS.md). Conditional on block-scalar NS, only O and L line differences can contribute to diagonal cancellation; tracing arbitrary split-line extension sectors excludes positive target even for one symbol. Non-horizontal elementary transforms admit an exact polar coefficient/first-jet criterion; extended quotient boundary factors through joint cup, and sufficiently positive extended line quotients (r>=3) fail. Seek higher-rank or intrinsic quotient data passing full image and first-jet tests. Verify NS hypothesis on individual source.
@@ -111,7 +113,7 @@ Perry's worked Markman application concerns the earlier abelian-sixfold construc
 
 ## Smallest safe next tranche
 
-L049/L050 realize full joint cup-image geometry and identify the independent quotient matrix residue obstruction. Construct actual quotient data passing BOTH residue cup equations with global polar lift, without forcing corrections through a larger ambient trivial object; solve the exact first jets on the same data and check target character and all eight relations. NS hypothesis remains unverified for L046–L048 exclusions; L049/L050 do not need it. L021 and Route G remain open. No target or certification.
+L051–L053 isolate common twisted cohomology annihilators and geometric rank-defect incidence. Find a nonsplit R with intrinsic joint annihilator classes and correction maps; avoid forced ambient extension and generic geometric defect, potentially through a special Z or intrinsic quotient. Verify both actual residues, global lifting, both first jets, exact character and all eight full characteristic relations. L021 and Route G remain. Earlier NS-conditional exclusions retain hypothesis; no target or certification.
 
 ## Material dependencies and boundaries
 

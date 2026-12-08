@@ -311,8 +311,23 @@
       "statement": "Global liftable polar residue forces both generator and quotient matrix cup equations; for ambient syzygy R0=ker(O^n→L^⊕m), full joint image through extendable maps forces every extra correction boundary zero, then trace -d h=-n h contradicts m>0. Excludes L049 even one nonzero symbol; no general higher-rank exclusion."
     },
     {
+      "id": "HC-R021-L051",
+      "status": "complete_solve_not_certified",
+      "statement": "Both residue matrix equations force common annihilation h_i cup e=0 and h_i s_j=0. Every R→O kills e in H1; ambient-extendable syzygy quotients excluded for two symbols without L050 full-image hypothesis. Actual residue at high B requires Hom(L,R)=0."
+    },
+    {
+      "id": "HC-R021-L052",
+      "status": "complete_solve_not_certified",
+      "statement": "Actual rank-four elementary-transform data with R=O² and four generating classes satisfy both necessary residue matrix cup equations for one symbol via two rectangular blocks; positive discriminant 12B²; no actual pointwise residue or operator, second direction excluded by L051."
+    },
+    {
+      "id": "HC-R021-L053",
+      "status": "complete_solve_not_certified",
+      "statement": "For fixed R,d,r with d<r<=2d, sufficiently positive general smooth modification divisor excludes two actual residues for any generating quotient. Rank-defect incidence and independently specifiable first jets give proper bad locus; invertible square combined map forces R=L^d, excluded. Special Z, varying R and intrinsic quotient remain open."
+    },
+    {
       "id": "HC-R021-P4-A3",
-      "statement": "L049 realizes actual higher-rank nonextendable quotient geometry with full joint cup image and positive discriminant degree on genuine RM; L050 excludes its globally liftable residue by quotient trace compatibility, without block-scalar NS. Seek actual quotient with both matrix residue equations, intrinsically nonextendable correction maps or other geometry, then exact first jets, character and full eight relations. L021/Route G open.",
+      "statement": "L051–L053 joint annihilator law, stronger ambient syzygy exclusion, positive one-symbol matrix cup control and generic geometric threshold for fixed extended quotient r<=2d. Seek nonsplit R with intrinsic joint annihilators, actual both residues and first jets; special divisor or varying/intrinsic quotient may evade generic bound. Exact character/full eight relations and Route G open.",
       "status": "open"
     },
     {
@@ -873,6 +888,30 @@
     [
       "HC-R021-L050",
       "HC-R021-P4-A3"
+    ],
+    [
+      "HC-R021-L050",
+      "HC-R021-L051"
+    ],
+    [
+      "HC-R021-L051",
+      "HC-R021-L052"
+    ],
+    [
+      "HC-R021-L051",
+      "HC-R021-L053"
+    ],
+    [
+      "HC-R021-L048",
+      "HC-R021-L053"
+    ],
+    [
+      "HC-R021-L052",
+      "HC-R021-P4-A3"
+    ],
+    [
+      "HC-R021-L053",
+      "HC-R021-P4-A3"
     ]
   ],
   "forbidden_shortcuts": [
@@ -915,7 +954,8 @@
     "Infer that all modifications are horizontal, or that a simple paired-operator object has nonzero characteristic classes; L042 and L043 distinguish these questions.",
     "Treat extra primitive line classes on the L045 product comparison as available on the fixed Jacobian, or paired simplicity as eliminating underlying line-supported direct summands in the full characteristic test.",
     "Apply block-scalar NS conclusions without verifying that hypothesis, or infer operator existence from the elementary transform residue alone without the upper-right first-jet divisibility.",
-    "Infer a globally liftable polar residue from the full joint generator cup image alone; the independent quotient matrix residue condition can obstruct it (L050)."
+    "Infer a globally liftable polar residue from the full joint generator cup image alone; the independent quotient matrix residue condition can obstruct it (L050).",
+    "Treat the generic fixed-R generator threshold as universal or sufficient, or infer actual residue from the one-symbol matrix cup control; L051–L053 distinguish annihilation, cup equations, pointwise residues and first jets."
   ],
-  "claim_boundary": "HC-R021-A8-CM4-C2 remains unproved. L001-L017 are internal Solve-level results/reductions, not MATHCERT-certified. L014 excludes the finite-incidence gluing family, including arbitrary exposed curve multiplicities; L015 excludes rank-one smooth reduced divisorial representatives; L016/L017 identify the exact cohomological boundary and exclude line-bundle direct summands. A3 seeks a different higher-rank bundle or alternative object; A1/A2 and G3/G6 remain open. No claim of full Hodge conjecture closure, novelty, or certification. L018/L019 construct a smooth-divisor rank-two Serre bundle on a squareclass-preserving auxiliary ray and prove six actual first-order lifts, so 20<=rank(ob_E)<=22; at that stage the two mixed classes, simplicity, and marked component bridge were open. L020 proves nonsimplicity and instability of L018; L021 supplies the pointwise rational-isogeny source component bridge for the source polarization datum; L022 identifies the necessary actual mixed restriction-cokernel test. L023 evaluates it: rank 22 for the general-position complementary disjoint complete-intersection Serre family. Other direct and equivariant routes remain open. L024 constructs a different intrinsic symplectic monad with six ordinary lifts; L025 excludes the positive split rank-two RM monad family with 2C-S ample and gives exact rank 22 for L024 with generic normal residue. No rank-20 representative, nonsplit middle-term exclusion or all-orders result. L026/L027 identify two required nonextendable trace-free residues and exact coupled compatibility for smooth-divisor representatives; no realization theorem, general no-go, or full mixed-class vanishing. L028 realizes both nonzero residues with zero common boundary on a split geometric control; not target character or full mixed vanishing. L029 excludes stable ambient restrictions under the specified H2 vanishing in genuine RM, not all bundles on Y. L030 gives the relative extension composition calculus; L031 realizes one intrinsic Hamiltonian residue with nonzero conormal boundary on genuine RM but not target character or simultaneous connection; L032 excludes the stated two-level block-scalar line extension family. Actual target existence remains open. L033 establishes necessary reverse-morphism cup compatibility and trace radical. L034 gives exact-character higher-rank extensions from actual nonsplit simple constituents and excludes every nonzero contracted symbol in that family. No ordinary-lift or full rank claim for L034; genuine target remains open. L035/L036 realize actual compatible trace-radical reverse maps, including an exact-character nonsemisimple family, but exclude simultaneous operators in the stated common two-level factorization regime. No full rank, ordinary lifts for L036, or genuine target solution. L037/L038 give exact normal-line tower operator algebra and two-symbol rigidity, positive one-direction controls only; no general intrinsic bundle exclusion or target solution. L039/L040 give intrinsic cotangent generator and exterior cup obstructions, including arbitrary multiplicity of the stated distinct cotangent-tangent extension; no simultaneous target or general non-scalar exclusion. L041–L043 establish paired-operator category and scoped modification obstruction, actual simple zero-Chern control; no nonzero ch2 simple object or target solution. L044/L045 realize exact-character nonzero-Chern simple paired object on a special irrational RM comparison, not fixed source, with ordinary obstruction from underlying line summands. No full mixed or transfer claim. L046/L047 exclude positive-target two-level split-line extensions conditionally on block-scalar NS; L048 exact elementary-transform first-jet criterion unconditional in that geometry and extended-line exclusion conditional. No general higher-rank or fixed-source existence claim. L049/L050 give actual full joint cup-image geometry and scoped ambient syzygy residue obstruction without block-scalar NS; no operator, target character, general quotient exclusion or full characteristic rank."
+  "claim_boundary": "HC-R021-A8-CM4-C2 remains unproved. L001-L017 are internal Solve-level results/reductions, not MATHCERT-certified. L014 excludes the finite-incidence gluing family, including arbitrary exposed curve multiplicities; L015 excludes rank-one smooth reduced divisorial representatives; L016/L017 identify the exact cohomological boundary and exclude line-bundle direct summands. A3 seeks a different higher-rank bundle or alternative object; A1/A2 and G3/G6 remain open. No claim of full Hodge conjecture closure, novelty, or certification. L018/L019 construct a smooth-divisor rank-two Serre bundle on a squareclass-preserving auxiliary ray and prove six actual first-order lifts, so 20<=rank(ob_E)<=22; at that stage the two mixed classes, simplicity, and marked component bridge were open. L020 proves nonsimplicity and instability of L018; L021 supplies the pointwise rational-isogeny source component bridge for the source polarization datum; L022 identifies the necessary actual mixed restriction-cokernel test. L023 evaluates it: rank 22 for the general-position complementary disjoint complete-intersection Serre family. Other direct and equivariant routes remain open. L024 constructs a different intrinsic symplectic monad with six ordinary lifts; L025 excludes the positive split rank-two RM monad family with 2C-S ample and gives exact rank 22 for L024 with generic normal residue. No rank-20 representative, nonsplit middle-term exclusion or all-orders result. L026/L027 identify two required nonextendable trace-free residues and exact coupled compatibility for smooth-divisor representatives; no realization theorem, general no-go, or full mixed-class vanishing. L028 realizes both nonzero residues with zero common boundary on a split geometric control; not target character or full mixed vanishing. L029 excludes stable ambient restrictions under the specified H2 vanishing in genuine RM, not all bundles on Y. L030 gives the relative extension composition calculus; L031 realizes one intrinsic Hamiltonian residue with nonzero conormal boundary on genuine RM but not target character or simultaneous connection; L032 excludes the stated two-level block-scalar line extension family. Actual target existence remains open. L033 establishes necessary reverse-morphism cup compatibility and trace radical. L034 gives exact-character higher-rank extensions from actual nonsplit simple constituents and excludes every nonzero contracted symbol in that family. No ordinary-lift or full rank claim for L034; genuine target remains open. L035/L036 realize actual compatible trace-radical reverse maps, including an exact-character nonsemisimple family, but exclude simultaneous operators in the stated common two-level factorization regime. No full rank, ordinary lifts for L036, or genuine target solution. L037/L038 give exact normal-line tower operator algebra and two-symbol rigidity, positive one-direction controls only; no general intrinsic bundle exclusion or target solution. L039/L040 give intrinsic cotangent generator and exterior cup obstructions, including arbitrary multiplicity of the stated distinct cotangent-tangent extension; no simultaneous target or general non-scalar exclusion. L041–L043 establish paired-operator category and scoped modification obstruction, actual simple zero-Chern control; no nonzero ch2 simple object or target solution. L044/L045 realize exact-character nonzero-Chern simple paired object on a special irrational RM comparison, not fixed source, with ordinary obstruction from underlying line summands. No full mixed or transfer claim. L046/L047 exclude positive-target two-level split-line extensions conditionally on block-scalar NS; L048 exact elementary-transform first-jet criterion unconditional in that geometry and extended-line exclusion conditional. No general higher-rank or fixed-source existence claim. L049/L050 give actual full joint cup-image geometry and scoped ambient syzygy residue obstruction without block-scalar NS; no operator, target character, general quotient exclusion or full characteristic rank. L051–L053 give joint annihilation, ambient syzygy exclusion, one-symbol cup control and generic fixed-R threshold r<=2d; no actual simultaneous residue, operator, target or universal geometric exclusion."
 }
