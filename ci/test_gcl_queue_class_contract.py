@@ -43,6 +43,29 @@ def fixture():
 
 
 class ClassTest(unittest.TestCase):
+    def test_exact_bsd_source_review_route(self):
+        repo = "grandchallenge/MATH-PROGRAMME"
+        title = "BSD-53A1-SOURCE-REVIEW-001 — independently check the finite Kato witness normalization"
+        labels = ["gcl-job", DIRECT, "gcl-role:source-audit", "gcl-collab:cooperative"]
+        good = item(repo, 4151, title, labels, "Mathematics")
+        snap = fixture()
+        snap["rows"].append(good)
+        snap["total_count"] += 1
+        self.assertEqual(validate_snapshot(snap)["classes"]["Mathematics"], 3)
+        for changes in (
+            {"issue_number": 4152}, {"title": title + " altered"},
+            {"title": "Ordinary editorial assignment"},
+            {"labels": labels[:-1]}, {"labels": labels + ["gcl-role:verify"]},
+            {"labels": labels + ["gcl-collab:independent"]},
+            {"labels": [x for x in labels if x != DIRECT]},
+        ):
+            bad = copy.deepcopy(snap)
+            bad["rows"][-1].update(changes)
+            with self.subTest(changes=changes), self.assertRaises(QueueIntegrityError):
+                validate_snapshot(bad)
+        with self.assertRaises(QueueIntegrityError):
+            classify(repo, "Unknown source audit", labels, modes=MODES)
+
     def test_math_research_with_direct_pickup(self):
         c,m = classify("grandchallenge/MATH-PROGRAMME",
                        "[GCL-ERDOS] ERDOS-CATALOGUE-0004-S01 — primes",
