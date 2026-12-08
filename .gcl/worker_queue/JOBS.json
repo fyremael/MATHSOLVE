@@ -807,7 +807,7 @@
       "sibling_use_policy": "FORBIDDEN",
       "dispatch_path": "contributions/QTR-C90-SWARM-001/dispatches/QTR-C90-QUAL-SP-C002-B000-IA-001.json",
       "cohort_id": "QTR-C90-SWARM-QUALIFICATION-001",
-      "task_commit": "a2dd8746755cb8b48630250883e449b658813928"
+      "task_commit": "155afe9c0c6f2f426fbd06ed74581544b160e2e3"
     }
   ]
 }
