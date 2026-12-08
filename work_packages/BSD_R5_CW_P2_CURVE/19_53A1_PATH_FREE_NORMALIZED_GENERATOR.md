@@ -10,13 +10,15 @@ Here inv_K on H2(K,Z2(1)) is the inverse limit of the usual finite invariant map
 
 CURVE-57 gives G=Lambda b for any basis b, with residual image UJ, J=F2[[U]]e. The reduction of b at layer one is res(theta), independent of the basis, since its residual coefficient in UJ is a unit. CURVE-58 therefore shows D(b) odd. This proves surjectivity of the continuous Z2-linear map D without an analytic class.
 
-We show D factors through the quadratic character, not the augmentation. By CURVE-56, the rational base localization of every open-S global W-class is in the rational Kummer line. Consequently its Bloch–Kato dual exponential vanishes, by local Tate duality. The ordinary dual exponential on a finite extension is compatible with corestriction via field trace; thus for every z in G, the value at layer one
+We show D factors through the quadratic character without using a dual exponential. The norm identity at layer one is (1+[5])z_1=res(cor(z_1)). By the projection formula for the invariant of cup products, D((1+[5])z) is the pairing over Q2 of loc(z_0) with the corestriction of the Kummer class of P_s. The latter is the Kummer class of the norm point P_s+sigma(P_s). By CURVE-56 the rational base localization of z_0 lies in the rational Kummer line, which is isotropic by local Tate duality. Hence the rational pairing is zero. The integral pairing is zero as well since its target Z2 is torsion-free. Thus D([5]z)=-D(z). The action on the first-layer specialization factors through the finite group of order two, and this identity therefore extends by continuity to the character Lambda→Z2, U→-2. Since D(b) is odd, it induces an isomorphism
+    G/(U+2)G --> Z2.
+In particular z generates the entire Lambda-module G if and only if D(z) is odd: writing z=f(U)b, D(z)=f(-2)D(b), and f(-2) mod2=f(0) mod2. This exact integral character detector is independent of analytic normalization and even of the exp/log comparison.
+
+To describe its dual-exponential realization, use the ordinary dual exponential compatible with corestriction via field trace. The rational base Kummer condition implies the base dual exponential vanishes, hence for every z in G the value at layer one
     exp*(loc(z_1)) = x(z) omega
 satisfies x(z)+sigma(x(z))=0. Here omega is the actual minimal invariant differential, with its standard Tate twist understood. The principal polarization and exponential/Kummer compatibility give, up to the common orientation sign,
     D(z)=Tr_K/Q2(x(z) log_omega(P_s)).
-These are the ordinary de Rham dual exponential and unaveraged trace, as in Berger, Bloch and Kato's Exponential Map, pp100–101, Prop II.5 p116, and Kato 9.3–4. No integral sign projector occurs. Since sigma acts on x(z) by -1 and exp* is Galois equivariant, D([5]z)=-D(z). The action on the first-layer specialization factors through the finite group of order two, and this identity therefore extends by continuity to the character Lambda→Z2, U→-2. Since D(b) is odd, it induces an isomorphism
-    G/(U+2)G --> Z2.
-In particular z generates the entire Lambda-module G if and only if D(z) is odd: writing z=f(U)b, D(z)=f(-2)D(b), and f(-2) mod2=f(0) mod2.
+These are the ordinary de Rham dual exponential and unaveraged trace, as in Berger, Bloch and Kato's Exponential Map, pp100–101, Prop II.5 p116, and Kato 9.3–4. No integral sign projector occurs.
 
 The formal logarithm has anti-invariant coefficient B odd: log(P_s)=A+B s, with B=1 modulo 2 by the odd denominators in the power series (protected MATHFORGE #703 replay). Write x(z)=a/(2s), a in Q2. Then D(z)=±aB. Thus the exact lattice of dual-exponential values of these integral global norm-compatible classes is
     x(G)=(1/(2 sqrt2)) Z2,
