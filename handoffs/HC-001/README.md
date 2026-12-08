@@ -38,7 +38,7 @@ The protected MATHCERT WP00 disposition remains `qualified_semantic_and_conditio
 
 ## Active Route A frontier
 
-- **L054–L056:** [intrinsic common annihilators and determinantal pencils](../../work_packages/HC_R021_P4_INTRINSIC_DETERMINANTAL_PENCILS.md). Nonsplit R has full common annihilators but fails joint generator equation. Smooth special determinantal Z with genuinely intrinsic quotient line gives actual simultaneous residues and first jets at rank two, using known zero-Chern G; Delta=0. Exact rank-two target is pushed pencil fiber class i_*A²+S³/12+kq H³/3; explicit ambient projection, Hodge index inequality and primitive square. Seek independently constructed pencil of that full class, then both exact jets and full eight relations.
+- **L054–L056:** [intrinsic common annihilators and determinantal pencils](../../work_packages/HC_R021_P4_INTRINSIC_DETERMINANTAL_PENCILS.md). Nonsplit R has full common annihilators but fails joint generator equation. Smooth special determinantal Z with genuinely intrinsic quotient line gives actual simultaneous residues and first jets at rank two, using known zero-Chern G; Delta=0. Exact rank-two target is pushed pencil fiber class i_*A²+S³/12+kq H³/3; explicit ambient projection, Hodge index inequality and primitive square. Existing L018 auxiliary-ray normalized bundle yields actual exact-character pencil, retaining its six ordinary relations and known L023 full mixed failure; seek same-object paired polar/jet realization and full eight relations.
 
 - **L051–L053:** [joint residue annihilation and geometric threshold](../../work_packages/HC_R021_P4_JOINT_RESIDUE_ANNIHILATION.md). Both matrix residue equations force all h_i cup e and h_i s_j zero. Ambient-extendable syzygies excluded without full-image hypothesis; actual high-B residue requires Hom(L,R)=0. Rank-four actual quotient data satisfy both matrix cup equations for one symbol only. General sufficiently positive Z with fixed R and d<r<=2d cannot have two actual residues; special Z, varying R, intrinsic quotients remain open. No positive simultaneous residue or operator.
 
@@ -115,7 +115,7 @@ Perry's worked Markman application concerns the earlier abelian-sixfold construc
 
 ## Smallest safe next tranche
 
-L054–L056 supply intrinsic common annihilators (not sufficient for generator pairings), an actual special intrinsic pencil with both projective operators, residues and first jets but zero discriminant, and exact rank-two fiber curve-class target. Construct an actual pencil on a smooth special surface of class 2A satisfying the full class identity (C) and Hodge index condition (P), then independently solve the two polar/jet systems without assuming a target bundle. Full eight relations, L021 and Route G remain open. No target or certification.
+L054–L056 supply intrinsic common annihilators (not sufficient for generator pairings), an actual special intrinsic pencil with both projective operators, residues and first jets but zero discriminant, and exact rank-two fiber curve-class target. L018 supplies an auxiliary-ray pencil of class (C) by determinant presentation; the known L023 object's full mixed failure is unchanged. Find a new pencil satisfying (C), (P) and both actual polar/jet systems on the same object, without assuming a target bundle. Full eight relations, L021 and Route G remain open. No target or certification.
 
 ## Material dependencies and boundaries
 
