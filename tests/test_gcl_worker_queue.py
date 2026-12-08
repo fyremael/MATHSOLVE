@@ -120,6 +120,23 @@ class WorkerQueueTest(unittest.TestCase):
         ):
             return queue.process(event, comments, now)
 
+    def test_closed_and_control_only_claims(self):
+        with tempfile.TemporaryDirectory() as td:
+            root=Path(td);event=self.make_repo(root);now=datetime(2026,10,5,tzinfo=timezone.utc)
+            event["issue"]["state"]="closed"
+            self.assertEqual(self.run_process(root,event,[],now)["outcome"],"REJECTED_CLOSED_ISSUE")
+            jpath=root/".gcl/worker_queue/JOBS.json";reg=json.loads(jpath.read_text())
+            dpath=root/"dispatches/D-1.json";d=json.loads(dpath.read_text())
+            did="QTR-C90-QUAL-SP-C002-B000-IA-002"
+            reg["jobs"][0].update(dispatch_id=did,issue_number=1532);jpath.write_text(json.dumps(reg))
+            d.update(dispatch_id=did,github_issue_number=1532);dpath.write_text(json.dumps(d))
+            event["issue"].update(number=1532,state="open",labels=[{"name":"gcl-state:available"}])
+            self.assertEqual(self.run_process(root,event,[],now)["outcome"],"REJECTED_CONTROL_ACTOR")
+            event["comment"]["user"]["login"]="fyremael"
+            self.assertEqual(self.run_process(root,event,[],now)["outcome"],"RESERVED")
+            event["issue"]["labels"]=[]
+            self.assertEqual(self.run_process(root,event,[],now)["outcome"],"REJECTED_QUALIFICATION_WITHDRAWN")
+
     def test_claim_second_claim_expiry_and_release(self):
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)

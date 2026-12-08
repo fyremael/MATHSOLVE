@@ -190,6 +190,18 @@ def process(event: dict[str, Any], comments: list[dict[str, Any]], when: datetim
     }
 
     if body == "/claim":
+        if issue.get("state") == "closed":
+            return {**common, "outcome":"REJECTED_CLOSED_ISSUE","labels_add":[],"labels_remove":[],
+                    "response":"CLAIM REJECTED - issue is closed."}
+        if number in (1497,1532):
+            if issue.get("state")!="open":
+                raise QueueError("live qualification issue state missing")
+            if number==1532 and (dispatch_id!="QTR-C90-QUAL-SP-C002-B000-IA-002" or actor!="fyremael"):
+                return {**common, "outcome":"REJECTED_CONTROL_ACTOR","labels_add":[],"labels_remove":[],
+                        "response":"CLAIM REJECTED - controlled engineering replay is operator-only."}
+            if active is None and "gcl-state:available" not in {x["name"] for x in issue.get("labels",[])}:
+                return {**common, "outcome":"REJECTED_QUALIFICATION_WITHDRAWN","labels_add":[],"labels_remove":[],
+                        "response":"CLAIM REJECTED - qualification not available."}
         if protected_result_exists(dispatch_id):
             return {**common, "outcome": "REJECTED_RESULT_ALREADY_PROTECTED", "labels_add": ["returned"], "labels_remove": ["available", "reserved"],
                     "response": "CLAIM REJECTED — a protected result already exists for this dispatch."}
@@ -250,11 +262,17 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--event", type=Path, required=True)
     parser.add_argument("--comments", type=Path, required=True)
+    parser.add_argument("--live-issue", type=Path)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--now")
     args = parser.parse_args()
     try:
         event = load_json(args.event)
+        if args.live_issue:
+            live=load_json(args.live_issue)
+            if live.get("number")!=event["issue"]["number"] or live.get("title")!=event["issue"]["title"]:
+                raise QueueError("live issue identity drift")
+            event["issue"]=live
         comments = load_json(args.comments)
         if not isinstance(comments, list):
             raise QueueError("comments payload must be a JSON list")

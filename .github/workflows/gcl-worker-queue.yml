@@ -54,6 +54,7 @@ jobs:
         run: |
           set -euo pipefail
           gh api --paginate "repos/$GITHUB_REPOSITORY/issues/$ISSUE_NUMBER/comments?per_page=100" | jq -s 'add' > "$RUNNER_TEMP/issue-comments.json"
+          gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE_NUMBER" > "$RUNNER_TEMP/live-issue.json"
 
       - name: Evaluate queue command against protected state
         id: evaluate
@@ -61,6 +62,7 @@ jobs:
         run: |
           python ci/gcl_worker_queue.py \
             --event "$GITHUB_EVENT_PATH" \
+            --live-issue "$RUNNER_TEMP/live-issue.json" \
             --comments "$RUNNER_TEMP/issue-comments.json" \
             --output "$RUNNER_TEMP/queue-candidate.json"
           python ci/gcl_active_reservation_capacity.py \

@@ -807,7 +807,20 @@
       "sibling_use_policy": "FORBIDDEN",
       "dispatch_path": "contributions/QTR-C90-SWARM-001/dispatches/QTR-C90-QUAL-SP-C002-B000-IA-001.json",
       "cohort_id": "QTR-C90-SWARM-QUALIFICATION-001",
-      "task_commit": "155afe9c0c6f2f426fbd06ed74581544b160e2e3"
+      "task_commit": "b6af4bad3349b87c811cf7cfd48d2dbed8693fe8"
+    },
+    {
+      "dispatch_id": "QTR-C90-QUAL-SP-C002-B000-IA-002",
+      "issue_number": 1532,
+      "role": "VERIFY",
+      "self_claimable": true,
+      "reservation_ttl_minutes": 65,
+      "collaboration_mode": "STAGED_DISCLOSURE",
+      "visibility_phase": "BLIND_COLLECTION",
+      "sibling_use_policy": "FORBIDDEN",
+      "dispatch_path": "contributions/QTR-C90-SWARM-001/dispatches/QTR-C90-QUAL-SP-C002-B000-IA-002.json",
+      "cohort_id": "QTR-C90-SWARM-CONTROL-001",
+      "task_commit": "b6af4bad3349b87c811cf7cfd48d2dbed8693fe8"
     }
   ]
 }
