@@ -3,6 +3,7 @@
   "agent_ref": "GCL-ZERO-CONTEXT-QTR-WORKER",
   "algebra": "sum_product_bsc_p_0_1",
   "archive_sha256": "678b39b09023f0adb854a9b0cc28ce0b85c9379e149b0103cfe94a7e4ad0fece",
+  "archive_transport": "QTR_C90_RELEASE_ARCHIVE/1",
   "artifact_id": 10442610733,
   "assignment": "QTR-C90-QUAL-SP-C002-B000-IA-001",
   "batch": 0,

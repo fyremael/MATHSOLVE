@@ -27,6 +27,47 @@ def fetch(url, p, sha, end):
             if not b:break
             f.write(b)
     require(digest(p)==sha,"input digest mismatch: "+p.name)
+RELEASE = "https://github.com/grandchallenge/QUANTUM-TECHNOLOGIES/releases/download/qtr-c90-frozen-inputs-001/"
+# Exact previously published input-only asset identities. The archive and the
+# extracted graph are independently verified; URLs from issue text are never used.
+RELEASE_ARCHIVES = {
+    10442610733: ("sum_product_bsc_p_0_1", 1123440662, "678b39b09023f0adb854a9b0cc28ce0b85c9379e149b0103cfe94a7e4ad0fece", "2efe52e17c6d66920b23738987818184657caf479c60c78712dff6db4a306bde"),
+    10442242798: ("soft_tropical_base_2", 1123440794, "c4fa41b35ad5e88e4e58ca9816c78dd296d170a5d86cf9087c51b4fdcce138e8", "9647b3e7fb2ee7f6f87d7e3fe6ce6779bd756e100f86f3dc13e7dc5385b5df9a"),
+    10442143252: ("min_plus_hamming", 1123501521, "6b9c94bd62cd4b3818396bc2c48b66cfe63958d37ce8d5ab2b846d0fb701d38f", "dd58a7e0c59626032d8714827d9f1097a33a78fd426c7d972407b32340890bb0"),
+}
+def release_identity(job):
+    require(job.get("qualification_only") is True and job.get("archive_transport")=="QTR_C90_RELEASE_ARCHIVE/1", "release transport not qualified")
+    alg,size,sha,graph=RELEASE_ARCHIVES[job["artifact_id"]]
+    require((job["algebra"],job["archive_sha256"],job["graph_sha256"])==(alg,sha,graph),"release identity mismatch")
+    return RELEASE+str(job["artifact_id"])+".zip",size,sha
+
+def stage_archive(job,arc,end):
+    if job.get("archive_transport") is None:
+        with arc.open("xb") as out:
+            sp.run(["gh","api",f"repos/grandchallenge/QUANTUM-TECHNOLOGIES/actions/artifacts/{job['artifact_id']}/zip"],stdout=out,check=True,timeout=max(1,end-time.time()-900))
+        require(digest(arc)==job["archive_sha256"],"graph archive digest mismatch")
+        return
+    url,size,sha=release_identity(job)
+    stop=end-900
+    require(time.time()<stop,"insufficient archive staging time")
+    part=arc.with_suffix(".partial")
+    h=hashlib.sha256(); n=0
+    try:
+        with urllib.request.urlopen(url,timeout=max(1,min(60,stop-time.time()))) as r,part.open("xb") as f:
+            while True:
+                require(time.time()<stop,"archive staging time exhausted")
+                chunk=r.read(1<<20)
+                if not chunk:break
+                n+=len(chunk)
+                require(n<=size,"archive exceeds exact size")
+                f.write(chunk);h.update(chunk)
+            require(n==size and h.hexdigest()==sha,"release archive size or digest mismatch")
+            f.flush();os.fsync(f.fileno())
+        require(not arc.exists(),"archive destination exists")
+        os.replace(part,arc)
+    finally:
+        part.unlink(missing_ok=True)
+
 def now():return dt.datetime.now(dt.timezone.utc)
 def api(path):return sp.check_output(["gh","api",path],timeout=60)
 def observe(job):
@@ -79,9 +120,7 @@ def main():
     sel=HERE/job["selector_file"]
     require(digest(sel)==job["selectors_sha256"],"selector digest mismatch")
     arc=w/"graph.zip"
-    with arc.open("xb") as out:
-        sp.run(["gh","api",f"repos/grandchallenge/QUANTUM-TECHNOLOGIES/actions/artifacts/{job['artifact_id']}/zip"],stdout=out,check=True,timeout=max(1,end-time.time()-900))
-    require(digest(arc)==job["archive_sha256"],"graph archive digest mismatch")
+    stage_archive(job,arc,end)
     graph=w/("compiled-"+job["algebra"]+".qtrbin")
     with zipfile.ZipFile(arc) as z, graph.open("xb") as out:
         with z.open(graph.name) as f:
