@@ -1,0 +1,61 @@
+# CURVE-62–64 — exact integral second cohomology and base specialization for 53a1
+
+Status: bounded internal mathematical theorem for the ordinary open-S real cyclotomic complex; independent of the actual Kato period and reciprocity normalization. No source admission, certification, historical R5 reopening or uniform BSD claim.
+
+Continuation MATHSOLVE #1396. Entering protected main c76f303b3a57d60ab8e67bba42978a2af05e7cdd. Protected dependencies: CURVE-37–39 theorem blob 3ba3b7b232d14d7f59e8e40cb9077983f22d6061; CURVE-52–54 theorem blob 12d29dc4263d798128fd7fa8000d0bb2ca38e26e; CURVE-55–57 merge bb6cd4020167b2325918fa29e81f29a5a003a106, theorem blob 32bbd8af8c7908d94dfa13f44ab4c85cf0c03a18; CURVE-58 merge 748223a5e263d983ed980fd84422d38f730447f3; CURVE-59–61 merge f48c0c071486a4ce99bdc1278dec924036391bcc, theorem blob 7838148b871198cad6b3b2f699268e66868f076f. Current GCL functional separation permits ordinary same-system logical audits; the source decision is separate. The alternate chord-law and finite norm enumeration in closed #1522 are corroborating evidence, not a second theorem admission. The actual advance here is the exact integral second-cohomology group and specialization index.
+
+Write E=53a1, T=T2(E), V=E[2], S={2,53,infinity}, Q_n the degree-2^n real cyclotomic number field, Lambda=Z2[[U]], U=[5]-1, A=F2[[U]]. Put G=H1_Iw(T), J=H1_Iw(V), H=H2_Iw(T), all ordinary global open-S. Use the existing protected results G=Lambda b free rank one, J=A e free rank one, e_0=theta, image(G/2G)=UJ and H a finite Z2-module of rank one with one nonzero cyclic finite 2-primary summand. In this document "finite Z2-module" means finitely generated over Z2. The ordinary base H1(Q,T) is Z2 times the Kummer class of P=(0,0), by CURVE-56, and H1(Q,V) has the cubic square-class basis theta,u,pi. Our notation for local cohomology includes the primes specified in S, not a modified Selmer complex.
+
+Classical inputs: local Tate duality for finite modules and its integral/discrete limit; the duality of connecting maps for a short exact coefficient sequence (cup-product Leibniz rule); the monic-cubic Kummer map including its standard extension at a two-torsion point; the Tate uniformization theorem for split multiplicative reduction (E(F)=F^*/q^Z, v(q)=v(minimal discriminant)); finite-module Poitou–Tate as already used in CURVE-52 and 57. References for these classical interfaces: Sharifi, Iwasawa Theory, Appendix A, https://math.ucla.edu/~sharifi/notes/iwasawa-app-a.html ; Silverman, Advanced Topics in the Arithmetic of Elliptic Curves, Ch. V (Tate curves); the protected cubic descent and local pairings above. No specialized analytic source hypothesis is added.
+
+## CURVE-62. The exact local torsion in the real tower
+
+At 2 let F0=Q2, F_infty the local real cyclotomic Z2-extension and K=Q2(b) the ramified quadratic factor of the cubic etale algebra. The simple root of theta^3-theta²+4theta-2 is r=7 mod32; the remaining root b satisfies b²=(1-r)b-2/r, hence b²=2b-6 mod8. The field K has rational square class -53 (3 mod8), disjoint from F_infty by CURVE-39. In the monic cubic model Y²=X³-3X²+8X+16, the three roots are X_theta=-2+2theta-theta². There is a unique nonzero rational local two-torsion point R=(X_r,0). The residual local image remains C2 throughout the real tower, so this remains the only nonzero two-torsion point at every layer.
+
+The extended two-descent Kummer class of R has quadratic component X_r-X_b. Its simple component is the product of the two nonzero root differences, as follows by extending the x-coordinate descent map at a two-torsion point; in particular the total class is in the norm kernel. Now X_r=3 mod8 and X_b=4 mod8, so
+    X_r-X_b=7 mod 8 O_K.
+This has square class -1 in K, by Hensel since v_K(8)=6>2v_K(2)=4. It is not a square in K F_infty. Indeed K F_infty/K is procyclic with unique quadratic subextension K(sqrt2); sqrt(-1) is neither in K nor in K(sqrt2), as the three quadratic subfields of the biquadratic Q2(sqrt(-53),sqrt2) have classes -53,2,-106, none equal to -1. Thus the Kummer class of R is nonzero at every finite real layer. No point of order four can exist there: its double would be R. Any point of higher 2-power order would give one of order four. Consequently
+    E(F_infty)[2^infty]=<R> ~= Z/2.
+This computes the actual torsion, not just its number of generators or the torsion in the formal subgroup.
+
+At 53 there is one prime at every layer, and the local tower is the full unramified Z2-extension because 53=5 mod8 generates the sign-free cyclotomic group. At the first nontrivial layer the multiplicative reduction splits (a_53=-1), and its Tate parameter q has valuation 1 because the minimal discriminant has valuation 1. The unramified extensions preserve this valuation. At any finite split layer a 2^m-torsion class in the Tate quotient F^*/q^Z has a representative x satisfying x^(2^m)=q^k. Taking valuations shows 2^m divides k. Dividing x by q^(k/2^m) shows that the torsion class is represented by an actual 2^m-root of unity. Conversely all such roots in F give torsion; the embedding is injective because q has positive valuation. Every 2-power root of unity occurs in the unramified Z2-tower (53 has 2-power order modulo 2^m). Thus
+    E((Q_infty)_53)[2^infty] ~= mu_(2^infty)
+equivariantly for the split Tate uniformization over the first layer. The action of the square of arithmetic Frobenius on this torsion is exponentiation by 53²; we only need it to be nontrivial. We need not identify the descent action of Frobenius itself across nonsplit multiplicative reduction.
+
+Let L_l=H2_Iw(Q_l,T) for the corresponding local tower. Finite local duality using actual Weil self-duality, followed by inverse limits in coefficient modulus and layers, identifies L_l with the Pontryagin dual of the union of local torsion groups. In detail H2(F_n,T/2^m) is dual to H0(F_n,E[2^m]); coefficient projections dualize to the inclusions E[2^m] into E[2^(m+1)], and corestriction dualizes to restriction. Finite inverse systems satisfy Mittag-Leffler. Therefore
+    L_2 ~= Z/2,  L_53 ~= Z2.
+On L_2 the tower action is trivial. On L_53 the square of Frobenius acts by the inverse of 53² on the dual, hence its invariant subspace under the cyclotomic group is zero. This does not rely on a guessed full Frobenius convention.
+
+## CURVE-63. The exact global torsion exponent
+
+We compute the local integral connecting homomorphism
+    beta_2:H1(Q2,V) -> H2(Q2,T)[2]
+from 0 -> T --2--> T -> V -> 0 on the class theta.
+
+Under local Tate duality this connecting homomorphism is adjoint, up to sign, to the connecting homomorphism H0(Q2,E[2^infty]) -> H1(Q2,V) of 0 -> V -> E[2^infty] --2--> E[2^infty] -> 0. This is the usual naturality of the cohomology pairings with connecting maps, obtained by the cup-product Leibniz rule on lifts; finite coefficient sequences and passage to the limits give the same identity. Its value at R is the Kummer cocycle of R using a half in E[4]. Consequently beta_2(theta) evaluated on R is the residual Tate pairing of theta with Kummer(R), with nonzero invariant 1/2 meaning a nonzero character of <R>.
+
+Calculate the pairing directly. The permutation module of the three nonzero two-torsion points splits orthogonally into the constant line and the sum-zero plane V; on the latter its dot product is the Weil pairing. In the local cubic algebra Q2 x K, the class theta is represented in the quotient by rational diagonal square classes by (r,b), or (1,b/r). Changing by a diagonal does not change its pairing with a norm-kernel class. Thus the sign of its pairing with Kummer(R) is
+    (b/r, X_r-X_b)_K=(b/r,-1)_K.
+The simple component of Kummer(R) makes no contribution to this representative. Using the norm projection formula gives
+    (b/r,-1)_K=(2/r³,-1)_2=-1,
+since the odd part of 2/r³ is 7 mod8. Alternatively the exhaustive norm enumeration of #1522 excludes 7 as a norm from K(sqrt(b/r)): the two methods agree. Hence beta_2(theta) is nonzero. The companion replay checks the exact arithmetic and both square-class/norm tests. The pairing is not a Kato-source calculation.
+
+Let e be the residual Iwasawa generator with base specialization theta. Apply the integral coefficient sequence over the real cyclotomic ring. The connecting map beta_Iw:J -> H[2] has kernel UJ by CURVE-57. Naturality with specialization and localization says that the image of beta_Iw(e) in H2(Q2,T)[2] is beta_2(theta), just proved nonzero. In particular the localization map H[2] -> L_2[2] is nonzero, because base local specialization factors through L_2. This conclusion does not need integral specialization to be surjective.
+
+Global localization H -> L_2 direct sum L_53 is onto. At every finite modulus and layer the last Poitou–Tate term is dual to global invariants of the Tate dual; they vanish by the residual S3 property (a nonzero finite invariant would give a nonzero residual invariant by taking a multiple). Real Tate corrections are zero as in CURVE-52. Therefore finite global H2 surjects onto the two local H2 groups. Passing to the inverse limit preserves surjectivity for finite groups, with the same Shapiro/compact coefficient identifications as CURVE-53. Thus the integral localization is a surjection onto Z/2 direct sum Z2, and it is equivariant.
+
+Write H as a Z2-module Z2 direct sum Z/2^k, k>=1, by CURVE-57. The order-two element of its cyclic torsion maps nontrivially to Z/2 by the preceding connecting calculation. If k>=2 this is impossible: the order-two element is divisible by two in the cyclic torsion and every homomorphism to Z/2 kills such elements. Hence k=1. The surjection H -> L_2 direct sum L_53 is now an isomorphism: its kernel has rank zero and is disjoint from H[2], which is all the torsion. This gives the exact result
+    H2_Iw(T) ~= L_2 direct sum L_53 ~= Z/2 direct sum Z2
+as Z2-modules, with the first isomorphism equivariant. In particular H[U]=Z/2, since the action on L_2 is trivial and L_53 has no invariants. The cohomology at 53 is not being identified with the finite summand, nor is a conventional ordinary Selmer mu invariant asserted.
+
+## CURVE-64. Exact base index and an equivalent generator test
+
+Use the integral specialization exact sequence for multiplication by U on the free compact coefficient module. It gives
+    0 -> G/UG -> H1(Q,T) -> H[U] -> 0,
+where the first map is the actual base-field specialization (global invariants vanish). We already know H1(Q,T)=Z2 kappa(P), P=(0,0). Since the final group is exactly Z/2, the specialization image is precisely
+    image(G -> H1(Q,T))=2 Z2 kappa(P).
+Thus the base value of every Lambda-generator b of G is 2 times a Z2-unit times kappa(P). The factor is exactly two, not an unspecified positive power of two. Conversely for z=f(U)b the base value is 2 v f(0) kappa(P), v odd, so it is twice a primitive Mordell–Weil Kummer class if and only if z generates the whole ordinary Lambda-module. This is equivalent to the quadratic-character detector D(z) being odd by CURVE-59. A generator may therefore have zero reduction at the base but have an exactly determined integral divisibility there.
+
+Under the earlier named source interfaces, the primitive-input normalized Kato class would have D odd, and its base specialization would be exactly twice a unit multiple of the Kummer generator. This is a precise arithmetic normalization target, not a claim that the actual Kato class has been evaluated. For the specified smoothed auxiliary system additional explicit scalar factors remain and must not be silently removed at augmentation. The selected-instance source and determinant comparison and the leading-term relation remain separate. No uniform theorem follows.
+
+Evidence: companion exact replay, plus protected CURVE-58 and 59 calculations. Trust quartet: proved exact local torsion, global integral H2 and specialization index with the named classical duality/Tate inputs; checked exact square-class congruences and norm exclusion; open actual source-normalized Kato value and its leading-term identification; independent certification not claimed. No new CI workflow.
