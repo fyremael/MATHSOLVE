@@ -25,6 +25,9 @@ PROJECT_NUMBER = 2
 QUEUE_CLASSES = ("Editorial", "Mathematics")
 DIRECT = "gcl-pickup:direct-editorial"
 SOURCE_ROLE = "gcl-role:source-audit"
+BSD_SOURCE_REVIEW_TITLE = "BSD-53A1-SOURCE-REVIEW-001 — independently check the finite Kato witness normalization"
+BSD_SOURCE_REVIEW_NUMBER = 4151
+BSD_SOURCE_REVIEW_LABELS = {"gcl-job", DIRECT, SOURCE_ROLE, "gcl-collab:cooperative"}
 ERDOS_TITLE = re.compile(r"^(?:\[GCL-ERDOS\]\s+)?ERDOS-CATALOGUE-\d{4}-S\d{2}\b")
 ERDOS_CRITIC_TITLE = re.compile(
     r"^ERDOS (\d{1,4}) — critical source and lemma review of ERDOS-(\d{3})-"
@@ -72,6 +75,12 @@ def classify(repository: str, title: str, labels: Iterable[str],
         bound = R41_TRACKS.get(title)
         if not bound or bound[0] not in ls or "gcl-collab:cooperative" not in ls:
             raise QueueIntegrityError("invalid Erdős #41 research specialist route")
+        return "Mathematics", mode
+    if repository == "grandchallenge/MATH-PROGRAMME" and title.startswith("BSD-53A1-SOURCE-REVIEW-"):
+        if (title != BSD_SOURCE_REVIEW_TITLE or not BSD_SOURCE_REVIEW_LABELS <= ls
+                or {x for x in ls if x.startswith("gcl-role:")} != {SOURCE_ROLE}
+                or {x for x in ls if x.startswith("gcl-collab:")} != {"gcl-collab:cooperative"}):
+            raise QueueIntegrityError("invalid BSD source-review route")
         return "Mathematics", mode
     erdos = bool(ERDOS_TITLE.search(title))
     role = SOURCE_ROLE in ls
@@ -141,6 +150,10 @@ def validate_snapshot(snapshot: dict, *, require_views: bool = False) -> dict:
             bound = R41_TRACKS.get(title)
             if not bound or bound[1] != n:
                 raise QueueIntegrityError(f"{repo}#{n}: ERDOS-041 identity drift")
+        if repo == "grandchallenge/MATH-PROGRAMME" and (
+                n == BSD_SOURCE_REVIEW_NUMBER or title.startswith("BSD-53A1-SOURCE-REVIEW-")):
+            if n != BSD_SOURCE_REVIEW_NUMBER or title != BSD_SOURCE_REVIEW_TITLE:
+                raise QueueIntegrityError(f"{repo}#{n}: BSD source-review identity drift")
         cls, mode = classify(repo, title, labels)
         if row.get("queue_class") != cls:
             raise QueueIntegrityError(f"{repo}#{n}: Queue Class {row.get('queue_class')!r}, expected {cls!r}")
