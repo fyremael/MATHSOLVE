@@ -599,8 +599,25 @@
       "github_issue_number": 1497,
       "issue_body_sha256": "72e7a851e59982abe76221ceb8e8f3b9767c34c8beca589fad6b0e089353534f",
       "task_path": "handoffs/QTR-C90-SWARM-001/QTR-C90-QUAL-SP-C002-B000-IA-001.md",
-      "task_commit": "155afe9c0c6f2f426fbd06ed74581544b160e2e3",
-      "task_sha256": "5002dd66afd5b3e93350cf714166b99342ad93b647a23878476f8f687726d3c8",
+      "task_commit": "b6af4bad3349b87c811cf7cfd48d2dbed8693fe8",
+      "task_sha256": "11fe626cfdde04b10618f7a966c490a7af5d0c678eadd00bf1e7d6eea328e672",
+      "allowed_dispositions": [
+        "FINITE_CERTIFICATE",
+        "EXACT_BLOCKER"
+      ],
+      "allowed_external_sources": [
+        "PROTECTED_PACKET_ONLY"
+      ],
+      "campaign": "QTR-C90-SWARM-001"
+    },
+    {
+      "dispatch_id": "QTR-C90-QUAL-SP-C002-B000-IA-002",
+      "dispatch_path": "contributions/QTR-C90-SWARM-001/dispatches/QTR-C90-QUAL-SP-C002-B000-IA-002.json",
+      "github_issue_number": 1532,
+      "issue_body_sha256": "8e4a2fb564c1dc2aa48817d06918ed3cf192d33ed3a0c9af6ffa262466c019ca",
+      "task_path": "handoffs/QTR-C90-SWARM-001/QTR-C90-QUAL-SP-C002-B000-IA-002.md",
+      "task_commit": "b6af4bad3349b87c811cf7cfd48d2dbed8693fe8",
+      "task_sha256": "740436d3137a57647ab2a2f947d9ab53cda484a2f543eeaaacefe4c5037a9583",
       "allowed_dispositions": [
         "FINITE_CERTIFICATE",
         "EXACT_BLOCKER"

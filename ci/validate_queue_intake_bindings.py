@@ -65,6 +65,7 @@ def validate(root:Path=ROOT)->list[str]:
         if dispatch.get("campaign") == "QTR-C90-SWARM-001":
             pilot = {'QTR-C90-SP-C002-B000-IA-001': 1328, 'QTR-C90-ST-C001-B000-IA-001': 1329, 'QTR-C90-MP-C001-B000-IA-001': 1330}
             pilot.update({'QTR-C90-SP-C002-B001-IA-001': 1347, 'QTR-C90-SP-C002-B002-IA-001': 1348, 'QTR-C90-ST-C001-B001-IA-001': 1349, 'QTR-C90-ST-C001-B002-IA-001': 1350, 'QTR-C90-MP-C001-B001-IA-001': 1351, 'QTR-C90-MP-C001-B002-IA-001': 1352})
+            pilot["QTR-C90-QUAL-SP-C002-B000-IA-002"] = 1532  # separate operator-only control
             pilot["QTR-C90-QUAL-SP-C002-B000-IA-001"] = 1497  # bounded qualification-only successor
             if (pilot.get(did) != job.get("issue_number")
                     or b.get("task_path") != f"handoffs/QTR-C90-SWARM-001/{did}.md"
