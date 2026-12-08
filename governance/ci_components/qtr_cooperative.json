@@ -1,0 +1,13 @@
+{
+  "contract_id": "GCL-CIR-001",
+  "version": "1.0.0",
+  "component_id": "qtr_cooperative",
+  "owner": "MATHSOLVE cooperative execution engineering",
+  "paths": {
+    "exact": ["tests/test_qtr_qualification_archive.py"],
+    "prefixes": [],
+    "test_prefixes": []
+  },
+  "depends_on": [],
+  "checks": ["solve-ledgers-native"]
+}

@@ -290,6 +290,7 @@ jobs:
           python ci/gcl_worker_queue_project_status.py --help >/dev/null
           python ci/gcl_worker_queue.py --help >/dev/null
           python -m unittest tests/test_gcl_worker_queue.py tests/test_gcl_worker_queue_intake_binding.py -v
+          python -m unittest tests/test_qtr_qualification_archive.py -v
       - name: Validate campaign-specific intake interfaces
         if: needs.impact.outputs.campaign_ledgers_required != 'false'
         run: |
