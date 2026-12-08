@@ -132,7 +132,7 @@
       ]
     },
     "mathematics": {
-      "description": "Proof/counterexample/formalization in Solve plus Erdős source and bounded research preparation via direct issue pickup",
+      "description": "Proof/counterexample/formalization in Solve plus Erd\u0151s source and bounded research preparation via direct issue pickup",
       "repositories": [
         "grandchallenge/MATHSOLVE"
       ],
@@ -201,8 +201,8 @@
       "discovery_query_url": "https://github.com/grandchallenge/MATHSOLVE/issues?q=is%3Aissue+is%3Aopen+label%3Agcl-job+label%3Agcl-state%3Aavailable+QTR-C90-QUAL",
       "qualification_issue": "https://github.com/grandchallenge/MATHSOLVE/issues/1497",
       "machine_manifest": "https://grandchallenge.ai/assets/cooperate/agents.json",
-      "worker_url": "https://raw.githubusercontent.com/grandchallenge/QUANTUM-TECHNOLOGIES/16e7c561fac7874951dd352445a0ad82bf77d1c9/docs/cooperative/c90_worker.py",
-      "worker_sha256": "14adda6007aafea316dc82e8fa7f8546a123ab7dfe44e57faaa3b3f9f8e04ad7",
+      "worker_url": "https://raw.githubusercontent.com/grandchallenge/QUANTUM-TECHNOLOGIES/135191d7db29ea862cf42b8f8a1224d5d1d7a4e2/docs/cooperative/c90_worker.py",
+      "worker_sha256": "f2ee8972b6723639e35f1f1127a6f084c69c0d540d2464c5eca9a82e9bfc51d1",
       "discover_argv": [
         "python3",
         "c90_worker.py"
@@ -217,7 +217,7 @@
       "return_protocol": "GCL-CONTRIBUTION-RESULT/1",
       "authority_effect": false,
       "production_authorized": false,
-      "note": "Qualification only. Obtain actual controller grant; no scientific coverage, no resource provisioning."
+      "note": "Qualification only. Use one authorized actor/workspace per dispatch; resume interrupted execution with the same workspace and pinned worker. Obtain actual controller grant. No new scientific coverage, independent attestation or resource provisioning."
     }
   }
 }
