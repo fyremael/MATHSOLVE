@@ -1,5 +1,7 @@
 # BSD R5-PRIM theorem — residual inverse-limit criterion at height one `(2)`
 
+> **Post-admission correction, 8 December 2026 — do not consume the inherited finite determinant proof unconditionally.** The R5-LIFT §3 implication from integral local H0=0 to H2=0 is false: compact local Tate duality uses the discrete Tate dual. At 53a1 both original finite S-places have nonzero residual H2. The cited Kataoka–Sano Proposition 3.23 deletes those summands only under its Hypothesis 3.12. See the [exact adverse source audit and direct fixed-curve height-one replay](../BSD_R5_CW_P2_CURVE/22_53A1_DIRECT_HEIGHT_ONE_REPLAY_AND_R5_LIFT_CORRECTION.md). The finite determinant-to-Stark/basicness proof and dependent R5-PRIM finite equivalence require corrective review; the abstract DVR lemma and independent ordinary cohomology results are unaffected. Historical text, claim ledger and receipt are retained for provenance, not a current endorsement of the defective inference. No source or certification promotion.
+
 ## 1. Protected setup
 
 Let
