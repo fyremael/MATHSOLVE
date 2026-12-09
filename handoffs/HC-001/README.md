@@ -38,6 +38,8 @@ The protected MATHCERT WP00 disposition remains `qualified_semantic_and_conditio
 
 ## Active Route A frontier
 
+- **L063/L064:** [nonsplit symplectic middle variation](../../work_packages/HC_R021_P4_NONSPLIT_MIDDLE_VARIATION.md). Actual nonzero-c2 rank-two monads with independent RM unipotent blocks: coupled endpoint coefficients exclude simultaneous operators. Indecomposable three-symmetric-coefficient middle: scalar endpoint pairing zero, every nonzero direction excluded. Both are actual section families; no new positive operator or exact target. Try nonflat middle geometry with compensating contracted curvature, not rank escalation.
+
 - **L060–L062:** [actual pencil variation and moving Bott controls](../../work_packages/HC_R021_P4_PENCIL_VARIATION_BOTT_CONTROLS.md). High-positive presentation graph Koszul yields all jet corrections from global trace-free matrices; globally liftable residue iff actual contracted operator. Every L023 general-position exact-character pencil fails combined lifting for any nonzero symbol. Actual nonzero-Chern rank-two Bott pencils vary with nondegenerate characteristic direction; exactly one moving successful symbol, no pair. General trivial-middle symplectic normal monads excluded for simultaneous contraction. Change normalized bundle, not presentation; both lifts then full eight relations.
 
 - **L057–L059:** [intrinsic pencil obstruction spaces](../../work_packages/HC_R021_P4_INTRINSIC_PENCIL_OBSTRUCTION_SPACES.md). Pointwise residue iff both displacements annihilate W_p, exactly degree -2 relative-cohomology contribution for high-A fixed G, with cubic lower bound. Global lifting iff both annihilate enlarged W_p^lift, at most 18 additional dimensions. Final jet defect in H0(Q² L) modulo determinant-preserving variations of M, exact local/global criterion. No new target pencil evaluation. Seek same-object nonzero-character solution of all three tests and full eight relations.
@@ -119,7 +121,7 @@ Perry's worked Markman application concerns the earlier abelian-sixfold construc
 
 ## Smallest safe next tranche
 
-L060–L062 remove the final jet search at high positivity and evaluate the actual exact-character Serre family and varying nonzero-Chern Bott family. Neither admits both lift annihilations. Construct a genuinely different normalized bundle, e.g. nonsplit middle-term or intrinsic geometry outside the excluded normal monads, with nonzero character and both actual lift annihilations; high-A jets then automatic. Require exact target and all eight relations. L021 and Route G remain. No target or certification.
+L063/L064 evaluate actual nonsplit middle section families. Seek a nonflat symplectic middle with compensating contracted curvature and nonzero endpoint pairing; both operators on one nonzero-character normalized bundle, exact target and all eight relations. High-positive jets automatic after global lifting. L021 and Route G remain. No target or certification.
 
 ## Material dependencies and boundaries
 
