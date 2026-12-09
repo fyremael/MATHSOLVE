@@ -38,6 +38,8 @@ The protected MATHCERT WP00 disposition remains `qualified_semantic_and_conditio
 
 ## Active Route A frontier
 
+- **L060–L062:** [actual pencil variation and moving Bott controls](../../work_packages/HC_R021_P4_PENCIL_VARIATION_BOTT_CONTROLS.md). High-positive presentation graph Koszul yields all jet corrections from global trace-free matrices; globally liftable residue iff actual contracted operator. Every L023 general-position exact-character pencil fails combined lifting for any nonzero symbol. Actual nonzero-Chern rank-two Bott pencils vary with nondegenerate characteristic direction; exactly one moving successful symbol, no pair. General trivial-middle symplectic normal monads excluded for simultaneous contraction. Change normalized bundle, not presentation; both lifts then full eight relations.
+
 - **L057–L059:** [intrinsic pencil obstruction spaces](../../work_packages/HC_R021_P4_INTRINSIC_PENCIL_OBSTRUCTION_SPACES.md). Pointwise residue iff both displacements annihilate W_p, exactly degree -2 relative-cohomology contribution for high-A fixed G, with cubic lower bound. Global lifting iff both annihilate enlarged W_p^lift, at most 18 additional dimensions. Final jet defect in H0(Q² L) modulo determinant-preserving variations of M, exact local/global criterion. No new target pencil evaluation. Seek same-object nonzero-character solution of all three tests and full eight relations.
 
 - **L054–L056:** [intrinsic common annihilators and determinantal pencils](../../work_packages/HC_R021_P4_INTRINSIC_DETERMINANTAL_PENCILS.md). Nonsplit R has full common annihilators but fails joint generator equation. Smooth special determinantal Z with genuinely intrinsic quotient line gives actual simultaneous residues and first jets at rank two, using known zero-Chern G; Delta=0. Exact rank-two target is pushed pencil fiber class i_*A²+S³/12+kq H³/3; explicit ambient projection, Hodge index inequality and primitive square. Existing L018 auxiliary-ray normalized bundle yields actual exact-character pencil, retaining its six ordinary relations and known L023 full mixed failure; seek same-object paired polar/jet realization and full eight relations.
@@ -117,7 +119,7 @@ Perry's worked Markman application concerns the earlier abelian-sixfold construc
 
 ## Smallest safe next tranche
 
-L057–L059 give an exact three-stage pencil test: both normal displacements annihilate intrinsic W_p and ambient-lift W_p^lift; both remaining jet cosets vanish via determinant-preserving variations. Construct or vary a target-class intrinsic pencil and evaluate these conditions on that same object; not global surjectivity of canonical multiplication. L055 zero-discriminant control passes, no new evaluation on L056 auxiliary pencil. Full eight relations, L021 and Route G remain open. No target or certification.
+L060–L062 remove the final jet search at high positivity and evaluate the actual exact-character Serre family and varying nonzero-Chern Bott family. Neither admits both lift annihilations. Construct a genuinely different normalized bundle, e.g. nonsplit middle-term or intrinsic geometry outside the excluded normal monads, with nonzero character and both actual lift annihilations; high-A jets then automatic. Require exact target and all eight relations. L021 and Route G remain. No target or certification.
 
 ## Material dependencies and boundaries
 
