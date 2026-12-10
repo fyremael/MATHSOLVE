@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "hyperplanes": {
+    "1": 49,
+    "2": 294,
+    "3": 168
+  },
+  "relation_support_cases": {
+    "2": 54,
+    "3": 108,
+    "4": 81
+  },
+  "radical_zero": 511
+}
