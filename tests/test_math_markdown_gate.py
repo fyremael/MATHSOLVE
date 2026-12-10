@@ -148,5 +148,51 @@ class MathematicalMarkdownGateTests(unittest.TestCase):
 
 
 
+
+class TransitionGateTests(unittest.TestCase):
+    def test_real_git_transition_and_event_binding(self):
+        import subprocess
+        from tempfile import TemporaryDirectory
+        from math_markdown_transition import endpoints, transition_issues
+        with TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            def git(*args):
+                return subprocess.check_output(["git", "-C", tmp, *args],
+                                               stderr=subprocess.STDOUT).decode().strip()
+            git("init", "-b", "main")
+            git("config", "user.name", "Fixture")
+            git("config", "user.email", "fixture@example.invalid")
+            (repo / "old.md").write_text(r"Old $\frac{1}{$")
+            git("add", ".")
+            git("commit", "-m", "base")
+            base = git("rev-parse", "HEAD")
+            git("checkout", "-b", "candidate")
+            (repo / "old.md").write_text(r"Old $\frac{1}{$" + "\nAdded prose.\n")
+            (repo / "new ü.md").write_text(r"Bad $\frac{2}{$")
+            (repo / "example.py").write_text(r"Not Markdown $\frac{3}{$")
+            git("add", ".")
+            git("commit", "-m", "candidate")
+            candidate = git("rev-parse", "HEAD")
+            git("checkout", "main")
+            git("merge", "--no-ff", "candidate", "-m", "synthetic merge")
+            head = git("rev-parse", "HEAD")
+            event = {"pull_request": {"head": {"sha": candidate}}}
+            self.assertEqual((base, head), endpoints(repo, "pull_request", event, head))
+            self.assertEqual((base, head), endpoints(repo, "push",
+                             {"before": base, "after": head}, head))
+            defects = transition_issues(repo, base, head)
+            self.assertTrue(defects)
+            self.assertTrue(all(x.startswith("new ü.md:") for x in defects), defects)
+            with self.assertRaises(ValueError):
+                endpoints(repo, "pull_request", {"pull_request": {"head": {"sha": base}}}, head)
+            with self.assertRaises(ValueError):
+                endpoints(repo, "push", {"before": "0" * 40, "after": head}, head)
+            self.assertIsNone(endpoints(repo, "workflow_dispatch", {}, head))
+            (repo / "new ü.md").write_text(r"Good $\frac{2}{3}$.")
+            git("add", ".")
+            git("commit", "-m", "repair")
+            self.assertEqual([], transition_issues(repo, base, git("rev-parse", "HEAD")))
+
+
 if __name__ == "__main__":
     unittest.main()
