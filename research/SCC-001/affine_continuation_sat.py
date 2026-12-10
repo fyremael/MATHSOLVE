@@ -61,9 +61,14 @@ def solve_image(columns,target):
         u,y=piv[k]; target^=u; x^=y
     return x
 
-def solve(c,cap=None,observe=None):
-    """Returns (exact count, per-cut stats, transitions, satisfying input or None)."""
+def solve(c,cap=None,observe=None,pins=None):
+    """Returns exact count, cut stats, transitions and witness. Optional
+    pins maps chronological gate indices to required output bits.
+    Mismatches are discarded before merging; no effect on rank certificate.
+    """
     n=c.n; t=len(c.gates)
+    pins={} if pins is None else dict(pins)
+    if any(not 0<=j<t or v not in (0,1) for j,v in pins.items()): raise ValueError('invalid gate pin')
     a,M,F=compile_rows(c); W=basis(M)
     states=[(reduce_coset(a,W),1,0,0)]
     r=0; work=0; stats=[]
@@ -71,7 +76,9 @@ def solve(c,cap=None,observe=None):
         suffix=[v>>(2*i) for v in M+F[:i]]
         q=len(basis(suffix))-len(W)
         w=min(r,q)
-        assert len(states)<=1<<w and sum(row[1] for row in states)==1<<r
+        mass_total=sum(row[1] for row in states)
+        assert len(states)<=1<<w and mass_total<=1<<r
+        if not pins: assert mass_total==1<<r
         stats.append((r,q,w,len(states)))
         if observe is not None: observe(i,W,{key:mass for key,mass,_,_ in states})
         if cap is not None and len(states)>cap: raise OverflowError("state cap")
@@ -80,7 +87,7 @@ def solve(c,cap=None,observe=None):
             if W:
                 assert W==(1,)
                 total=sum(row[1] for row in states)<<(n-r-1)
-                selected=states[0]
+                selected=states[0] if states else None
             else:
                 selected=next((row for row in states if row[0]==1),None)
                 total=(selected[1]<<(n-r)) if selected else 0
@@ -90,6 +97,12 @@ def solve(c,cap=None,observe=None):
                 raw=prefix|((1^((offset>>(2*t))&1))<<(2*t))
                 witness=solve_image(M,raw^a)
                 assert c.evaluate(witness)==1
+                if pins:
+                    state=1|(witness<<1)
+                    for j,(u,v) in enumerate(c.gates):
+                        bit=((u&state).bit_count()&(v&state).bit_count())&1
+                        assert j not in pins or bit==pins[j]
+                        state|=bit<<(n+1+j)
             return total,stats,work,witness
         head=tuple(x for x in W if x&3 and (x&-x)<4)
         tail=tuple(x>>2 for x in W if (x&-x)>=4)
@@ -101,10 +114,11 @@ def solve(c,cap=None,observe=None):
             for u in choices:
                 z=v^u
                 pair=z&3; g=int(pair==3)
+                work+=1
+                if i in pins and g!=pins[i]: continue
                 key=reduce_coset((z>>2)^(shift if g else 0),tail)
                 raw_pair=pair^((offset>>(2*i))&3)
                 transitions.append((key,mass,prefix|(raw_pair<<(2*i)),offset^(F[i] if g else 0)))
-                work+=1
         # Deterministic comparison sort: no assumed constant-time hashing
         # for an exponentially large state dictionary.
         transitions.sort(key=lambda row: row[0])
