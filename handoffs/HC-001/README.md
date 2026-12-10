@@ -38,7 +38,7 @@ The protected MATHCERT WP00 disposition remains `qualified_semantic_and_conditio
 
 ## Active Route A frontier
 
-- **L065–L067:** [curved middle endpoint realization and nested compatibility](../../work_packages/HC_R021_P4_CURVED_MIDDLE_NESTED_COMPATIBILITY.md). Actual E=G_pi⊕O² nonflat, rank-two outer G with c2=2S²; block swap scalar pairing gives h2−h1 and h1 on same section, both pure endpoint classes. Exact flattening accounts for curvature; regular semisimple B full middle/endpoint equations allow at most one direction, zero for full projections. Eight nilpotent boundary pairs exact zero, no general nilpotent theorem. Seek new nonflat geometry outside nested mechanism or unexplored nilpotent parameters; no actual pair or target.
+- **L065–L067:** [curved middle endpoint realization and nested compatibility](../../work_packages/HC_R021_P4_CURVED_MIDDLE_NESTED_COMPATIBILITY.md). Actual E=G_pi⊕O² nonflat, rank-two outer G with c2=2S²; block swap scalar pairing gives h2−h1 and h1 on same section, both pure endpoint classes. Exact flattening accounts for curvature; regular semisimple B full middle/endpoint equations allow at most one direction, zero for full projections. Eight nilpotent boundary pairs exact zero; exhaustive canonical inner-block row certificates now exclude simultaneous operators for ALL non-scalar self-adjoint B, independent of outer boundary. Seek new nonflat geometry outside nested mechanism; no actual pair or target.
 
 - **L063/L064:** [nonsplit symplectic middle variation](../../work_packages/HC_R021_P4_NONSPLIT_MIDDLE_VARIATION.md). Actual nonzero-c2 rank-two monads with independent RM unipotent blocks: coupled endpoint coefficients exclude simultaneous operators. Indecomposable three-symmetric-coefficient middle: scalar endpoint pairing zero, every nonzero direction excluded. Both are actual section families; no new positive operator or exact target. Try nonflat middle geometry with compensating contracted curvature, not rank escalation.
 
@@ -123,7 +123,7 @@ Perry's worked Markman application concerns the earlier abelian-sixfold construc
 
 ## Smallest safe next tranche
 
-L065–L067 realize full scalar endpoint span on actual nonflat middle but exclude simultaneous operators in regular semisimple nested monads; eight nilpotent boundary pairs fail. Seek genuinely different nonflat curvature coupling or unexplored nilpotent boundary geometry with full matrix compatibility and actual operators; high-positive jets automatic after global lifting. Exact target and full eight relations, L021 and Route G remain. No target or certification.
+L065–L067 realize full scalar endpoint span on actual nonflat middle but exclude simultaneous operators throughout the nested self-adjoint B family by exhaustive canonical inner-block certificates; eight nilpotent full-system boundary pairs fail every direction. Seek genuinely different nonflat curvature coupling with full matrix compatibility and actual operators; high-positive jets automatic after global lifting. Exact target and full eight relations, L021 and Route G remain. No target or certification.
 
 ## Material dependencies and boundaries
 

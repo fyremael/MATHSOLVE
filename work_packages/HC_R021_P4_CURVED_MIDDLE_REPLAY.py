@@ -44,3 +44,38 @@ N=s.zeros(4);N[:2,2:]=J2
 assert N*N==s.zeros(4) and N.rank()==2
 for p in pairs:assert endpoint(N,J4,p)==0
 print("L067: eight nilpotent boundary fixtures, zero compatible endpoint")
+
+# L067 uniform inner-block certificates (canonical self-adjoint normal forms).
+def inner_matrix(B,J4):
+    L=[s.zeros(4,2) for i in W]
+    for i in range(4):L[i][i,0]=1;L[i][:,1]=B[:,i]
+    N=[l.T*J4 for l in L]
+    xs=s.symbols('xx:32');ys=s.symbols('yy:32');hs=s.symbols('hh:6')
+    X=[s.Matrix(2,4,xs[8*i:8*i+8]) for i in range(4)]
+    Y=[s.Matrix(4,2,ys[8*i:8*i+8]) for i in range(4)]
+    eq=[]
+    for k,(a,b) in enumerate(P):
+        eq+=list(L[a]*X[b]-L[b]*X[a]+Y[b]*N[a]-Y[a]*N[b])
+        eq+=list((X[b]*L[a]-X[a]*L[b]-hs[k]*s.eye(2))[:,0])
+        eq+=list((N[a]*Y[b]-N[b]*Y[a]+hs[k]*s.eye(2))[0,:])
+    return s.linear_eq_to_matrix(eq,xs+ys+hs)[0]
+sem=[({6:1,20:1,36:-1,37:-1},[0,1,0,0,0,0]),
+     ({7:1,40:1,56:-1,57:-1},[0,0,1,0,0,0]),
+     ({2:-1,21:1,60:1,76:-1,77:-1},[0,0,0,1,0,0]),
+     ({3:-1,41:1,80:1,96:-1,97:-1},[0,0,0,0,1,0]),
+     ({0:1,5:1,16:-1,17:-1,18:-2,42:1,67:-1,116:-1,117:-1},[-1,0,0,0,0,1])]
+nil=[({0:1,5:1,16:-1},[1,0,0,0,0,0]),
+     ({7:1,24:1,40:1,56:-1},[0,0,1,0,0,0]),
+     ({2:-1,21:1,60:1,76:-1},[0,0,0,1,0,0]),
+     ({3:-1,6:-1,17:-1,20:-2,36:1,41:1,64:1,96:-1},[0,-1,0,0,1,0]),
+     ({23:-1,39:1,110:1,116:-1},[0,0,0,0,0,1])]
+for B0,J0,cert in [(s.diag(1,1,-1,-1),s.diag(J2,J2),sem),(N,J4,nil)]:
+    M0=inner_matrix(B0,J0)
+    assert M0.shape==(120,70)
+    for coeff,target in cert:
+        row=sum((v*M0[i,:] for i,v in coeff.items()),s.zeros(1,70))
+        assert row==s.Matrix([[0]*64+target])
+    assert s.Matrix([target for _,target in cert]).rank()==5
+    assert M0.rank()==63
+    assert s.Matrix.hstack(*[v[-6:,0] for v in M0.nullspace()]).rank()==1
+print("L067 uniform: ten sparse integer row-space certificates on the two exhaustive canonical inner-block forms")
