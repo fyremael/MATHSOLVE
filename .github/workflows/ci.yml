@@ -45,7 +45,6 @@ jobs:
         run: python ci/solve_ci_impact.py
       - name: Validate changed mathematical Markdown
         run: |
-          python -m unittest discover -s tests -p test_math_markdown_gate.py -v
           python ci/math_markdown_transition.py
 
   ledgers:
@@ -75,6 +74,7 @@ jobs:
           python ci/validate_lean_ci_integrity.py
           python -m unittest tests/test_lean_ci_integrity.py -v
           python -m unittest tests/test_solve_ci_impact.py -v
+          python -m unittest discover -s tests -p test_math_markdown_gate.py -v
       - name: Validate claim ledgers, programme references, and bounded tactic routing
         run: |
           python ci/validate_solve.py
