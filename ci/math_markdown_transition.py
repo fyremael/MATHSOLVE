@@ -69,7 +69,7 @@ def transition_issues(repo, base, head):
         if status == b"T":
             raise ValueError("Markdown file type changed: " + path)
         # Do not follow symbolic links or interpret symlink destinations as prose.
-        mode = git(repo, "ls-tree", "-z", head, "--", path).split(b" ", 1)[0]
+        mode = git(repo, "--literal-pathspecs", "ls-tree", "-z", head, "--", path).split(b" ", 1)[0]
         if mode not in (b"100644", b"100755"):
             raise ValueError("non-regular Markdown source: " + path)
         current = git(repo, "show", head + ":" + path).decode("utf-8")
