@@ -43,6 +43,10 @@ jobs:
       - name: Classify exact material transition
         id: classify
         run: python ci/solve_ci_impact.py
+      - name: Validate changed mathematical Markdown
+        run: |
+          python -m unittest discover -s tests -p test_math_markdown_gate.py -v
+          python ci/math_markdown_transition.py
 
   ledgers:
     needs: impact
