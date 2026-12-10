@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "stats": {
+    "annihilator_columns": 46,
+    "rank_1_mixed_kernel": 49,
+    "rank_2_mixed_kernel": 294,
+    "rank_3_mixed_kernel": 168,
+    "zero_wedge_cases": 3376,
+    "single_pair_wedge_cases": 1200,
+    "rank_seven_relation_cases": 243
+  }
+}
