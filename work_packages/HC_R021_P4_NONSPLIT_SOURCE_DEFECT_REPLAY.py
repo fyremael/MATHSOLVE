@@ -16,7 +16,7 @@ D=s.zeros(6);D[3:,:3]=d
 T=s.zeros(6);T[:3,3:]=t
 C=D*T+T*D
 assert C[:3,:3]==t*d and C[3:,3:]==d*t
-assert D*C==C*D
+assert (D*C-C*D).applyfunc(s.expand)==s.zeros(6)
 assert s.expand(s.trace(t*d)-s.trace(d*t))==0
 # Independent RM mixed coefficients in target line traces.
 a,b,q,w,z=s.symbols("a b q w z", real=True)
