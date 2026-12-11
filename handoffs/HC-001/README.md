@@ -38,6 +38,8 @@ The protected MATHCERT WP00 disposition remains `qualified_semantic_and_conditio
 
 ## Active Route A frontier
 
+- **L080–L083:** [nonsplit cross-Ext controls and exact source defect](../../work_packages/HC_R021_P4_NONSPLIT_SOURCE_DEFECT.md). Actual high-negative evaluation resolution K→Q→E has Ext²(Q,K)→Ext²(Q,Q) iso, unique codomain factorization for every direction. Full annihilation iff Delta=alpha_K−t d=0; residual removed by dual H¹ iso. Prior spinor gives nonzero two-sided cancellations, weighted exact aux target gives rank2 tracefree defects, rank3 own mixed gives rank6; K not RM-line-filtered. Symmetric-shift RM-line-filtered V uniformly excluded including unipotents. Change intrinsic geometry/genuine non-line-filtered V rather than presentation; no new rank20 object.
+
 - **L076–L079:** [weighted Clifford engineering and full mixed tests](../../work_packages/HC_R021_P4_WEIGHTED_CLIFFORD_FULL_MIXED.md). Actual new smooth weighted rank2 spinor exact auxiliary secant character, rational signature(2,3) quadric with strict positivity; T47 fixture k200 q5 before scaling. Entrywise ample-line naturality forces both mixed nonzero, exact rank22 with six ordinary lifts; weighted contracted test not claimed. Actual rank3 negative-cube control full rank18 vs own cohom12 by four-term resolution, finite P4 Euler/duality detector and no invariant incoming diagonal boundary. Original unweighted rank2 rank12 retained. Seek genuinely nonsplit ambient terms or longer curved complex admitting diagonal cancellation; exact prescribed target rank20 remains open.
 
 - **L072–L075:** [quadratic support and actual paired spinor](../../work_packages/HC_R021_P4_QUADRATIC_SUPPORT_SPINOR.md). On the prescribed RM fourfold choose a new smooth quadratic divisor of class S. Direct skew matrix correction preserves the orthogonal quotient for both Hamiltonian symbols; spinor lift gives normalized rank two, c2=S²/16, no projective Gauss descent. Actual supported spinor line resolution gives full exact rank12 for own ch=2S+S³/48, six ordinary lifts. Rank3 associated control has 3S-S³/8 and both operators/ordinary lifts, full mixed open. Seek independent H³ correction with curved matrix compensation, then full exact target relations; not rank20 or Hodge closure.
@@ -129,7 +131,7 @@ Perry's worked Markman application concerns the earlier abelian-sixfold construc
 
 ## Smallest safe next tranche
 
-L076–L079 realize exact auxiliary secant character in weighted rank-two Clifford family but full rank22 excludes it by ample-entry line naturality. L075 negative-cube rank3 full rank18, not own cohom12. Seek nonsplit ambient terms, nonample entries or longer curved complex with concrete diagonal full-action cancellation; exact prescribed character and rank20. No claim of weighted partial operators or prescribed q. L021/Route G remain; no target or certification.
+L080–L083 realize nonzero cross-Ext codomain factorizations automatically by actual high-negative evaluation resolutions. Exact remaining criterion is trace-free source defect for cohomologically annihilating alpha. Prior unweighted spinor has nonzero two-sided cancellation; weighted exact aux target has rank2 source defects, rank3 rank6 own defects. Do not mistake changed presentation for intrinsic success. Symmetric-shift RM-line-filtered V (including unipotent extensions) excluded. Construct genuinely new non-line-filtered V or change F0 to cancel source defect on prescribed target. L021/Route G remain; no rank20 or certification.
 
 ## Material dependencies and boundaries
 
