@@ -12,7 +12,7 @@ Here is the exact Gauss packet lemma, also valid for other gate counts in the sa
 
 $$
 a=w+d-p-r,\qquad
-\operatorname{codim}_{cell}S\leq b-p+d-p-2r\leq 2a-d.
+\mathrm{codim}_{cell}S\leq b-p+d-p-2r\leq 2a-d.
 $$
 
 The last inequality uses b<=2w. The support may be empty; then the packet contributes nothing. A sign function defined on S extends quadratically to the cell by choosing affine coordinates extending those on S. This does not imply an efficient spectral evaluator or a new forward acquisition of the sign function. It is a necessary structural consequence of the actual common lift. Also a>=ceil(d/2): p<=2w and r<=floor((d-p)/2). All nonzero contributions therefore have a common minimum dyadic valuation. This lemma includes all signs, all lift collisions and the affine consistency equations; the support dimension bound is a bound on the actual packet, not a surrogate rank count.
