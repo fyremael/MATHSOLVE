@@ -24,8 +24,8 @@ need(rows==[0,1,1,0,1,0,0,0,1;1,1,0,1,0,1,0,1,1;0,0,1,1,1,0,1,1,1;0,0,0,0,1,1,0,
 loc=matrix(3,9,i,j,0);loc[1,]=concat(vector(3,j,bits(12-r[j])));
 for(i=1,2,loc[i+1,]=concat(vector(3,j,bits(if(i==j,subst(deriv(f),y,r[i]),r[i]-r[j])))));
 need(loc==[0,1,1,0,1,0,0,0,1;0,0,1,0,0,1,0,0,0;0,1,1,0,1,1,0,0,0],"local Kummer basis");
-need(matrank(Mod(loc,2))==3&&matrank(Mod(rows[1..3,[1,4,7]],2))==2,"Kummer valuation conditions");
-need(matrank(Mod(rows[1..3,[2,3,5,6]],2))==3,"strict residual tower injection");
+need(matrank(Mod(loc,2))==3&&matrank(Mod(matrix(3,3,i,j,rows[i,3*j-2]),2))==2,"Kummer valuation conditions");
+need(matrank(Mod(matrix(3,4,i,j,rows[i,[2,3,5,6][j]]),2))==3,"strict residual tower injection");
 print("PASS certified base descent and strict residual infinity injection");
 [M,ms]=msfromell(E,-1);
 need(isfundamental(D)&&kronecker(D,2)==1&&kronecker(D,1607)==1,"Heegner splits");
