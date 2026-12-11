@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "stats": {
+    "affine_label_partitions": 4340,
+    "both_cells_low": 1365,
+    "exceptional_label_partitions": 120,
+    "surviving_transverse_profiles": 45,
+    "five_pair_quartic_relation_cases": 1008,
+    "d1_double_packet_checks": 158,
+    "d1_syndrome_cells": 128,
+    "d1_histories": 64,
+    "d1_common_polar_checks": 106,
+    "d2_syndrome_cells": 256,
+    "d2_packet_degree_checks": 236,
+    "d2_histories": 64
+  }
+}
