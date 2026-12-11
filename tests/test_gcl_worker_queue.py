@@ -136,6 +136,15 @@ class WorkerQueueTest(unittest.TestCase):
             self.assertEqual(self.run_process(root,event,[],now)["outcome"],"RESERVED")
             event["issue"]["labels"]=[]
             self.assertEqual(self.run_process(root,event,[],now)["outcome"],"REJECTED_QUALIFICATION_WITHDRAWN")
+            did="QTR-C90-QUAL-SP-C002-B000-IA-003"
+            reg["jobs"][0].update(dispatch_id=did,issue_number=1588);jpath.write_text(json.dumps(reg))
+            d.update(dispatch_id=did,github_issue_number=1588);dpath.write_text(json.dumps(d))
+            event["issue"].update(number=1588,labels=[{"name":"gcl-state:available"}])
+            event["comment"]["user"]["login"]="alice"
+            self.assertEqual(self.run_process(root,event,[],now)["outcome"],"REJECTED_CONTROL_ACTOR")
+            event["comment"]["user"]["login"]="fyremael"
+            self.assertEqual(self.run_process(root,event,[],now)["outcome"],"RESERVED")
+
 
     def test_claim_second_claim_expiry_and_release(self):
         with tempfile.TemporaryDirectory() as td:

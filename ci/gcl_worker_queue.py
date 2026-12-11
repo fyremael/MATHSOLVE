@@ -193,10 +193,10 @@ def process(event: dict[str, Any], comments: list[dict[str, Any]], when: datetim
         if issue.get("state") == "closed":
             return {**common, "outcome":"REJECTED_CLOSED_ISSUE","labels_add":[],"labels_remove":[],
                     "response":"CLAIM REJECTED - issue is closed."}
-        if number in (1497,1532):
+        if number in (1497,1532,1588):
             if issue.get("state")!="open":
                 raise QueueError("live qualification issue state missing")
-            if number==1532 and (dispatch_id!="QTR-C90-QUAL-SP-C002-B000-IA-002" or actor!="fyremael"):
+            if number in (1532,1588) and (dispatch_id!={1532:"QTR-C90-QUAL-SP-C002-B000-IA-002",1588:"QTR-C90-QUAL-SP-C002-B000-IA-003"}[number] or actor!="fyremael"):
                 return {**common, "outcome":"REJECTED_CONTROL_ACTOR","labels_add":[],"labels_remove":[],
                         "response":"CLAIM REJECTED - controlled engineering replay is operator-only."}
             if active is None and "gcl-state:available" not in {x["name"] for x in issue.get("labels",[])}:
