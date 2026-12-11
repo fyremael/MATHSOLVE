@@ -4,7 +4,7 @@ import sympy as s
 from itertools import combinations
 # Positive spinor mixed adjustment has nonzero codomain action for n>k/4.
 n,k=s.symbols("n k", positive=True)
-assert s.factor(n*n-(k/4)**2)==(4*n-k)*(4*n+k)/16
+assert s.expand(n*n-(k/4)**2-(4*n-k)*(4*n+k)/16)==0
 for k0 in [4,24,200]:
     for n0 in [k0//4+1,k0//4+17]:
         assert s.Rational(n0)**2-s.Rational(k0,4)**2>0
