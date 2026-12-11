@@ -131,9 +131,12 @@ Perry's worked Markman application concerns the earlier abelian-sixfold construc
 - Markman, arXiv:2502.03415, Lemma 8.3.4, Remark 8.3.5, Proposition 8.3.9, Section 9.3.
 - Perry, arXiv:2604.00511v2, Theorems 1.2 and 6.3.
 
+- **L088:** [isogeny-stable semihomogeneous exclusion](../../work_packages/HC_R021_P4_ISOGENY_SEMIHOMOGENEOUS_EXCLUSION.md). RM-slope semihomogeneous-filtered two-term resolutions excluded; high-negative kernels outside this category.
+- **L089–L090:** [Serre-dual defect probes](../../work_packages/HC_R021_P4_SERRE_DUAL_DEFECT_PROBES.md). Rank20 nondegenerate ambient core, isotropic residuals, exact intrinsic normal edge and missing-probe quotient.
+
 ## Smallest safe next tranche
 
-L080–L087 establish exact unique codomain cross-Ext cancellation and full action equivalent to trace-free source defects, now with actual simple rank-five ambient controls and arbitrary RM-line-filtered two-term exclusion. Positive own-ray E+ has both identities, exact auxiliary E_w has independent nonzero defects. Construct different supported geometry with exact character and both source identities; vary genuine non-line-filtered terms rather than the evaluation presentation of a fixed object. Prescribed q and rank20, L021/Route G and all-orders/family coverage open.
+L088–L090: construct a genuinely different supported exact-character J beyond RM-slope semihomogeneous filtrations. Compute the actual normal edge p on both mixed actions; if zero, evaluate their functionals on B/p(U) via the intrinsic divisor Ext pairing. The L087 source defects are an equivalent full test. No new rank20 object, prescribed q, L021/Route G, all-orders or family coverage.
 
 ## Material dependencies and boundaries
 
