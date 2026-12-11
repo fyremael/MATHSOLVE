@@ -1,0 +1,44 @@
+\\ Exact base-only residual norm and nonunit t=1 control
+need(c,m)=if(!c,error(m));
+bits(z)={my(v=valuation(z,2),u);need(padicprec(z,2)>=v+3,"squareclass precision");u=lift(z/2^v)%8;[v%2,u==3||u==7,u==3||u==5]};
+main()={
+my(E=ellinit([1,1,0,2,-1]),P=[2,3],Q,z,d,u,f=y^3+5*y^2+32*y-64,B,r,g,A,L,C,M,ms,alpha=1,prev,v,pol,D=-7,n);
+need(E.disc==-1439&&E.c4==-71&&gcd(E.c4,E.disc)==1&&isprime(1439),"minimal semistable");
+need(ellglobalred(E)[1]==1439&&ellrootno(E)==-1&&ellap(E,2)==1,"conductor sign t=1");
+need(elltors(E)[1]==1&&#ellisomat(E)[1]==1,"torsion and unique isogeny");
+Q=ellmul(E,P,2);need(Q==[25/64,-191/512],"exact doubling");
+z=-Q[1]/Q[2];d=8;need(z==200/191&&valuation(z,2)==3&&denominator(Q[1])==d^2,"formal valuation");
+u=lift(Mod(z/d,16));need(u==7&&lift(Mod(z/2,16))==12,"formal residues");
+u=16-u;need(lift(Mod(u-1-(u-1)^2/2+z/2,16))==4,"height residue");
+print("PASS log sigma/d=4 mod16, v2 H_log(P,P)=1, t=1, correction 1");
+need(polisirreducible(f),"irreducible cubic");B=bnfinit(f,1);need(B.disc==-1439&&B.no==1&&bnfcertify(B)==1,"unconditional cubic certificate");
+g=[-69/4*y^2-233/4*y+129,-21/8*y^2-137/8*y-110,5/16*y^2+33/16*y+27/2,-373/8*y^2-2433/8*y-1956];
+need(abs(bnfisunit(B,Mod(g[1],f))[1])==1,"fundamental unit");
+need(vector(4,i,norm(Mod(g[i],f)))==[1,-2,2,-1439],"norms");
+for(i=2,4,C=idealfactor(B,Mod(g[i],f));need(matsize(C)==[1,2]&&C[1,2]==1&&C[1,1].p==if(i==4,1439,2)&&C[1,1].e==if(i==4,2,1)&&C[1,1].f==1,"prime generator"));
+need(idealhnf(B,Mod(g[2],f))!=idealhnf(B,Mod(g[3],f)),"distinct dyadic primes");
+r=polrootspadic(f,2,60);need(#r==3&&vector(3,j,lift(r[j])%256)==[72,216,219],"dyadic roots");
+A=matrix(4,9,i,j,0);
+for(i=1,4,C=Mod(g[i],f);C=C/norm(C);A[i,]=concat(vector(3,j,bits(subst(lift(C),y,r[j])))));
+need(A==[0,1,0,0,1,1,0,0,1;1,1,0,1,0,0,0,1,0;0,1,1,1,1,0,1,0,1;0,1,1,0,0,0,0,1,1],"global localization matrix");
+L=matrix(3,9,i,j,0);L[1,]=concat(vector(3,j,bits(8-r[j])));
+for(i=1,2,L[i+1,]=concat(vector(3,j,bits(if(i==j,subst(deriv(f),y,r[i]),r[i]-r[j])))));
+need(L==[0,1,0,0,1,1,0,0,1;0,1,1,0,1,0,0,0,1;0,0,0,0,0,1,0,0,1],"local Kummer basis");
+need(matrank(Mod(L,2))==3&&matrank(Mod(matrix(3,3,i,j,A[i,3*j-2]),2))==2,"Kummer valuation tests");
+need(matrank(Mod(matrix(3,4,i,j,A[i,[2,3,5,6][j]]),2))==3,"strict residual tower injection");
+C=matker(Mod(matrix(2,3,i,j,A[j,[3,6][i]]),2));need(lift(C)==[0;1;0]&&A[2,7..9]==[0,1,0],"base-only residual norm line and connected squareclass -1");
+need(valuation(1440,2)==5,"decomposition delay three");
+print("PASS exact base descent, strict residual injection and base-only norm -1");
+\\ Cross-check prior 1607 from exact protected rows
+C=[0,1,1,0,1,0,0,0,1;1,1,0,1,0,1,0,1,1;0,0,1,1,1,0,1,1,1];
+need(lift(matker(Mod(matrix(2,3,i,j,C[j,[3,6][i]]),2)))==[1;0;1]&&lift(Mod(C[1,7..9]+C[3,7..9],2))==[1,1,0],"1607 base-only norm cross-check");
+[M,ms]=msfromell(E,-1);need(isfundamental(D)&&kronecker(D,2)==1&&kronecker(D,1439)==1,"Heegner split");
+need(sum(a=1,-D-1,kronecker(D,a)*mseval(M,ms,[oo,a/(-D)]))==2,"twist ratio");
+for(j=2,16,if((alpha^2-alpha+2)%2^j,alpha+=2^(j-1)));need((alpha^2-alpha+2)%2^16==0,"unit root");alpha=Mod(alpha,2^16);
+[M,ms]=msfromell(E,1);need(mseval(M,ms,[oo,0])==0,"augmentation");prev=[2*mseval(M,ms,[oo,1/2])];
+for(j=2,4,Q=vector(2^(j-2),i,2*mseval(M,ms,[oo,lift(Mod(5,2^j)^(i-1))/2^j]));need(vecprod(vector(#Q,i,denominator(Q[i])==1)),"half integrality");v=vector(#Q,i,alpha^-j*(Q[i]-alpha^-1*prev[(i-1)%#prev+1]));need(sum(i=1,#Q,v[i])==0,"augmentation");prev=Q);
+pol=sum(i=1,#Q,Mod(lift(v[i])%2,2)*(1+x)^(i-1));need(pol==Mod(1,2)*(x^2+x^3)&&lift(sum(i=1,#Q,(i-1)*v[i]))%4==2,"analytic degree2 leading valuation1");
+print("PASS twist ratio2 and exact analytic mu0 lambda2 leading ideal (2)");
+print("CERTIFICATE_COMPLETE");
+};
+iferr(main(),E,print("ERROR ",E);quit(1));quit(0);
