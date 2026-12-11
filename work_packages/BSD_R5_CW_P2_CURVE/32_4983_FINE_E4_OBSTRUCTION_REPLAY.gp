@@ -1,0 +1,41 @@
+\\ Exact bounded replay for CURVE-102--105 (PARI/GP 2.13.3)
+need(c,m)=if(!c,error(m));
+main()={
+ my(q=y^4-4*y^2+2,f=x^3+x^2-32*x-10176,h=z^12-36*z^10-8*z^9+216*z^8-1072*z^7-2952*z^6+11064*z^5-28627*z^4-42944*z^3+357260*z^2-658112*z+1294498);
+ my(rr=rnfinit(nfinit(q),f,1),a=rr.polabs,em=Mod(nfisincl(h,a)[1],a),te=rnfeltreltoabs(rr,Mod(y,q)),ts=nfisincl(q,h),t);
+ t=Mod(select(v->subst(v,z,em)==te,ts)[1],h);
+ need(subst(q,y,t)==0,"quartic embedding");
+ my(b=bnfinit(h,1),r=bnrinit(b,8,1),pp=idealprimedec(b,2),p3=idealprimedec(b,3),X=Mod(nfisincl(f,h)[1],h),pM,p0,d=2+t,sq=t^2-2);
+ need(bnfcertify(b)==1&&sq^2==2,"unconditional class group and sqrt2");
+ need(poldegree(h)==12&&subst(f,x,X)==0,"cubic embedding");
+ need(r.cyc==[16,16,8,8,2,2,2,2],"ray cyclic orders");
+ need(#pp==2&&vecsort(vector(#pp,j,pp[j].e))==[4,8]&&#p3==3,"local types");
+ pM=select(p->p.e==8,pp)[1];p0=select(p->idealval(b,X,p)>0,p3)[1];
+ my(m=#r.cyc,H,g,z0,N,prj,col,cols=List(),v=List());
+ for(i=1,m,
+   H=matid(m);H[i,i]=2;g=bnrclassfield(r,H,1);
+   need(poldegree(g)==2,"relative quadratic");
+   z0=Mod(polcoeff(g,1)^2-4*polcoeff(g,0),h);
+   N=rnfeltnorm(rr,rnfeltabstorel(rr,subst(lift(z0),z,em)));
+   prj=z0/subst(lift(N),y,t);
+   listput(v,prj);
+   col=[1-nfislocalpower(b,p0,prj,2),(1-nfhilbert(b,prj,-1,pM))/2,(1-nfhilbert(b,prj,d,pM))/2,(1-nfhilbert(b,prj,sq,pM))/2]~;
+   listput(cols,col);print("column ",i," ",col);
+ );
+ my(A=Mat(Vec(cols)),want=[0,0,0,0,0,0,0,0;0,0,0,0,1,1,1,1;0,0,0,1,1,1,0,0;0,0,0,0,0,1,1,0]);
+ need(A==want,"four exact rows");
+ need(matrank(Mod(A[1..3,],2))==2,"dual rank");
+ my(w=Mod([0,0,0,0,1,1,0,0]~,2));
+ need(lift(Mod(A,2)*w)==[0,0,0,1]~,"dual witness and nonzero pairing");
+ my(aut=select(z0->subst(lift(X),z,Mod(z0,h))==X&&subst(lift(t),z,Mod(z0,h))==3*t-t^3,nfisincl(h,h))[1],M=matrix(m,m));
+ for(i=1,m,M[,i]=bnrisprincipal(r,nfgaloisapply(b,aut,r.gen[i]),0));
+ my(G=Mod(M~,2),GW=[1,1,0,0,0,0,0,0;0,1,0,1,0,1,0,1;0,0,1,0,1,1,0,1;0,0,0,1,1,0,0,1;0,0,0,0,1,0,0,0;0,0,0,0,1,1,0,1;0,0,0,0,0,1,0,0;0,0,0,0,1,1,1,0]);
+ need(lift(G)==GW&&G^4==Mod(matid(m),2),"exact action");
+ need((matid(m)+G+G^2+G^3)*w==0*w,"norm zero");
+ my(masks=vector(4,j,sum(i=1,m,lift((G^(j-1)*w)[i])*2^(i-1))));
+ need(masks==[48,90,53,95],"witness orbit");
+ print("matrix=",A);print("action=",lift(G));print("witness orbit=",masks);
+ print("PASS dual witness annihilates L, norm zero, dyadic sqrt2 pairing -1");
+ print("CERTIFICATE_COMPLETE");
+};
+iferr(main(),E,print("ERROR ",E);quit(1));quit(0);
