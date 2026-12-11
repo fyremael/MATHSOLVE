@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "stats": {
+    "target_coefficients": 512,
+    "two_packet_arithmetic": 961,
+    "three_low_arithmetic": 837,
+    "nonzero_gauss_packets": 931,
+    "packet_checks": 1440,
+    "syndrome_cells": 840,
+    "rank_3_d_3": 4,
+    "rank_3_d_4": 4,
+    "rank_3_d_5": 4,
+    "rank_4_d_3": 4,
+    "rank_4_d_4": 4,
+    "rank_4_d_5": 4,
+    "rank_5_d_3": 4,
+    "rank_5_d_4": 4,
+    "rank_5_d_5": 4,
+    "rank_6_d_3": 4,
+    "rank_6_d_4": 4,
+    "rank_6_d_5": 4
+  }
+}
