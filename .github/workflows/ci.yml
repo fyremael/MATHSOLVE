@@ -442,6 +442,8 @@ jobs:
           python ci/checked_lean.py -- lake build MathSolve.PNP.NPVerifierBridge
           python ci/checked_lean.py --require-axiom MathSolve.PNP.programmePairDecode_sound --require-axiom MathSolve.PNP.programmePairDecode_none_iff --require-axiom MathSolve.PNP.importedNP_iff_programmeNPPolynomial_of_alphabet --require-axiom MathSolve.PNP.importedNP_iff_programmeNP_of_verifier_contracts --require-axiom MathSolve.PNP.pairVerifierAlphabetBridge_iff_tm2 --require-axiom MathSolve.PNP.witness_cap_widening_counterexample -- lake env lean MathSolve/PNP/NPVerifierBridge.lean
           python ci/checked_lean.py -- lake build MathSolve.PNP.TM2PrefixLift
+          python ci/checked_lean.py -- lake build MathSolve.PNP.TM2PairExpand
+          python ci/checked_lean.py --require-axiom MathSolve.PNP.TM2PairExpand.scan_cons --require-axiom MathSolve.PNP.TM2PairExpand.rewind_cons --require-axiom MathSolve.PNP.TM2PairExpand.expand_prefix_run -- lake env lean MathSolve/PNP/TM2PairExpand.lean
           python ci/checked_lean.py --require-axiom MathSolve.PNP.TM2PrefixLift.stmt_stepAux --require-axiom MathSolve.PNP.TM2PrefixLift.bounded_run --require-axiom MathSolve.PNP.TM2PrefixLift.machine_halt --require-axiom MathSolve.PNP.TM2PrefixLift.machine_outputs_of_prefix -- lake env lean MathSolve/PNP/TM2PrefixLift.lean
           python ci/checked_lean.py -- lake env lean MathSolve/PNP/ModelBridge.lean
       - name: 'Replay lane: erdos'
